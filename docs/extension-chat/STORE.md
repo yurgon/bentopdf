@@ -12,7 +12,7 @@ Export the AI chat open in the current tab (ChatGPT, Claude, Gemini, Perplexity,
 
 - Name (in manifest): Plyleaf: ChatGPT to PDF, Claude and Gemini Export
 - Summary (manifest description): Save your AI chats as clean PDF, Markdown or Word files in one click. Code, tables and math stay sharp. Nothing is uploaded.
-- Rejected 2026-11-29 as keyword spam (Yellow Argon) for listing every AI service and every site domain in the description. Name no more than ChatGPT, Claude and Gemini in store texts; no domain lists.
+- Rejected 2026-11-29 as keyword spam (Yellow Argon) for listing every AI service and every site domain in the description. Name no more than ChatGPT, Claude and Gemini in store texts; no domain lists. Screenshots count as metadata too: do not use screenshot-3-welcome.png (it lists eight AI services).
 - Category: Productivity / Tools
 - Language: English
 - Keyword targets (US, monthly): "chatgpt to pdf extension" 1,000, "chatgpt to pdf" 590, "export chatgpt conversation" 390, "export chatgpt conversation to pdf" 170, "how to save chatgpt conversation as pdf" 140, "chatgpt to pdf chrome extension" 140, "claude exporter" 110, "export claude chat" 90.
@@ -22,7 +22,7 @@ Export the AI chat open in the current tab (ChatGPT, Claude, Gemini, Perplexity,
 
 Save any ChatGPT conversation as a clean PDF in one click. Claude and Gemini chats work too. No account, no uploads, no limits.
 
-CHATGPT TO PDF, DONE RIGHT
+A CLEAN DOCUMENT
 • Press the Plyleaf button on any chat, or right-click the page and choose "Export this chat to PDF".
 • You get a document, not a screenshot: real text you can search and copy.
 • Headings, lists, tables, code blocks and math formulas stay sharp.
@@ -50,7 +50,7 @@ PRIVATE BY DESIGN
 • No account and no sign-up.
 
 Plyleaf is a free set of more than 100 PDF tools at https://plyleaf.com
-Not affiliated with OpenAI, Anthropic or Google.
+Plyleaf is an independent tool, not affiliated with the AI services it works with.
 
 ## Privacy tab answers
 
