@@ -11,7 +11,8 @@ Export the AI chat open in the current tab (ChatGPT, Claude, Gemini, Perplexity,
 ## Listing
 
 - Name (in manifest): Plyleaf: ChatGPT to PDF, Claude and Gemini Export
-- Summary (manifest description, 132 chars): Save ChatGPT, Claude, Gemini, Perplexity and DeepSeek chats as PDF, Markdown or Word. Code and math stay sharp. Nothing is uploaded.
+- Summary (manifest description): Save your AI chats as clean PDF, Markdown or Word files in one click. Code, tables and math stay sharp. Nothing is uploaded.
+- Rejected 2026-11-29 as keyword spam (Yellow Argon) for listing every AI service and every site domain in the description. Name no more than ChatGPT, Claude and Gemini in store texts; no domain lists.
 - Category: Productivity / Tools
 - Language: English
 - Keyword targets (US, monthly): "chatgpt to pdf extension" 1,000, "chatgpt to pdf" 590, "export chatgpt conversation" 390, "export chatgpt conversation to pdf" 170, "how to save chatgpt conversation as pdf" 140, "chatgpt to pdf chrome extension" 140, "claude exporter" 110, "export claude chat" 90.
@@ -19,7 +20,7 @@ Export the AI chat open in the current tab (ChatGPT, Claude, Gemini, Perplexity,
 
 ## Description (paste into the store)
 
-Save any ChatGPT conversation as a clean PDF in one click. Claude, Gemini, Perplexity, DeepSeek, Grok, Copilot and Le Chat work too. No account, no uploads, no limits.
+Save any ChatGPT conversation as a clean PDF in one click. Claude and Gemini chats work too. No account, no uploads, no limits.
 
 CHATGPT TO PDF, DONE RIGHT
 • Press the Plyleaf button on any chat, or right-click the page and choose "Export this chat to PDF".
@@ -48,10 +49,8 @@ PRIVATE BY DESIGN
 • Nothing is sent to us, to the AI service or to anyone else. No analytics.
 • No account and no sign-up.
 
-Works with chatgpt.com, claude.ai, gemini.google.com, perplexity.ai, chat.deepseek.com, grok.com, copilot.microsoft.com and chat.mistral.ai.
-
 Plyleaf is a free set of more than 100 PDF tools at https://plyleaf.com
-Not affiliated with OpenAI, Anthropic, Google or the other AI services named here.
+Not affiliated with OpenAI, Anthropic or Google.
 
 ## Privacy tab answers
 

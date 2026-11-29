@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Plyleaf: ChatGPT to PDF, Claude and Gemini Export",
   "short_name": "Plyleaf Chat",
-  "version": "1.0.0",
-  "description": "Save ChatGPT, Claude, Gemini, Perplexity and DeepSeek chats as PDF, Markdown or Word. Code and math stay sharp. Nothing is uploaded.",
+  "version": "1.0.1",
+  "description": "Save your AI chats as clean PDF, Markdown or Word files in one click. Code, tables and math stay sharp. Nothing is uploaded.",
   "homepage_url": "https://plyleaf.com/",
   "minimum_chrome_version": "120",
   "icons": {
