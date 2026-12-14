@@ -168,7 +168,13 @@ function fixLandmarksAndLabels(document) {
       if (!text.id) text.id = `file-input-label-${++n}`;
       input.setAttribute('aria-labelledby', text.id);
     } else {
-      input.setAttribute('aria-label', 'Choose a file');
+      // "Choose a PDF file" is already translated in every interface dictionary,
+      // so a translated page stays open to search.
+      const accept = input.getAttribute('accept') || '';
+      input.setAttribute(
+        'aria-label',
+        !accept || /pdf/i.test(accept) ? 'Choose a PDF file' : 'Choose a file'
+      );
     }
   }
 }
