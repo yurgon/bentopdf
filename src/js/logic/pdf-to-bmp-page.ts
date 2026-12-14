@@ -155,10 +155,46 @@ async function renderPage(page: PDFPageProxy): Promise<Blob | null> {
     canvas,
   }).promise;
 
-  const blob = await new Promise<Blob | null>((resolve) =>
-    canvas.toBlob(resolve, 'image/bmp')
-  );
-  return blob;
+  // Browsers cannot encode BMP (toBlob falls back to PNG), so write a real
+  // 24-bit BMP from the pixels. Transparent areas are put on white.
+  const { width, height } = canvas;
+  const rgba = context!.getImageData(0, 0, width, height).data;
+  return encodeBmp(rgba, width, height);
+}
+
+function encodeBmp(
+  rgba: Uint8ClampedArray,
+  width: number,
+  height: number
+): Blob {
+  const rowSize = Math.ceil((width * 3) / 4) * 4;
+  const pixelBytes = rowSize * height;
+  const buffer = new ArrayBuffer(54 + pixelBytes);
+  const view = new DataView(buffer);
+  view.setUint8(0, 0x42); // 'B'
+  view.setUint8(1, 0x4d); // 'M'
+  view.setUint32(2, 54 + pixelBytes, true);
+  view.setUint32(10, 54, true);
+  view.setUint32(14, 40, true);
+  view.setInt32(18, width, true);
+  view.setInt32(22, height, true); // positive: rows stored bottom-up
+  view.setUint16(26, 1, true);
+  view.setUint16(28, 24, true);
+  view.setUint32(34, pixelBytes, true);
+  view.setInt32(38, 5669, true); // 144 dpi, the 2x render scale
+  view.setInt32(42, 5669, true);
+  const out = new Uint8Array(buffer);
+  for (let y = 0; y < height; y++) {
+    let o = 54 + (height - 1 - y) * rowSize;
+    for (let x = 0; x < width; x++) {
+      const i = (y * width + x) * 4;
+      const a = rgba[i + 3] / 255;
+      out[o++] = Math.round(rgba[i + 2] * a + 255 * (1 - a));
+      out[o++] = Math.round(rgba[i + 1] * a + 255 * (1 - a));
+      out[o++] = Math.round(rgba[i] * a + 255 * (1 - a));
+    }
+  }
+  return new Blob([buffer], { type: 'image/bmp' });
 }
 
 onPageReady(() => {
