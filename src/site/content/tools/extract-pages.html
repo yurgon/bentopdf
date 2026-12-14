@@ -1,0 +1,302 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to extract pages from a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        The total page count is shown beside the file name, so you can check
+        your numbers.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="12" y="30" width="136" height="24" rx="5" />
+          <text class="f-s" x="22" y="46">2, 4-6, 9</text>
+          <rect class="f-page" x="12" y="66" width="40" height="24" rx="3" />
+          <rect class="f-accent" x="60" y="66" width="40" height="24" rx="3" />
+          <rect class="f-accent" x="108" y="66" width="40" height="24" rx="3" />
+          <text class="f-s" x="12" y="20">Pages to extract</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Type the pages you want</h3>
+      </div>
+      <p>
+        Separate pages with commas and use a hyphen for a range: 2, 4-6, 9 takes
+        pages 2, 4, 5, 6 and 9.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">ZIP</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Extract and download</h3>
+      </div>
+      <p>
+        Press Extract & Download ZIP. You get one ZIP with a separate PDF for
+        every page you chose.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a 40 page report in which you need pages 2, 4 to 6 and 9"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf, 40 pages</text>
+        <text class="f-s" x="30" y="48">You need pages</text>
+        <text class="f-s" x="30" y="66">2, 4-6 and 9</text>
+        <text class="f-s" x="160" y="50">Not the other 35</text>
+        <text class="f-s" x="160" y="66">pages</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: a ZIP with five single-page PDFs"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report_extracted_</text>
+        <text class="f-s" x="30" y="48">pages.zip</text>
+        <text class="f-s" x="30" y="66">5 PDFs inside</text>
+        <text class="f-s" x="160" y="50">report_page_2.pdf</text>
+        <text class="f-s" x="160" y="66">report_page_4.pdf</text>
+        <text class="f-s" x="160" y="82">...</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What the pages box does
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">You type</th>
+          <th scope="col">Pages extracted</th>
+          <th scope="col">Files in the ZIP</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>3</td>
+          <td>Page 3</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>2, 5, 8</td>
+          <td>Pages 2, 5 and 8</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>4-6</td>
+          <td>Pages 4, 5 and 6</td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>1, 10-12</td>
+          <td>Page 1 and pages 10 to 12</td>
+          <td>4</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      To extract pages from a PDF is to pull out only the ones you need, such as
+      a signed page of a contract or a single chapter. This tool saves each
+      chosen page as its own PDF and puts them all in a ZIP. If you want the
+      chosen pages together in one PDF, there is a faster route below.
+      Everything happens in your browser, so the document is not uploaded.
+    </p>
+
+    <h2 id="zip">One PDF per page, in a ZIP</h2>
+    <p>
+      Each page you type becomes a single-page PDF named after your file, such
+      as <strong>report_page_4.pdf</strong>, and the set downloads as
+      <strong>report_extracted_pages.zip</strong>. A page listed twice is saved
+      once, and the files are named by their original page numbers, not by the
+      order you typed them.
+    </p>
+
+    <h2 id="one-file">Want the pages together in one PDF?</h2>
+    <p>
+      This tool does not combine the pages, so for one PDF that holds only the
+      pages you chose, use <a href="/split-pdf">Split PDF</a>: its page range
+      option takes the same kind of list and can save the result as one combined
+      PDF. If most of the file is wanted, it is quicker to remove the rest with
+      <a href="/delete-pages">Delete Pages</a>.
+    </p>
+
+    <h2 id="order">Different order, repeats and rotation</h2>
+    <p>
+      Extraction keeps one copy of each page and does not reorder. To put pages
+      in a new order, repeat a page or turn a few of them, use
+      <a href="/organize-pdf">Organize PDF</a>. To join extracted pages again,
+      use <a href="/merge-pdf">Merge PDF</a>.
+    </p>
+
+    <h2 id="quality">Quality, links and bookmarks</h2>
+    <p>
+      Pages are copied, not drawn again, so text stays selectable and searchable
+      and images, fonts and vector graphics are unchanged. Notes and highlights
+      on the page travel with it. Bookmarks are not carried over, and a link
+      that jumps to another page of the original has nothing to point at in a
+      single-page file.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser reads the PDF and a PDF library on your device copies each
+      chosen page into a new document. The ZIP is built in memory and saved to
+      your device. A password-protected file asks for its password first; the
+      extracted pages have none.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Pulling out the signed page of a contract, one invoice from a statement,
+      the answer pages of a form, a few slides to share, or a handful of scans.
+    </p>
+    <ul>
+      <li>
+        <strong>Large page ranges</strong> make many files. For a stretch of
+        consecutive pages, Split PDF is neater.
+      </li>
+      <li>
+        <strong>Extracting does not shrink pages.</strong> Use
+        <a href="/compress-pdf">Compress PDF</a> if a single page is still
+        large.
+      </li>
+      <li>
+        <strong>Page numbers outside the file</strong> are ignored, and a range
+        that runs past the last page is skipped whole; check the total next to
+        the file name.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I extract pages from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, type the page numbers such as 2, 4-6, 9 and press Extract
+        & Download ZIP.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I extract one page from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Type its number, for example 7. You get a ZIP with one file, named after
+        your PDF and the page number.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Do the extracted pages come as one PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Each page is its own PDF inside a ZIP. For one PDF with several
+        pages, use Split PDF with a page range, or Delete Pages to remove the
+        rest.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does extracting reduce quality?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Pages are copied as they are, so text, images and graphics are
+        unchanged.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are bookmarks and links kept?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Comments and highlights on the page are kept. Bookmarks are not, and
+        links to other pages of the original have no target.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I extract pages from a password-protected PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. The tool asks for the password when you add the file. The extracted
+        pages have no password.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is extracting pages free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on file size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The pages are copied in your browser and the ZIP is saved to your
+        device.
+      </div>
+    </details>
+  </div>
+</section>

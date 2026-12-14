@@ -1,0 +1,289 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to compress a PDF to 200KB</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add one PDF or several</h3>
+      </div>
+      <p>Each file is shown with its size and page count.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="17" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="30">Level: Medium</text>
+          <rect class="f-accent" x="8" y="41" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="54">Target size: 200 KB</text>
+          <rect class="f-page" x="8" y="65" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="78">Compress PDF</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose a starting level</h3>
+      </div>
+      <p>
+        Medium for typed documents, High for scans. The 200 KB target is already
+        filled in.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Compress and save</h3>
+      </div>
+      <p>
+        One file is saved under its own name; several come as
+        compressed-pdfs.zip. Files that missed the target are listed.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get, level by level</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: an ID scan and a form of 1.4 megabytes, over a 200 kilobyte limit"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">id-and-form.pdf</text>
+        <text class="f-s" x="30" y="48">1.4 MB, 2 pages</text>
+        <text class="f-s" x="30" y="66">Limit: 200 KB</text>
+        <text class="f-s" x="160" y="50">Rejected by the</text>
+        <text class="f-s" x="160" y="66">upload form</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same two pages at 176 kilobytes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">id-and-form.pdf</text>
+        <text class="f-s" x="30" y="48">176 KB, 2 pages</text>
+        <text class="f-s" x="30" y="66">Under the limit</text>
+        <text class="f-s" x="160" y="50">Both pages</text>
+        <text class="f-s" x="160" y="66">still readable</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Where to start at a 200 KB target
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Your file</th>
+          <th scope="col">Start with</th>
+          <th scope="col">Then, if needed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Typed document, a few pages</td>
+          <td>Medium</td>
+          <td>Nothing more</td>
+        </tr>
+        <tr>
+          <td>Document with a logo or photo</td>
+          <td>Medium</td>
+          <td>High</td>
+        </tr>
+        <tr>
+          <td>One or two scanned pages</td>
+          <td>High</td>
+          <td>Convert to grayscale</td>
+        </tr>
+        <tr>
+          <td>Scan with no text layer</td>
+          <td>High and Rasterize pages</td>
+          <td>Fewer pages</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A 200KB cap sits between a plain text file and a full scan. It is a common
+      limit for application forms, ID uploads and support tickets, and it is
+      tight enough that the first try often lands just over. This page
+      compresses to that target in your browser, so you can try again with a
+      different level without a file ever being uploaded.
+    </p>
+
+    <h2 id="ladder">
+      Start with the level, then let the target finish the job
+    </h2>
+    <p>
+      The level sets how hard images are recompressed, and the target size makes
+      the tool keep going until the file fits. Pick the lightest level that
+      works: Medium for typed documents, High when the file is mostly scans. A
+      heavier level on a file that did not need it only costs sharpness.
+    </p>
+
+    <h2 id="one-file">Portals that take one file only</h2>
+    <p>
+      Many forms want the form and the ID in a single PDF. Combine them first
+      with <a href="/merge-pdf">Merge PDF</a> and compress the result: duplicate
+      fonts are then stored once, and you only have to reach 200KB one time
+      instead of twice. If you compress two files separately, each has to fit on
+      its own.
+    </p>
+
+    <h2 id="close">When the file ends up just over 200KB</h2>
+    <p>
+      The tool shows the smallest size it could reach. If that is within a few
+      percent of 200 KB, three small steps usually close the gap: switch to
+      High, turn on Convert to grayscale under Custom Settings, or drop a page
+      with <a href="/delete-pages">Delete Pages</a>. If it is far over, the file
+      is mostly color images and you may need to rescan at a lower resolution.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      This is the engine of <a href="/compress-pdf">Compress PDF</a> with the
+      target filled in. Images are recompressed and downsized, fonts are reduced
+      to the letters used and duplicates merged, and unused data is removed. All
+      of it runs in your browser.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Application and registration forms, ID and proof-of-address uploads,
+      support tickets, and school or club portals.
+    </p>
+    <ul>
+      <li>
+        <strong>Signed PDFs</strong> are not changed, as that would break the
+        signature.
+      </li>
+      <li><strong>Password-protected PDFs</strong> need the password first.</li>
+      <li>
+        <strong>Many-page color scans</strong> may not reach 200KB at a readable
+        quality; split them or send fewer pages.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I compress a PDF to 200KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, keep the 200 KB target, choose Medium or High and press
+        Compress PDF. Save the result when the message says it fits.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I compress several PDFs to 200KB at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Add all of them; each is compressed to the target and they download
+        as a ZIP. Files that could not reach it are listed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which level is best for 200KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Medium for typed documents, High for scans. The target keeps the best
+        quality that still fits.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is my PDF still over 200KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It is probably a color scan. Try High, grayscale, fewer pages, or rescan
+        at 150 dpi.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does compressing reduce print quality?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        A little for images, because they are downsized. For print, use a larger
+        target.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Should I merge files before compressing?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        If the portal wants one file, yes. Merged files share fonts, so the
+        total is smaller.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the text stay searchable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, unless you rasterize pages, which turns them into pictures.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Everything runs in your browser and the result is saved to your
+        device.
+      </div>
+    </details>
+  </div>
+</section>

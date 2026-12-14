@@ -1,0 +1,96 @@
+{
+  "slug": "combine-single-page",
+  "mainQuery": "combine pdf pages into one page",
+  "title": "Combine PDF Pages into One Page: Free, No Upload",
+  "description": "Combine PDF pages into one long page, stacked or side by side, with spacing and separator lines. Free, nothing is uploaded.",
+  "h1": "Combine PDF Pages into One Page",
+  "crumb": "Combine to Single Page",
+  "promise": "Combine PDF pages into one page: stack them top to bottom or put them side by side, with optional spacing and lines. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Stacked or side by side"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Combine to Single Page",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Vertical (top to bottom) or horizontal (left to right) layout",
+      "Spacing between pages, background color",
+      "Optional separator lines with thickness and color",
+      "Narrower pages are centered",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to combine PDF pages into one page"
+    },
+    {
+      "id": "result-example",
+      "label": "How the page is sized"
+    },
+    {
+      "id": "directions",
+      "label": "Stacked or side by side"
+    },
+    {
+      "id": "spacing",
+      "label": "Spacing, background and separator lines"
+    },
+    {
+      "id": "size-limit",
+      "label": "How many pages fit on one"
+    },
+    {
+      "id": "n-up",
+      "label": "Two pages on one sheet is a different job"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "n-up-pdf",
+      "icon": "grid",
+      "name": "N-up PDF",
+      "why": "Put 2, 4 or more pages on one normal sheet."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several PDFs, keeping separate pages."
+    },
+    {
+      "slug": "pdf-booklet",
+      "icon": "book",
+      "name": "PDF Booklet",
+      "why": "Arrange pages for a folded booklet."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the large result."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

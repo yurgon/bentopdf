@@ -1,0 +1,92 @@
+{
+  "slug": "compress-pdf-to-100kb",
+  "mainQuery": "compress pdf to 100kb",
+  "title": "Compress PDF to 100KB: Free, in Your Browser",
+  "description": "Compress a PDF to 100KB for upload portals. The target is preset; the tool says if the file cannot get that small. Free, nothing is uploaded.",
+  "h1": "Compress PDF to 100KB",
+  "crumb": "Compress PDF to 100KB",
+  "promise": "Compress PDF to 100KB for portals with a strict upload limit, and see at once if your file cannot go that low. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Target preset to 100 KB"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Compress PDF to 100KB",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Target size preset to 100 KB",
+      "Reports the smallest size reached when the target is out of reach",
+      "Grayscale and Rasterize pages options for scans",
+      "High level for the strongest image compression",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to compress a PDF to 100KB"
+    },
+    {
+      "id": "result-example",
+      "label": "What to expect at 100KB"
+    },
+    {
+      "id": "kb",
+      "label": "What 100 KB means here"
+    },
+    {
+      "id": "what-fits",
+      "label": "What actually fits in 100KB"
+    },
+    {
+      "id": "wont-fit",
+      "label": "If your file will not get to 100KB"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "All levels and settings for any size."
+    },
+    {
+      "slug": "compress-pdf-to-200kb",
+      "icon": "compress",
+      "name": "Compress PDF to 200KB",
+      "why": "A little more room for scans."
+    },
+    {
+      "slug": "delete-pages",
+      "icon": "file",
+      "name": "Delete Pages",
+      "why": "Drop pages the portal does not need."
+    },
+    {
+      "slug": "extract-pages",
+      "icon": "split",
+      "name": "Extract Pages",
+      "why": "Keep only the pages you must upload."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

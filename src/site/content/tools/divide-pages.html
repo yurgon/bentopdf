@@ -1,0 +1,287 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to split PDF pages in half</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>It stays on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="22" y="14" width="52" height="72" rx="3" />
+          <rect class="f-accent" x="86" y="14" width="52" height="72" rx="3" />
+          <path class="f-stroke" d="M80 8v84" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose the direction and pages</h3>
+      </div>
+      <p>
+        Vertical cuts down the middle into left and right pages; horizontal cuts
+        across into top and bottom. Leave the pages box empty or type all to
+        divide every page.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Divide and save</h3>
+      </div>
+      <p>
+        Press Divide Pages. The PDF downloads under its original name with every
+        divided page replaced by two.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get, and in what order</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a book scan with two book pages on each sheet"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">book.pdf, 10 pages</text>
+        <text class="f-s" x="30" y="48">Two book pages</text>
+        <text class="f-s" x="30" y="66">on each sheet</text>
+        <text class="f-s" x="160" y="50">Hard to read on</text>
+        <text class="f-s" x="160" y="66">a phone</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same scan with one book page per sheet"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">book.pdf, 20 pages</text>
+        <text class="f-s" x="30" y="48">Left page, then</text>
+        <text class="f-s" x="30" y="66">right page</text>
+        <text class="f-s" x="160" y="50">Easy to read in</text>
+        <text class="f-s" x="160" y="66">order</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        How a divided page turns into two
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Direction</th>
+          <th scope="col">Cut</th>
+          <th scope="col">First, then second</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vertical</td>
+          <td>Down the middle</td>
+          <td>Left half, right half</td>
+        </tr>
+        <tr>
+          <td>Horizontal</td>
+          <td>Across the middle</td>
+          <td>Top half, bottom half</td>
+        </tr>
+        <tr>
+          <td>Only pages 1-5</td>
+          <td>Those pages only</td>
+          <td>Other pages stay as they were</td>
+        </tr>
+        <tr>
+          <td>10 pages, all divided</td>
+          <td>Every page</td>
+          <td>20 pages in the result</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Splitting a PDF page in half comes up with book scans, where a flatbed or
+      a phone captured two pages of the book on each sheet, and with pages that
+      hold two forms, stubs or labels. This tool cuts each chosen page into two
+      at the exact middle and puts the halves one after the other. It does this
+      in your browser, so the file is not uploaded.
+    </p>
+
+    <h2 id="book-scans">Two book pages on each sheet</h2>
+    <p>
+      Choose Vertical (Left &amp; Right) and divide all pages. Each sheet
+      becomes a left page followed by a right page, so reading order is correct.
+      This is the common fix for a spread scan before you read it on a phone or
+      run
+      <a href="/ocr-pdf">OCR PDF</a>. If the scan is crooked, straighten or
+      rotate it first.
+    </p>
+
+    <h2 id="top-bottom">Tall pages: top and bottom</h2>
+    <p>
+      Horizontal cuts across the middle and puts the top half first. It suits a
+      sheet with two receipts or tickets stacked on it, or a tall poster you
+      want to print in two parts.
+    </p>
+
+    <h2 id="some-pages">Divide only some pages</h2>
+    <p>
+      Type pages such as 1-5, 8, 11-13 to divide just those. Every other page is
+      copied into the result in its original place. Leave the box blank, or
+      write <strong>all</strong>, to divide every page.
+    </p>
+
+    <h2 id="middle">Exactly in the middle, nowhere else</h2>
+    <p>
+      The cut is always at the midpoint of the page. If the content is
+      off-center or you need an uneven cut, use
+      <a href="/crop-pdf">Crop PDF</a> to choose the area. To split a PDF into
+      separate files, one page at a time, use
+      <a href="/split-pdf">Split PDF</a> instead: that tool works with whole
+      pages.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Each divided page is copied twice and each copy gets a different crop box,
+      so you see only one half of it. Nothing is drawn again: text stays
+      selectable, vector graphics stay sharp and images keep their resolution.
+      The other half still exists in the file but is hidden, and because each
+      divided page is stored twice, the file can grow. Run
+      <a href="/compress-pdf">Compress PDF</a> afterward if size matters.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Spread scans of books and magazines, pages with two columns of forms,
+      sheets of tickets or labels, and posters to be printed in parts.
+    </p>
+    <ul>
+      <li>
+        <strong>Books that read right to left</strong> still come out left half
+        first; there is no option to reverse the order.
+      </li>
+      <li>
+        <strong>Content crossing the middle</strong>, such as a picture over the
+        fold, is cut in two.
+      </li>
+      <li><strong>Password-protected PDFs</strong> need the password first.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I split PDF pages in half?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, choose Vertical or Horizontal, leave the pages box empty
+        and press Divide Pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I split a two-page book scan into single pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Choose Vertical (Left & Right) and divide all pages. Each sheet becomes
+        a left page followed by a right page.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is the difference between vertical and horizontal?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Vertical cuts down the middle into left and right pages. Horizontal cuts
+        across into top and bottom, with the top half first.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I divide only some pages?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes. Type a range such as 1-5, 8, 11-13. Other pages are copied
+        unchanged in their place.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I choose where the cut happens?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No, it is always the exact middle. For another place use Crop PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does dividing reduce quality?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Pages are copied and cropped, not drawn again, so text and images
+        are unchanged.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How many pages will the result have?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Each divided page becomes two, so 10 pages with all divided give 20.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">No. The pages are divided in your browser.</div>
+    </details>
+  </div>
+</section>

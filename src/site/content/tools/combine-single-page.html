@@ -1,0 +1,296 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to combine PDF pages into one page</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>All of its pages will go onto one.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="17" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="30">Layout: Vertical</text>
+          <rect class="f-page" x="8" y="41" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="54">Spacing: 0</text>
+          <rect class="f-page" x="8" y="65" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="78">Separator lines: off</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose the layout</h3>
+      </div>
+      <p>
+        Vertical stacks pages top to bottom, horizontal puts them left to right.
+        Spacing, background color and separator lines are optional.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Combine and save</h3>
+      </div>
+      <p>
+        Press Combine Pages. The one-page PDF downloads under the original file
+        name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get, and how it is sized</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a three page PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">sheets.pdf, 3 pages</text>
+        <text class="f-s" x="30" y="48">Page 1</text>
+        <text class="f-s" x="30" y="66">Page 2, page 3</text>
+        <text class="f-s" x="160" y="50">Scroll through</text>
+        <text class="f-s" x="160" y="66">three pages</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: one tall page with all three stacked"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">sheets.pdf, 1 page</text>
+        <text class="f-s" x="30" y="48">Pages 1 to 3 in</text>
+        <text class="f-s" x="30" y="66">one column</text>
+        <text class="f-s" x="160" y="50">Scroll once, no</text>
+        <text class="f-s" x="160" y="66">page breaks</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        How the combined page gets its size
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Layout</th>
+          <th scope="col">Width of the new page</th>
+          <th scope="col">Height of the new page</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vertical</td>
+          <td>The widest page</td>
+          <td>All heights plus spacing</td>
+        </tr>
+        <tr>
+          <td>Horizontal</td>
+          <td>All widths plus spacing</td>
+          <td>The tallest page</td>
+        </tr>
+        <tr>
+          <td>Narrower pages</td>
+          <td>Centered</td>
+          <td>Centered when horizontal</td>
+        </tr>
+        <tr>
+          <td>Spacing</td>
+          <td>In PDF points, 72 to an inch</td>
+          <td>Filled with the background color</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      To combine PDF pages into one page is to stitch them into one continuous
+      sheet, like a long scroll. People do it for long receipts or chats saved
+      as PDF, wide tables split across pages, and sheets they want to read
+      without page breaks. This tool places every page on one new page, in your
+      browser, so the file is not uploaded. If you only want two or four small
+      pages on a normal sheet, see the N-up section below.
+    </p>
+
+    <h2 id="directions">Stacked or side by side</h2>
+    <p>
+      Vertical, the default, puts the pages in one column, top to bottom. The
+      new page is as wide as the widest source page and narrower pages are
+      centered. Horizontal puts them in a row from left to right, and shorter
+      pages are centered vertically.
+    </p>
+
+    <h2 id="spacing">Spacing, background and separator lines</h2>
+    <p>
+      Spacing is 0 by default. A value adds a gap between pages, measured in PDF
+      points (72 to an inch), although the field is labeled pixels. The
+      background color fills the whole page underneath, so it shows in the gaps
+      and beside narrower pages; white, the default, draws nothing. Separator
+      lines run through the middle of each gap, with a thickness from 0.5 up and
+      their own color.
+    </p>
+
+    <h2 id="size-limit">How many pages fit on one</h2>
+    <p>
+      A stack of pages grows tall. A Letter page is 792 points high, so 18 pages
+      is already about 198 inches, and many viewers do not display pages much
+      beyond 200 inches. Combine long documents in parts if your viewer shows a
+      blank or an error. Wide rows of pages have the same limit.
+    </p>
+
+    <h2 id="n-up">Two pages on one sheet is a different job</h2>
+    <p>
+      Combining into one long page is not the same as putting two or four pages
+      on a normal sheet for printing. For that, use
+      <a href="/n-up-pdf">N-up PDF</a>. For separate PDFs that you want in one
+      file, use <a href="/merge-pdf">Merge PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Each page is drawn in your browser at twice its size, turned into an image
+      and placed on the new page. The result is a picture of your pages, not
+      live text, so you cannot select or search it. Keep the original PDF if you
+      need text, and expect a larger file;
+      <a href="/compress-pdf">Compress PDF</a>
+      can bring it down.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Long receipts and chats saved page by page, wide spreadsheets printed
+      across pages, and sheets to read without page breaks.
+    </p>
+    <ul>
+      <li>
+        <strong>Text becomes a picture</strong>, so it cannot be copied or
+        searched.
+      </li>
+      <li><strong>Links and form fields</strong> do not carry over.</li>
+      <li>
+        <strong>Very long documents</strong> may produce a page too large for
+        some viewers.
+      </li>
+      <li><strong>Password-protected PDFs</strong> need the password first.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I combine PDF pages into one page?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, keep the layout on Vertical and press Combine Pages. All
+        pages are stacked on one tall page.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I put the pages side by side?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Choose Horizontal (Left to Right). Pages go in a row and shorter
+        ones are centered.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I add a gap or a line between pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Set Spacing for a gap and turn on Add Separator Lines, which has
+        its own thickness and color.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the text stay selectable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Each page is turned into an image, so the result is a picture of
+        your pages. Keep the original if you need text.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is there a limit on the number of pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The tool has none, but the page grows with every one you add, and many
+        viewers cannot show a page beyond about 200 inches.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How is this different from N-up?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        N-up puts several pages on a normal sheet. This makes one very long or
+        wide page. Use N-up PDF for the first.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the file larger than the original?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Pages are stored as images. Run Compress PDF on the result to shrink it.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">No. The pages are combined in your browser.</div>
+    </details>
+  </div>
+</section>

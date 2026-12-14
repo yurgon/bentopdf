@@ -1,0 +1,92 @@
+{
+  "slug": "compress-pdf-to-200kb",
+  "mainQuery": "compress pdf to 200kb",
+  "title": "Compress PDF to 200KB: Free, No Upload",
+  "description": "Compress a PDF to 200KB for application forms and ID uploads. Several files at once, nothing is uploaded, free and without an account.",
+  "h1": "Compress PDF to 200KB",
+  "crumb": "Compress PDF to 200KB",
+  "promise": "Compress PDF to 200KB for forms and portals that cap uploads, with text, links and forms still working. Everything runs on your device.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Target preset to 200 KB"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Compress PDF to 200KB",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Target size preset to 200 KB",
+      "Medium or High level, chosen by what the file contains",
+      "Several files at once, saved as a ZIP",
+      "Tells you when the file is still above the target",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to compress a PDF to 200KB"
+    },
+    {
+      "id": "result-example",
+      "label": "Which level to start with"
+    },
+    {
+      "id": "ladder",
+      "label": "Start with the level"
+    },
+    {
+      "id": "one-file",
+      "label": "Portals that take one file only"
+    },
+    {
+      "id": "close",
+      "label": "When the file ends up just over 200KB"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "All levels and settings for any size."
+    },
+    {
+      "slug": "compress-pdf-to-100kb",
+      "icon": "compress",
+      "name": "Compress PDF to 100KB",
+      "why": "For an even smaller limit."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join a form and its scan into one file."
+    },
+    {
+      "slug": "compress-pdf-to-500kb",
+      "icon": "compress",
+      "name": "Compress PDF to 500KB",
+      "why": "When 200KB is more than you need."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

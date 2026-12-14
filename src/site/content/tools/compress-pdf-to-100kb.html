@@ -1,0 +1,319 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to compress a PDF to 100KB</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the PDF</h3>
+      </div>
+      <p>
+        The page count and current size are shown. Only a few pages of text fit
+        100KB comfortably.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="17" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="30">Level: High</text>
+          <rect class="f-accent" x="8" y="41" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="54">Target size: 100 KB</text>
+          <rect class="f-page" x="8" y="65" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="78">Grayscale: on</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Keep the 100 KB target</h3>
+      </div>
+      <p>
+        It is already filled in. For a tight limit choose High, and for a scan
+        turn on Convert to grayscale under Custom Settings.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Compress and read the message</h3>
+      </div>
+      <p>
+        The message says whether the file fits or how small it got. Then upload
+        the saved copy to the portal.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get, and what to expect</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a resume PDF of 412 kilobytes that a portal rejects"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">resume.pdf, 412 KB</text>
+        <text class="f-s" x="30" y="48">Upload limit: 100 KB</text>
+        <text class="f-s" x="30" y="66">Rejected</text>
+        <text class="f-s" x="160" y="50">Photo and embedded</text>
+        <text class="f-s" x="160" y="66">fonts add the weight</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same resume at 78 kilobytes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">resume.pdf, 78 KB</text>
+        <text class="f-s" x="30" y="48">Text still selectable</text>
+        <text class="f-s" x="30" y="66">Accepted</text>
+        <text class="f-s" x="160" y="50">Same pages,</text>
+        <text class="f-s" x="160" y="66">lighter photo</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What usually happens at a 100 KB target
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Kind of PDF</th>
+          <th scope="col">Usually at 100 KB</th>
+          <th scope="col">If it does not fit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>A few typed pages, no photos</td>
+          <td>Fits with no visible change</td>
+          <td>Nothing to do</td>
+        </tr>
+        <tr>
+          <td>Typed pages with a logo or photo</td>
+          <td>Fits, picture a little softer</td>
+          <td>High level</td>
+        </tr>
+        <tr>
+          <td>One scanned page</td>
+          <td>Often fits, image clearly softer</td>
+          <td>Grayscale, Rasterize pages</td>
+        </tr>
+        <tr>
+          <td>Several scanned color pages</td>
+          <td>Usually does not fit</td>
+          <td>Fewer pages, or a rescan</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A limit of 100KB is small: about the size of one phone photo thumbnail.
+      Upload portals set it for CVs, application forms and ID pages, and they
+      often reject a bigger file with no useful message. This page compresses a
+      PDF in your browser toward exactly that target, so a passport scan or a
+      form never leaves your device, and it tells you honestly when 100KB is out
+      of reach.
+    </p>
+
+    <h2 id="kb">What 100 KB means here</h2>
+    <p>
+      The tool counts 1 KB as 1,024 bytes, so 100 KB is 102,400 bytes. Some
+      portals count 1,000 bytes to the kilobyte and would see that file as
+      slightly over. If a portal is strict, type 95 in the target box and leave
+      yourself some margin. Check the size in your file manager too, which may
+      count the other way.
+    </p>
+
+    <h2 id="what-fits">What actually fits in 100KB</h2>
+    <p>
+      Text is cheap and pictures are expensive. A few typed pages usually fit
+      with no visible change, because the compressor keeps only the letters each
+      font uses and drops unused data. A photo or scan has to be recompressed
+      and shrunk, and at this size the image gets noticeably softer. Read the
+      result at full zoom before you upload it.
+    </p>
+    <p>
+      A PDF made on a computer is much lighter than the same page scanned: a
+      typed form can be a fraction of the size of its scan. If you can export
+      the PDF from the original document instead of scanning it, do that first.
+    </p>
+
+    <h2 id="wont-fit">If your file will not get to 100KB</h2>
+    <p>
+      When the file stays above the target, the tool says so and shows the
+      smallest size it reached. Work through these, one at a time:
+    </p>
+    <ol>
+      <li>Pick the High level and compress again.</li>
+      <li>
+        Open Custom Settings and turn on <strong>Convert to grayscale</strong>.
+        Color is a large part of a scan's weight.
+      </li>
+      <li>
+        For a scan with no text layer, turn on
+        <strong>Rasterize pages to images</strong>. Pages that have selectable
+        text are skipped unless Override content protection is also on, and then
+        their text becomes a picture, so use that only if the portal does not
+        need to search it.
+      </li>
+      <li>
+        Upload only the pages the portal asks for.
+        <a href="/extract-pages">Extract Pages</a> and
+        <a href="/delete-pages">Delete Pages</a> cut the rest.
+      </li>
+      <li>Rescan at 150 dpi in grayscale instead of 300 dpi in color.</li>
+    </ol>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      The same compressor as <a href="/compress-pdf">Compress PDF</a> runs on
+      your device. With a target set, it tries stronger settings step by step
+      and stops at the strongest-quality result that fits. Text stays text, and
+      nothing is sent to a server. Digitally signed PDFs are not touched,
+      because any change would break the signature.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Job application portals, exam and admission forms, government and visa
+      sites, and any web form with a tiny attachment limit.
+    </p>
+    <ul>
+      <li>
+        <strong>Already compressed PDFs</strong> gain little a second time.
+      </li>
+      <li>
+        <strong>Long color scans</strong> usually cannot reach 100KB at any
+        quality you would want to send.
+      </li>
+      <li>
+        <strong>Password-protected PDFs</strong> need the password, and the
+        compressed copy has none.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I compress a PDF to 100KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, keep the 100 KB target, choose High for a scan, press
+        Compress PDF and check the message. If the file fits, upload the saved
+        copy.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How can I reduce a PDF to 100KB without losing quality?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        A typed document usually fits with no visible change. A scan or photo
+        has to lose some sharpness to get that small, so check the result at
+        full zoom.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why will my PDF not go below 100KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It probably holds color scans or photos. Try High, grayscale and
+        Rasterize pages, remove pages you do not need, or rescan at a lower
+        resolution.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is 100 KB the same as 100KB?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes. The tool uses 1 KB = 1,024 bytes; if a portal counts 1,000 bytes,
+        type a slightly lower target such as 95.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I compress a scanned PDF to 100KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        One page often can be. Several color pages usually cannot. Grayscale and
+        Rasterize pages help the most.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the text still be selectable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, unless you rasterize pages. That option turns pages into pictures,
+        and for pages with text it needs Override content protection.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if the portal also limits page count?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Use Extract Pages or Delete Pages to keep only the pages it asks for,
+        then compress.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Compression runs in your browser and the result is saved to your
+        device.
+      </div>
+    </details>
+  </div>
+</section>

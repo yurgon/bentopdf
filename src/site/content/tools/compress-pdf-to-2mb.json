@@ -1,0 +1,88 @@
+{
+  "slug": "compress-pdf-to-2mb",
+  "mainQuery": "compress pdf to 2mb",
+  "title": "Compress PDF to 2MB: Gentle Compression, Free",
+  "description": "Compress a PDF to 2MB with the lightest settings that work, ideal for phone scans and photos. Free, in your browser, nothing is uploaded.",
+  "h1": "Compress PDF to 2MB",
+  "crumb": "Compress PDF to 2MB",
+  "promise": "Compress PDF to 2MB with the lightest settings that work, so phone scans and photos stay clear. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Free, no account", "Target preset to 2 MB"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Compress PDF to 2MB",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Target size preset to 2 MB",
+      "Low and Lossless levels for minimal quality loss",
+      "Finds the best quality that fits under the target",
+      "Tells you when the file is above the target",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to compress a PDF to 2MB"
+    },
+    {
+      "id": "result-example",
+      "label": "Choosing how much to give up"
+    },
+    {
+      "id": "gentle",
+      "label": "Use the lightest level"
+    },
+    {
+      "id": "phone",
+      "label": "Phone scans and photos in a PDF"
+    },
+    {
+      "id": "over",
+      "label": "If the file is still over 2MB"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "All levels and settings for any size."
+    },
+    {
+      "slug": "compress-pdf-to-1mb",
+      "icon": "compress",
+      "name": "Compress PDF to 1MB",
+      "why": "For a stricter limit."
+    },
+    {
+      "slug": "image-to-pdf",
+      "icon": "image",
+      "name": "Images to PDF",
+      "why": "Make a PDF from photos first."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join pages into one file before compressing."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

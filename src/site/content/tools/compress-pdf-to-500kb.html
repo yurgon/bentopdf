@@ -1,0 +1,282 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to compress a PDF to 500KB</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the PDF</h3>
+      </div>
+      <p>Note its page count: that decides how much room each page gets.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="17" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="30">Level: Medium</text>
+          <rect class="f-accent" x="8" y="41" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="54">Target size: 500 KB</text>
+          <rect class="f-page" x="8" y="65" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="78">Compress PDF</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Start with Medium</h3>
+      </div>
+      <p>
+        The target is set to 500 KB. Medium is often enough; move to High only
+        if the file does not fit.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Compress and check the result</h3>
+      </div>
+      <p>The message tells you whether the file fits. Save it and upload it.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get, and a page budget</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a 12 page application packet of 3.2 megabytes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">packet.pdf, 12 pages</text>
+        <text class="f-s" x="30" y="48">3.2 MB</text>
+        <text class="f-s" x="30" y="66">Limit: 500 KB</text>
+        <text class="f-s" x="160" y="50">About 270 KB for</text>
+        <text class="f-s" x="160" y="66">each page</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same 12 pages at 438 kilobytes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">packet.pdf, 12 pages</text>
+        <text class="f-s" x="30" y="48">438 KB</text>
+        <text class="f-s" x="30" y="66">Under the limit</text>
+        <text class="f-s" x="160" y="50">About 37 KB for</text>
+        <text class="f-s" x="160" y="66">each page</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Space per page when the whole file must stay under 500 KB
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Pages in the file</th>
+          <th scope="col">About per page</th>
+          <th scope="col">What that allows</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1 to 2</td>
+          <td>250 to 500 KB</td>
+          <td>A good scan or a photo</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>About 100 KB</td>
+          <td>Typed pages with some pictures</td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>About 50 KB</td>
+          <td>Mostly text, small images</td>
+        </tr>
+        <tr>
+          <td>25</td>
+          <td>About 20 KB</td>
+          <td>Text only</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      500KB sounds like plenty until a scan or a photo is involved. The useful
+      way to think about it is as a budget: the whole file has to fit in half a
+      megabyte, so every page gets its share. This page compresses toward that
+      target in your browser and helps you see in advance whether your file is
+      realistic.
+    </p>
+
+    <h2 id="budget">Divide the limit by the number of pages</h2>
+    <p>
+      Divide 500 KB by the page count to see what each page can weigh. Ten pages
+      leave about 50 KB each, which a typed page easily meets and a color scan
+      does not. The table above shows the picture: the more pages, the less
+      image each can carry. If the budget looks impossible, change the file
+      before you compress it.
+    </p>
+
+    <h2 id="which-pages">Send fewer pages instead of squeezing all of them</h2>
+    <p>
+      Heavy compression makes every page worse. Removing the pages nobody needs
+      often saves more with no loss: use
+      <a href="/delete-pages">Delete Pages</a> for cover sheets and blanks, or
+      <a href="/extract-pages">Extract Pages</a> to pull out just the pages the
+      form asks for.
+    </p>
+
+    <h2 id="scans">Scans: grayscale and rasterizing</h2>
+    <p>
+      A scan is a set of page-sized pictures. Convert to grayscale (under Custom
+      Settings) removes color and usually saves a lot. Rasterize pages to images
+      rebuilds each page as one optimized picture; it is meant for scans without
+      text and skips pages that have selectable text unless Override content
+      protection is on. If you scan yourself, 150 dpi grayscale is plenty for
+      reading.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      The compressor of <a href="/compress-pdf">Compress PDF</a> recompresses
+      images, reduces fonts to the letters used, merges duplicates and removes
+      unused data. With a target, it raises the strength until the file fits and
+      keeps the best quality that does. It all runs on your device.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Job and school applications, benefit and insurance claims, document
+      uploads on government and bank websites.
+    </p>
+    <ul>
+      <li>
+        <strong>A file that is already tight</strong> may only shrink a little
+        more.
+      </li>
+      <li>
+        <strong>Signed PDFs</strong> are not changed, because that would break
+        the signature.
+      </li>
+      <li>
+        <strong>Long color scans</strong> may need to be split into parts that
+        each fit.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I compress a PDF to 500KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, keep the 500 KB target, choose Medium and press Compress
+        PDF. Raise it to High if the message says the file is still too big.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How many pages fit in 500KB?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        It depends on what is on them. Text pages are tiny, so dozens fit. Color
+        scans use most of the space, and a handful may be all that fits.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is my 500KB PDF target not reached?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The file is probably too many color images for the limit. Try High and
+        grayscale, or send fewer pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I compress a scanned PDF to 500KB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Usually yes for a few pages. Use High, Convert to grayscale and, for
+        scans without text, Rasterize pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is 500 KB the same as 0.5 MB?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        About. The tool counts 1 KB as 1,024 bytes and 1 MB as 1,024 KB, so 500
+        KB is slightly under 0.5 MB.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will quality suffer?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Images lose some sharpness at the stronger levels. Text stays sharp
+        because it is not turned into pictures.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I compress several files at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. They each go to the target and download as a ZIP.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. They are compressed in your browser and saved to your device.
+      </div>
+    </details>
+  </div>
+</section>

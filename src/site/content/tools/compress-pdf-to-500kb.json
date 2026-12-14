@@ -1,0 +1,92 @@
+{
+  "slug": "compress-pdf-to-500kb",
+  "mainQuery": "compress pdf to 500kb",
+  "title": "Compress PDF to 500KB: Free, No Upload",
+  "description": "Compress a PDF to 500KB with a page budget in mind: scans, CVs and multi-page forms. Free, in your browser, nothing is uploaded.",
+  "h1": "Compress PDF to 500KB",
+  "crumb": "Compress PDF to 500KB",
+  "promise": "Compress PDF to 500KB for multi-page forms, CVs and scans, with text, links and forms still working. Nothing leaves your device.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Target preset to 500 KB"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Compress PDF to 500KB",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Target size preset to 500 KB",
+      "Four compression levels and custom settings",
+      "Convert to grayscale and Rasterize pages for scans",
+      "Reports when the file is above the target",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to compress a PDF to 500KB"
+    },
+    {
+      "id": "result-example",
+      "label": "A page budget for 500KB"
+    },
+    {
+      "id": "budget",
+      "label": "Divide the limit by the pages"
+    },
+    {
+      "id": "which-pages",
+      "label": "Fewer pages beat harsher compression"
+    },
+    {
+      "id": "scans",
+      "label": "Scans: grayscale and rasterizing"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "All levels and settings for any size."
+    },
+    {
+      "slug": "compress-pdf-to-200kb",
+      "icon": "compress",
+      "name": "Compress PDF to 200KB",
+      "why": "For a stricter limit."
+    },
+    {
+      "slug": "compress-pdf-to-1mb",
+      "icon": "compress",
+      "name": "Compress PDF to 1MB",
+      "why": "For longer documents."
+    },
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Upload a long file in several parts."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

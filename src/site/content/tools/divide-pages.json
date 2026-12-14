@@ -1,0 +1,96 @@
+{
+  "slug": "divide-pages",
+  "mainQuery": "split pdf pages in half",
+  "title": "Split PDF Pages in Half: Divide Pages, Free",
+  "description": "Split PDF pages in half, left and right or top and bottom. Fix book scans with two pages per sheet. Free, nothing is uploaded.",
+  "h1": "Split PDF Pages in Half",
+  "crumb": "Divide Pages",
+  "promise": "Split PDF pages in half, down the middle or across it, for all pages or only the ones you choose. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Left and right, or top and bottom"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Divide Pages",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Vertical split into left and right halves, or horizontal into top and bottom",
+      "Divide all pages or only a range such as 1-5, 8, 11-13",
+      "Undivided pages stay in place",
+      "Halves are made with crop boxes, nothing is re-rendered",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to split PDF pages in half"
+    },
+    {
+      "id": "result-example",
+      "label": "The two halves, in order"
+    },
+    {
+      "id": "book-scans",
+      "label": "Two book pages on each sheet"
+    },
+    {
+      "id": "top-bottom",
+      "label": "Tall pages: top and bottom"
+    },
+    {
+      "id": "some-pages",
+      "label": "Divide only some pages"
+    },
+    {
+      "id": "middle",
+      "label": "Exactly in the middle, nowhere else"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Cut a PDF into separate files by page."
+    },
+    {
+      "slug": "crop-pdf",
+      "icon": "file",
+      "name": "Crop PDF",
+      "why": "Cut at a place that is not the middle."
+    },
+    {
+      "slug": "rotate-pdf",
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "why": "Turn pages the right way up first."
+    },
+    {
+      "slug": "pdf-booklet",
+      "icon": "book",
+      "name": "PDF Booklet",
+      "why": "The opposite job: sheets folded into a booklet."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

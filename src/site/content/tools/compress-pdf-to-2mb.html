@@ -1,0 +1,277 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to compress a PDF to 2MB</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the PDF</h3>
+      </div>
+      <p>Its size is shown next to the name.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="17" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="30">Level: Low (best quality)</text>
+          <rect class="f-page" x="8" y="41" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="54">Target size: 2 MB</text>
+          <rect class="f-page" x="8" y="65" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="78">Compress PDF</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Try the gentlest level first</h3>
+      </div>
+      <p>
+        Choose Low (Best Quality). With the 2 MB target in place, the tool still
+        strengthens the compression if it has to.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Compress and save</h3>
+      </div>
+      <p>Press Compress PDF and save the copy that fits.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get, and what stays</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a 5.8 megabyte PDF of phone photos"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">receipts.pdf, 5.8 MB</text>
+        <text class="f-s" x="30" y="48">6 phone photos</text>
+        <text class="f-s" x="30" y="66">Limit: 2 MB</text>
+        <text class="f-s" x="160" y="50">Each photo is 3000</text>
+        <text class="f-s" x="160" y="66">pixels wide</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF at 1.7 megabytes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">receipts.pdf, 1.7 MB</text>
+        <text class="f-s" x="30" y="48">6 pages</text>
+        <text class="f-s" x="30" y="66">Under 2 MB</text>
+        <text class="f-s" x="160" y="50">Text on the receipts</text>
+        <text class="f-s" x="160" y="66">still readable</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Levels to try for a 2 MB target, gentlest first
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col">What it gives up</th>
+          <th scope="col">Try it when</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lossless</td>
+          <td>Nothing in the images</td>
+          <td>The file is only a little over</td>
+        </tr>
+        <tr>
+          <td>Low</td>
+          <td>A little image detail</td>
+          <td>Print quality still matters</td>
+        </tr>
+        <tr>
+          <td>Medium</td>
+          <td>Image detail beyond screen needs</td>
+          <td>The file is several times too big</td>
+        </tr>
+        <tr>
+          <td>High</td>
+          <td>Visible softness in photos</td>
+          <td>Nothing else reached 2 MB</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      2MB is a generous limit, so the goal is to give up as little as possible
+      to get under it. Files that exceed it are usually photos turned into a PDF
+      on a phone, or scans at 300 dpi or more. This page compresses to a 2MB
+      target in your browser and starts from the gentlest settings, so pages
+      stay close to the original.
+    </p>
+
+    <h2 id="gentle">Use the lightest level that gets you under 2MB</h2>
+    <p>
+      Lossless removes unused data and duplicate fonts and leaves images as they
+      are. It is worth a try if the file is only a little over. Low recompresses
+      images lightly and suits documents you may print. With the target filled
+      in, the tool raises the strength by itself when a level is not enough, so
+      starting gentle costs only a few seconds.
+    </p>
+
+    <h2 id="phone">Phone scans and photos in a PDF</h2>
+    <p>
+      A phone camera takes pictures of 3,000 pixels or more across, far beyond
+      what a page needs. A PDF built from them is heavy, and shrinking the
+      pictures is the whole job. If you are still assembling the file, make it
+      from photos with <a href="/image-to-pdf">Images to PDF</a> and compress
+      once at the end, not several times.
+    </p>
+
+    <h2 id="over">If the file is still over 2MB</h2>
+    <p>
+      The result message shows the smallest size reached. Next steps: choose
+      Medium, then High; turn on Convert to grayscale under Custom Settings for
+      black and white documents; delete pages that are not needed with
+      <a href="/delete-pages">Delete Pages</a>; or
+      <a href="/split-pdf">split the file</a> and send the parts separately.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      It is the compressor of <a href="/compress-pdf">Compress PDF</a> with the
+      target preset. Images are recompressed and resampled, fonts are reduced to
+      the letters used and merged, and unused data is removed. Nothing leaves
+      your device.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Email attachments to strict servers, application and claim portals,
+      receipts and expense uploads, school submissions.
+    </p>
+    <ul>
+      <li>
+        <strong>Digitally signed PDFs</strong> are not changed, as this would
+        break the signature.
+      </li>
+      <li><strong>Password-protected PDFs</strong> need the password first.</li>
+      <li>
+        <strong>A PDF that is mostly text</strong> is small already; it will not
+        shrink much.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I compress a PDF to 2MB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, choose Low or Medium, keep the 2 MB target and press
+        Compress PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which level is best for 2MB?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        The gentlest that gets under the limit: try Lossless, then Low, then
+        Medium. The target raises the strength automatically if needed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will a 2MB PDF still print well?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes for most documents, particularly at Low. Photos meant for large
+        prints may need a bigger target.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is my PDF from my phone so large?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Phone photos are very high resolution. A PDF made from them keeps all
+        those pixels until you compress it.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if the file will not get under 2MB?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Use High or grayscale, remove pages, or split the PDF into parts.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does compression change my text?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Text stays text, so it can still be searched and copied, and links
+        and forms keep working.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I compress several PDFs at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">Yes. They download together as a ZIP.</div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">No. Compression runs in your browser.</div>
+    </details>
+  </div>
+</section>

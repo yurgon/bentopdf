@@ -1,0 +1,88 @@
+{
+  "slug": "compress-pdf-to-1mb",
+  "mainQuery": "compress pdf to 1mb",
+  "title": "Compress PDF to 1MB: Keep It Sharp, Free",
+  "description": "Compress a PDF to 1MB while keeping pages readable: reports, slides and forms. The target keeps the best quality that fits. Nothing is uploaded.",
+  "h1": "Compress PDF to 1MB",
+  "crumb": "Compress PDF to 1MB",
+  "promise": "Compress PDF to 1MB and keep the best quality that fits: text, links and forms keep working. Everything runs on your device.",
+  "facts": ["Nothing is uploaded", "Free, no account", "Target preset to 1 MB"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Compress PDF to 1MB",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Target size preset to 1 MB",
+      "Finds the best quality that fits under the target",
+      "Four compression levels and custom settings",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to compress a PDF to 1MB"
+    },
+    {
+      "id": "result-example",
+      "label": "What 1MB asks of each file"
+    },
+    {
+      "id": "keep-quality",
+      "label": "Keep as much quality as the limit allows"
+    },
+    {
+      "id": "long-files",
+      "label": "Long documents: do the arithmetic first"
+    },
+    {
+      "id": "mb",
+      "label": "1 MB, 1,000 KB or 1,024 KB"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "All levels and settings for any size."
+    },
+    {
+      "slug": "compress-pdf-to-500kb",
+      "icon": "compress",
+      "name": "Compress PDF to 500KB",
+      "why": "For a stricter limit."
+    },
+    {
+      "slug": "compress-pdf-to-2mb",
+      "icon": "compress",
+      "name": "Compress PDF to 2MB",
+      "why": "When you can keep more quality."
+    },
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Cut a long document into parts that each fit."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

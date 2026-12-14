@@ -1,0 +1,96 @@
+{
+  "slug": "compress-pdf-for-email",
+  "mainQuery": "compress pdf for email",
+  "title": "Compress PDF for Email: Fit Any Attachment Limit",
+  "description": "Compress a PDF for email in your browser. The target starts at 10 MB; set your provider's limit. Free, no account, nothing is uploaded.",
+  "h1": "Compress PDF for Email",
+  "crumb": "Compress PDF for email",
+  "promise": "Compress PDF for email: get the file under your provider's attachment limit, with text, links and forms still working. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Starts at a 10 MB target"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Compress PDF for Email",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Target size preset to 10 MB, change it to any KB or MB value",
+      "Four compression levels and custom settings",
+      "Tells you when the file is still above the target",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to compress a PDF for email"
+    },
+    {
+      "id": "result-example",
+      "label": "Attachment limits at a glance"
+    },
+    {
+      "id": "limits",
+      "label": "Why 25 MB means about 18 MB"
+    },
+    {
+      "id": "pick-target",
+      "label": "Pick a target size"
+    },
+    {
+      "id": "make-smaller",
+      "label": "What usually makes the difference"
+    },
+    {
+      "id": "too-big",
+      "label": "When the file will not get small enough"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "All levels and settings, for any size limit."
+    },
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Send a file that will not shrink enough in parts."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Put several attachments into one file first."
+    },
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password before you send it."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "extract-pages",
+  "mainQuery": "extract pages from pdf",
+  "title": "Extract Pages from a PDF: Free, in Your Browser",
+  "description": "Extract pages from a PDF by number, such as 2, 4-6, 9. Each page is saved as its own PDF in a ZIP. Free, no account, nothing is uploaded.",
+  "h1": "Extract Pages from a PDF",
+  "crumb": "Extract Pages",
+  "promise": "Extract pages from PDF files by typing their numbers: each page is saved as its own PDF in one ZIP. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Free, no account", "One PDF per page"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Extract Pages",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Type page numbers and ranges such as 2, 4-6, 9",
+      "Each page saved as its own PDF, named report_page_4.pdf",
+      "All pages packed in one ZIP",
+      "Pages are copied, not re-rendered, so quality is unchanged",
+      "Asks for the password of a protected PDF; runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to extract pages from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "zip",
+      "label": "One PDF per page, in a ZIP"
+    },
+    {
+      "id": "one-file",
+      "label": "Want the pages together in one PDF?"
+    },
+    {
+      "id": "order",
+      "label": "Different order, repeats and rotation"
+    },
+    {
+      "id": "quality",
+      "label": "Quality, links and bookmarks"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Keep the chosen pages together in one PDF."
+    },
+    {
+      "slug": "delete-pages",
+      "icon": "file",
+      "name": "Delete Pages",
+      "why": "Remove pages and keep the rest as one file."
+    },
+    {
+      "slug": "organize-pdf",
+      "icon": "grid",
+      "name": "Organize PDF",
+      "why": "Reorder, copy or rotate pages."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Put extracted pages back together."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

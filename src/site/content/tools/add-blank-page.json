@@ -1,0 +1,92 @@
+{
+  "slug": "add-blank-page",
+  "mainQuery": "add blank page to pdf",
+  "title": "Add a Blank Page to a PDF: Free, in Your Browser",
+  "description": "Add a blank page to a PDF at any position, one or several at once. Blank pages match page 1. Free, no account, nothing is uploaded.",
+  "h1": "Add a Blank Page to a PDF",
+  "crumb": "Add Blank Page",
+  "promise": "Add blank page to PDF files at the position you choose, one or several at a time, sized like page 1. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Matches the size of page 1"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Add Blank Page",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Choose the position with the Insert after page field; 0 is the start",
+      "Add one or several blank pages at once",
+      "Blank pages copy the size of the first page",
+      "Saved under the original file name",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to add a blank page to a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "Where the blank page goes"
+    },
+    {
+      "id": "position",
+      "label": "How the position works"
+    },
+    {
+      "id": "several",
+      "label": "Several blank pages, or blanks in several places"
+    },
+    {
+      "id": "size",
+      "label": "Size of the blank page"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "organize-pdf",
+      "icon": "grid",
+      "name": "Organize PDF",
+      "why": "Arrange pages visually and add several blanks."
+    },
+    {
+      "slug": "remove-blank-pages",
+      "icon": "file",
+      "name": "Remove Blank Pages",
+      "why": "Take blank pages out again."
+    },
+    {
+      "slug": "page-numbers",
+      "icon": "hash",
+      "name": "Page Numbers",
+      "why": "Number the pages after you add blanks."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several PDFs into one."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

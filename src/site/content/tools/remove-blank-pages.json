@@ -1,0 +1,92 @@
+{
+  "slug": "remove-blank-pages",
+  "mainQuery": "remove blank pages from pdf",
+  "title": "Remove Blank Pages from a PDF: Free, No Upload",
+  "description": "Remove blank pages from a PDF: detect them, check the thumbnails, then delete. Adjustable sensitivity, free, nothing is uploaded.",
+  "h1": "Remove Blank Pages from a PDF",
+  "crumb": "Remove Blank Pages",
+  "promise": "Remove blank pages from PDF files: the tool finds them, you check the thumbnails, and only the pages you confirm are deleted. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Review before removing"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Remove Blank Pages",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Detects blank pages by measuring how much of each page is not white",
+      "Sensitivity slider, 80% by default",
+      "Thumbnails of every flagged page; click one to keep it",
+      "Kept pages are copied unchanged",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to remove blank pages from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What the slider does"
+    },
+    {
+      "id": "detection",
+      "label": "How a page is judged blank"
+    },
+    {
+      "id": "slider",
+      "label": "Set the sensitivity"
+    },
+    {
+      "id": "review",
+      "label": "Check pages that are blank on purpose"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "delete-pages",
+      "icon": "file",
+      "name": "Delete Pages",
+      "why": "Remove pages by number instead."
+    },
+    {
+      "slug": "organize-pdf",
+      "icon": "grid",
+      "name": "Organize PDF",
+      "why": "Reorder, rotate or copy pages."
+    },
+    {
+      "slug": "add-blank-page",
+      "icon": "file",
+      "name": "Add Blank Page",
+      "why": "Put a blank page back where you need one."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the file after cleaning it up."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}
