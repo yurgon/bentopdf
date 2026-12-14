@@ -1,0 +1,93 @@
+{
+  "slug": "overlay-pdf",
+  "mainQuery": "pdf overlay",
+  "title": "PDF Overlay: Put One PDF on Top of Another, Free",
+  "description": "PDF overlay in your browser: put pages of one PDF on top of or behind another, for letterheads and backgrounds. Free, nothing is uploaded.",
+  "h1": "PDF Overlay",
+  "crumb": "PDF Overlay",
+  "promise": "PDF overlay: place pages of one PDF on top of, or behind, the pages of another. Pick the pages, loop a single page. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Overlay or underlay", "Free, no account"],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF Overlay",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Overlay (on top) or underlay (behind) mode",
+      "Optional page range such as 1-5, 8, 10-z",
+      "Loop option repeats overlay pages across the base",
+      "Base text, links and forms stay intact",
+      "Result saved under the base file name",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to overlay one PDF on another"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "modes",
+      "label": "Overlay and underlay"
+    },
+    {
+      "id": "pages",
+      "label": "Pages and looping"
+    },
+    {
+      "id": "size",
+      "label": "Size and position"
+    },
+    {
+      "id": "what-stays",
+      "label": "What stays and what does not"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "add-watermark",
+      "icon": "mark",
+      "name": "Add Watermark",
+      "why": "Text or image with opacity."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join PDFs one after another."
+    },
+    {
+      "slug": "unlock-pdf",
+      "icon": "lock",
+      "name": "Unlock PDF",
+      "why": "Remove a password first."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make forms permanent."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

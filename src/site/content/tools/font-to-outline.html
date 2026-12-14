@@ -1,0 +1,234 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">
+    How to convert fonts to outlines in a PDF
+  </h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDFs</h3>
+      </div>
+      <p>Choose one or more PDFs. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Text: Abc</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Convert to Outlines</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Shapes: Abc</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert to Outlines</h3>
+      </div>
+      <p>There are no settings. The converter runs on every page.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the outlined PDF</h3>
+      </div>
+      <p>
+        One file downloads as a PDF under its own name. Several files come as
+        outlined_pdfs.zip.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: live text that needs fonts"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">flyer.pdf</text>
+        <text class="f-s" x="30" y="48">Live text</text>
+        <text class="f-s" x="30" y="66">Needs fonts</text>
+        <text class="f-s" x="160" y="50">Font may be</text>
+        <text class="f-s" x="160" y="66">replaced</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: text as vector shapes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">flyer.pdf</text>
+        <text class="f-s" x="30" y="48">Vector shapes</text>
+        <text class="f-s" x="30" y="66">No fonts needed</text>
+        <text class="f-s" x="160" y="50">Looks the same</text>
+        <text class="f-s" x="160" y="66">everywhere</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Print shops sometimes ask for a PDF with the fonts converted to outlines,
+      so the printer does not substitute a font or run into licensing problems.
+      This page converts fonts to outlines in a PDF: every character becomes a
+      vector shape that draws the same letter. It runs in your browser, so the
+      file is never uploaded.
+    </p>
+
+    <h2 id="why">Why outline fonts</h2>
+    <p>
+      Outlined text no longer references any font, so it renders the same on any
+      device or printer, even one that does not have the original typeface.
+      Print shops ask for it to avoid font substitution. Do it as the last step,
+      after all text edits are finished, because the text cannot be edited
+      afterward.
+    </p>
+
+    <h2 id="trade-offs">What you give up</h2>
+    <p>
+      Outlined text is just shapes, so selecting, searching, copying and screen
+      reader access stop working. The change is one way. If you lose the
+      original, <a href="/ocr-pdf">PDF OCR</a> can add a recognized text layer
+      for searching, but it will not restore the fonts or editable text. The
+      file can also grow, since every character is stored as a path.
+      <a href="/compress-pdf">Compress PDF</a> helps if size matters.
+    </p>
+
+    <h2 id="fonts">Embedded and missing fonts</h2>
+    <p>
+      Fonts that are embedded in the PDF are traced exactly, so the appearance
+      stays the same. If a font is not embedded, a similar one is substituted
+      before outlining, so check the result when a document relies on system
+      fonts.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Ghostscript, a well known PDF engine, runs as WebAssembly inside your
+      browser. It is downloaded the first time you use the tool, so the first
+      run takes longer. Your documents are processed on your device and never
+      uploaded.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Press ready files, logos and posters, and PDFs that must look identical on
+      every system.
+    </p>
+    <ul>
+      <li>
+        <strong>Keep a copy with live text</strong> for edits, accessibility and
+        search.
+      </li>
+      <li>
+        <strong>Several files</strong> can be converted together and arrive as
+        one ZIP.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert fonts to outlines in a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Convert to Outlines and save the result. Several
+        files come as one ZIP.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I get my text back afterward?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No, the conversion is one way. OCR can add a searchable text layer to
+        the outlined file, but it will not restore the original fonts.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the file bigger?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Every character is stored as a path instead of a short reference to a
+        font. Compress PDF can reduce the size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the PDF look different?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Embedded fonts are traced exactly, so it looks the same. If a font is
+        not embedded, a similar font is substituted first.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I still search or copy the text?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. The text is now shapes. Keep the original PDF for anything that
+        needs live text.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I convert several PDFs at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. One file downloads as a PDF, several as outlined_pdfs.zip.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The converter is downloaded once and runs in your browser.
+      </div>
+    </details>
+  </div>
+</section>

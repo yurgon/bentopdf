@@ -1,0 +1,97 @@
+{
+  "slug": "add-stamps",
+  "mainQuery": "stamp pdf",
+  "title": "Stamp PDF: Add Image Stamps to a PDF, Free",
+  "description": "Stamp PDF pages with your own image: place, move and resize it before saving. Free, no account, nothing is uploaded. Stays editable.",
+  "h1": "Stamp PDF",
+  "crumb": "Stamp PDF",
+  "promise": "Stamp PDF pages with an image such as APPROVED, PAID or a company seal. Place, move and resize it, then save. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Your own image as the stamp",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Stamp PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Add image stamps (PNG, JPG and other pictures) to PDF pages",
+      "Drag to move and pull the corners to resize",
+      "Your name is recorded as the author of each stamp",
+      "Stamps are saved as PDF stamp annotations",
+      "Password protected PDFs are opened with the password",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to stamp a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "image-stamps",
+      "label": "Image stamps"
+    },
+    {
+      "id": "place",
+      "label": "Placing and resizing"
+    },
+    {
+      "id": "author",
+      "label": "Your name on stamps"
+    },
+    {
+      "id": "editable",
+      "label": "Editable or permanent"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "add-watermark",
+      "icon": "mark",
+      "name": "Add Watermark",
+      "why": "Text or image on every page."
+    },
+    {
+      "slug": "sign-pdf",
+      "icon": "sign",
+      "name": "Sign PDF",
+      "why": "Draw, type or upload a signature."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make stamps permanent."
+    },
+    {
+      "slug": "annotate-pdf",
+      "icon": "pen",
+      "name": "Annotate PDF",
+      "why": "Highlights, notes and drawings."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

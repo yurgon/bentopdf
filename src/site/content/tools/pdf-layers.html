@@ -1,0 +1,259 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to edit PDF layers</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        Choose one PDF. If it has a password, you are asked for it. The file
+        stays on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Layer: Dimensions</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Layer: Notes (hidden)</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Add Layer</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Load and change the layers</h3>
+      </div>
+      <p>
+        Press Load Layers. Untick a layer to hide it, tick it to show it, add a
+        layer by name, or delete one with the X button.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Download the modified PDF</h3>
+      </div>
+      <p>
+        Press Download Modified PDF. It saves under the original file name, so
+        rename it if you want to keep both.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF with all layers visible"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">plan.pdf</text>
+        <text class="f-s" x="30" y="48">Layer: Walls</text>
+        <text class="f-s" x="30" y="66">Layer: Notes</text>
+        <text class="f-s" x="160" y="50">Everything</text>
+        <text class="f-s" x="160" y="66">shows at once</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the Notes layer is hidden by default"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">plan.pdf</text>
+        <text class="f-s" x="30" y="48">Layer: Walls</text>
+        <text class="f-s" x="30" y="66">Notes: hidden</text>
+        <text class="f-s" x="160" y="50">Opens with</text>
+        <text class="f-s" x="160" y="66">only what you want</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Some PDFs, especially drawings, maps and print files, are made of layers
+      that a viewer can show or hide. This page lets you see the layers of a
+      PDF, switch them on and off, add new ones and delete layers you do not
+      want. It runs in your browser, so your plans and files are never uploaded.
+    </p>
+
+    <h2 id="what-layers">What PDF layers are</h2>
+    <p>
+      Layers are called optional content groups. They are named groups of page
+      content that a viewer can show or hide. They are common in CAD exports,
+      maps and print files, for example separate language or markup layers. Most
+      PDFs from office software have no layers, and the tool then shows an empty
+      list with the option to add one.
+    </p>
+
+    <h2 id="hide-show">Hide or show a layer</h2>
+    <p>
+      Unticking a layer changes its default visibility saved in the PDF, so the
+      file opens with it hidden. It is not erased and can be switched back on in
+      any viewer with a layers panel. Viewers without a layers panel still honor
+      the default, so a hidden layer stays hidden there.
+    </p>
+
+    <h2 id="remove">Remove layers from a PDF</h2>
+    <p>
+      The X button deletes a layer group from the document's layer list. Layers
+      that show a lock were locked by the file's creator: their visibility
+      cannot be changed and the add and delete buttons are hidden for them. The
+      tool respects that lock.
+    </p>
+
+    <h2 id="add">Adding layers</h2>
+    <p>
+      You can add top level layers and nested child layers by name. This tool
+      manages the layer list, it does not draw anything onto a layer, so a new
+      layer stays empty until another application assigns content to it.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      The PDF is opened by PyMuPDF running as WebAssembly in your browser. It is
+      downloaded the first time you use the tool. Layer changes are made in
+      memory and the download is written on your device. If the file has a
+      password, the editor works on the unlocked copy and the saved file is not
+      encrypted; use <a href="/protect-pdf">Protect PDF</a> to lock it again.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Hiding notes or dimensions in a drawing before sharing, choosing a
+      language layer, and cleaning up the layer list of a print file.
+    </p>
+    <ul>
+      <li>
+        <strong>Hiding is not removing content.</strong> The content of a hidden
+        layer is still in the file. To truly remove content, use
+        <a href="/redact-pdf">Redact PDF</a> or delete the pages.
+      </li>
+      <li>
+        <strong>No drawing.</strong> The tool changes the layer list, not the
+        page content.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I view the layers of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF and press Load Layers. Every layer is listed with a
+        checkbox.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I hide a layer in a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Untick it, then press Download Modified PDF. The file opens with that
+        layer hidden.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I remove layers from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Use the X button next to a layer to delete it from the layer list, then
+        download the PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is the content of a hidden layer deleted?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Unticking only changes the default visibility. Anyone with a layers
+        panel can switch it back on.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why can I not change some layers?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Layers with a lock icon were locked by the person who made the PDF.
+        Their visibility cannot be changed here.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the layer list empty?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Most PDFs from office software have no layers. You can still add a layer
+        by name, but it stays empty.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does the download replace my file?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It saves under the original file name, so rename it if you want to keep
+        both versions.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The PDF is opened in your browser and the download is written on
+        your device.
+      </div>
+    </details>
+  </div>
+</section>

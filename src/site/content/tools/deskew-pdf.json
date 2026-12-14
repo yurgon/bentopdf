@@ -1,0 +1,97 @@
+{
+  "slug": "deskew-pdf",
+  "mainQuery": "deskew pdf",
+  "title": "Deskew PDF: Straighten Scanned Pages, Free",
+  "description": "Deskew PDF in your browser: tilted scanned pages are straightened automatically, with the angle found on each page. Free, nothing is uploaded.",
+  "h1": "Deskew PDF",
+  "crumb": "Deskew PDF",
+  "promise": "Deskew PDF to straighten tilted scanned pages automatically. See the angle found on each page and choose how sensitive it is. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Angle shown for every page",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Deskew PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Automatic detection of page tilt",
+      "Sensitivity threshold of 0.1, 0.5, 1.0 or 2.0 degrees",
+      "Processing at 100, 150, 200 or 300 DPI",
+      "Results list with the angle of each page",
+      "Several PDFs in a queue, each saved under its own name",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to deskew a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "how-detected",
+      "label": "How the tilt is found"
+    },
+    {
+      "id": "threshold",
+      "label": "Choosing the threshold"
+    },
+    {
+      "id": "dpi",
+      "label": "Choosing the DPI"
+    },
+    {
+      "id": "result",
+      "label": "What happens to the file"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Make the scan searchable."
+    },
+    {
+      "slug": "rotate-pdf",
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "why": "Turn whole pages."
+    },
+    {
+      "slug": "crop-pdf",
+      "icon": "grid",
+      "name": "Crop PDF",
+      "why": "Trim scan margins."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink large scans."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "The processing engine downloads on first use"
+}

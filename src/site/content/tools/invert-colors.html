@@ -1,0 +1,260 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to invert the colors of a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        Choose a PDF. If it has a password, you are asked for it. The file stays
+        on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Page 1: white</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Invert Colors</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Page 1: dark</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Invert Colors</h3>
+      </div>
+      <p>
+        There are no settings. Every page is processed, and a message shows
+        which page is being done.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the new PDF</h3>
+      </div>
+      <p>
+        The inverted PDF downloads under the same file name as the original.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: black text on a white page"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">paper.pdf</text>
+        <text class="f-s" x="30" y="48">Black on white</text>
+        <text class="f-s" x="30" y="66">Bright at night</text>
+        <text class="f-s" x="160" y="50">Glare on</text>
+        <text class="f-s" x="160" y="66">a dark screen</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: light text on a dark page"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">paper.pdf</text>
+        <text class="f-s" x="30" y="48">Light on dark</text>
+        <text class="f-s" x="30" y="66">Easier at night</text>
+        <text class="f-s" x="160" y="50">Photos look</text>
+        <text class="f-s" x="160" y="66">like negatives</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A white PDF page is a lot of light in a dark room. If you want to invert
+      PDF colors, this page flips every color on every page, so black text on
+      white becomes light text on a dark background. It is a simple way to get a
+      dark mode for PDFs that have none. It runs in your browser, so the file is
+      never uploaded.
+    </p>
+
+    <h2 id="dark-mode">A dark mode for PDFs</h2>
+    <p>
+      Many PDF readers have no night mode, and a printed style document is
+      bright on a phone or tablet in the evening. Inverting turns white into
+      black and black into white, so long documents are easier on the eyes in
+      low light. It works well on text heavy files such as articles, manuals and
+      books. If you only want a softer page color,
+      <a href="/background-color">Change PDF Background Color</a> keeps the
+      original look.
+    </p>
+
+    <h2 id="photos">What happens to photos and colors</h2>
+    <p>
+      Every pixel is flipped to its opposite, so photos look like film negatives
+      and brand colors shift: blue turns orange and red turns cyan. For
+      brightness or contrast changes without inverting images, use
+      <a href="/adjust-colors">Change PDF Colors</a>.
+    </p>
+
+    <h2 id="scans">Inverting scanned PDFs</h2>
+    <p>
+      Scans are already images, so they invert cleanly. It can even rescue a
+      scan that was captured as a negative or with reversed exposure. Grayscale
+      scans keep their gray levels, only reversed.
+    </p>
+
+    <h2 id="result">What happens to the file</h2>
+    <p>
+      Each page is drawn as an image at 1.5 times its size (about 108 dots per
+      inch) and saved into a new PDF as a PNG. That is sharp on a screen at
+      normal zoom, but it can look soft when printed or zoomed in far. The text
+      layer is gone, links, form fields, comments and bookmarks are not kept,
+      and the file is often bigger. Run the result through
+      <a href="/ocr-pdf">PDF OCR</a> to make it searchable and
+      <a href="/compress-pdf">Compress PDF</a> to reduce the size.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws each page on a canvas, flips the pixel values, and a
+      PDF library on your device builds the new file. Nothing is sent to a
+      server, so the speed depends only on your device.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Night reading, saving ink on dark friendly documents, and fixing negative
+      scans.
+    </p>
+    <ul>
+      <li>
+        <strong>All pages are inverted.</strong> To invert only some, separate
+        them first with <a href="/split-pdf">Split PDF</a>, invert that part and
+        merge the pieces back.
+      </li>
+      <li>
+        <strong>Keep the original</strong> if you need links, forms or
+        searchable text.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I invert the colors of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Invert Colors and save the new file. There are no
+        settings.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I make a PDF dark mode?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Inverting the colors gives a dark page with light text. It is the
+        simplest dark mode for PDFs that have none.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will photos and images be inverted too?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Every pixel is flipped, so photos look like negatives and colors
+        change to their opposites.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the text still be searchable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Pages become images, so the text layer is gone. PDF OCR can add
+        searchable text again.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the inverted PDF larger?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Pages are stored as full page PNG images instead of text and vector
+        drawings. Compress PDF can reduce the size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I invert only some pages?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Not with this tool, it processes every page. Split the pages out first,
+        invert them and merge everything back.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are links and bookmarks kept?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The output is a new image only document, so links, form fields,
+        comments and bookmarks are not carried over.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The pages are drawn and inverted in your browser and the new PDF is
+        built on your device.
+      </div>
+    </details>
+  </div>
+</section>

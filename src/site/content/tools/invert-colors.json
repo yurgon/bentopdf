@@ -1,0 +1,96 @@
+{
+  "slug": "invert-colors",
+  "mainQuery": "invert pdf colors",
+  "title": "Invert PDF Colors: Dark Mode for PDFs, Free",
+  "description": "Invert PDF colors in your browser: white pages turn dark with light text, easier to read at night. Free, no account, nothing is uploaded.",
+  "h1": "Invert PDF Colors",
+  "crumb": "Invert PDF Colors",
+  "promise": "Invert PDF colors in one click: white pages become dark with light text, a quick dark mode for any PDF. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "One click, no settings",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Invert PDF Colors",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Inverts every color on every page",
+      "Light text on a dark page for night reading",
+      "Works on text PDFs and scans",
+      "Pages drawn at 1.5 times their size",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to invert the colors of a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "dark-mode",
+      "label": "Dark mode for PDFs"
+    },
+    {
+      "id": "photos",
+      "label": "What happens to photos and colors"
+    },
+    {
+      "id": "scans",
+      "label": "Inverting scanned PDFs"
+    },
+    {
+      "id": "result",
+      "label": "What happens to the file"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "adjust-colors",
+      "icon": "image",
+      "name": "Change PDF Colors",
+      "why": "Brightness and contrast."
+    },
+    {
+      "slug": "background-color",
+      "icon": "image",
+      "name": "Change Background Color",
+      "why": "Soft page color, text stays real."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Make the result searchable."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the larger file."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

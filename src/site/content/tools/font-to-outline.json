@@ -1,0 +1,92 @@
+{
+  "slug": "font-to-outline",
+  "mainQuery": "convert fonts to outlines",
+  "title": "Convert Fonts to Outlines in a PDF, Free",
+  "description": "Convert fonts to outlines in a PDF in your browser: text becomes vector shapes that print the same everywhere. Free, nothing is uploaded.",
+  "h1": "Convert Fonts to Outlines",
+  "crumb": "Convert Fonts to Outlines",
+  "promise": "Convert fonts to outlines in a PDF: every letter becomes a vector shape, so the file prints the same on any device. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "No fonts needed to print",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Convert Fonts to Outlines",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Turns all text into vector outlines",
+      "The output no longer refers to any font",
+      "Several PDFs at once, a ZIP for more than one file",
+      "Runs with Ghostscript in the browser",
+      "Nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert fonts to outlines in a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "why",
+      "label": "Why outline fonts"
+    },
+    {
+      "id": "trade-offs",
+      "label": "What you give up"
+    },
+    {
+      "id": "fonts",
+      "label": "Embedded and missing fonts"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the larger file."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Add searchable text back."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make forms and marks permanent."
+    },
+    {
+      "slug": "pdf-to-pdfa",
+      "icon": "book",
+      "name": "PDF to PDF/A",
+      "why": "Embed fonts for archiving."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "The converter downloads on first use"
+}

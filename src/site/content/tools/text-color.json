@@ -1,0 +1,96 @@
+{
+  "slug": "text-color",
+  "mainQuery": "change pdf text color",
+  "title": "Change PDF Text Color, Free, No Upload",
+  "description": "Change PDF text color in your browser: dark text on every page is repainted in the color you choose. Free, nothing is uploaded. Pages become images.",
+  "h1": "Change PDF Text Color",
+  "crumb": "Change PDF Text Color",
+  "promise": "Change PDF text color: choose a new color and all dark text on every page is repainted in it. Pages become images. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "One color for all dark text",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Change PDF Text Color",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Pick any color with a color picker",
+      "Repaints black and dark gray pixels on every page",
+      "Pages drawn at twice their size",
+      "Output pages are PNG images",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to change the text color in a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "how-color",
+      "label": "How the color changes"
+    },
+    {
+      "id": "effects",
+      "label": "What else changes"
+    },
+    {
+      "id": "background",
+      "label": "Choosing a color"
+    },
+    {
+      "id": "result",
+      "label": "What happens to the file"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "background-color",
+      "icon": "image",
+      "name": "Change Background Color",
+      "why": "Color behind the page."
+    },
+    {
+      "slug": "invert-colors",
+      "icon": "image",
+      "name": "Invert Colors",
+      "why": "Light text on a dark page."
+    },
+    {
+      "slug": "edit-pdf",
+      "icon": "edit",
+      "name": "Edit PDF",
+      "why": "Change individual words."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Make the result searchable."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

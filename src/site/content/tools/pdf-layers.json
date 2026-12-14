@@ -1,0 +1,97 @@
+{
+  "slug": "pdf-layers",
+  "mainQuery": "pdf layers",
+  "title": "PDF Layers: View, Hide, Add and Delete, Free",
+  "description": "PDF layers in your browser: see every layer, hide or show it, add or delete layers and save the PDF. Free, no account, nothing is uploaded.",
+  "h1": "PDF Layers",
+  "crumb": "PDF Layers",
+  "promise": "PDF layers editor: see every layer of a PDF, hide or show it, add child layers and delete layers, then save. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Show, hide, add, delete",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF Layers",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Lists the layers (optional content groups) of a PDF",
+      "Hide or show a layer with a checkbox",
+      "Add top level and child layers by name",
+      "Delete layers; locked layers are respected",
+      "Saved under the original file name",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to edit PDF layers"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what-layers",
+      "label": "What PDF layers are"
+    },
+    {
+      "id": "hide-show",
+      "label": "Hide or show a layer"
+    },
+    {
+      "id": "remove",
+      "label": "Remove layers from a PDF"
+    },
+    {
+      "id": "add",
+      "label": "Adding layers"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Merge layers and forms."
+    },
+    {
+      "slug": "redact-pdf",
+      "icon": "redact",
+      "name": "Redact PDF",
+      "why": "Permanently remove content."
+    },
+    {
+      "slug": "edit-pdf",
+      "icon": "edit",
+      "name": "Edit PDF",
+      "why": "Change text and pages."
+    },
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "The processing engine downloads on first use"
+}

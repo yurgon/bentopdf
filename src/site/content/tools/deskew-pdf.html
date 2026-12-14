@@ -1,0 +1,285 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to deskew a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your scanned PDF</h3>
+      </div>
+      <p>
+        Choose one or more PDFs. You can add more files to the list. Files stay
+        on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Threshold: 0.5° (default)</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">DPI: 150 (default)</text>
+          <rect class="f-accent" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Deskew PDF</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose sensitivity and DPI</h3>
+      </div>
+      <p>
+        The threshold is the smallest tilt that gets corrected. 150 DPI suits
+        ordinary letter size scans.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Deskew and save</h3>
+      </div>
+      <p>
+        Press Deskew PDF. A results list shows the angle found on each page, and
+        each PDF downloads under its original name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a scanned page that is slightly tilted"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">scan.pdf</text>
+        <text class="f-s" x="30" y="48">Text lines tilted</text>
+        <text class="f-s" x="30" y="66">Edges not straight</text>
+        <text class="f-s" x="160" y="50">Hard to read,</text>
+        <text class="f-s" x="160" y="66">poor OCR results</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same page straightened"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">scan.pdf</text>
+        <text class="f-s" x="30" y="48">Text lines level</text>
+        <text class="f-s" x="30" y="66">Page straightened</text>
+        <text class="f-s" x="160" y="50">Cleaner to read</text>
+        <text class="f-s" x="160" y="66">and to OCR</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Options
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Option</th>
+          <th scope="col">Values</th>
+          <th scope="col">Meaning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Threshold</td>
+          <td>0.1, 0.5 (default), 1.0, 2.0 degrees</td>
+          <td>Pages tilted less than this are left alone</td>
+        </tr>
+        <tr>
+          <td>DPI</td>
+          <td>100, 150 (default), 200, 300</td>
+          <td>Detail of analysis and of the output pages</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A page that went through the scanner at a slight angle is annoying to read
+      and gives poor results in text recognition. This page can deskew a PDF
+      automatically: it measures the tilt of each page and rotates the page
+      straight. It runs in your browser, so your scans are never uploaded.
+    </p>
+
+    <h2 id="how-detected">How the tilt is found</h2>
+    <p>
+      Each page is drawn as an image at the DPI you choose. The tool then fits a
+      rectangle around the dark pixels and, as a fallback, measures the angle of
+      the dominant text lines. The angle it finds is what the results list shows
+      for that page.
+    </p>
+
+    <h2 id="threshold">Choosing the threshold</h2>
+    <p>
+      Pages whose tilt is below the threshold are left as they are. The default
+      0.5 degrees fixes visible tilt without touching pages that are already
+      straight. Choose 0.1 for the tightest alignment before OCR, or 1.0 or 2.0
+      to correct only clearly crooked pages.
+    </p>
+
+    <h2 id="dpi">Choosing the DPI</h2>
+    <p>
+      150 DPI is fast and accurate for ordinary letter size scans. Use 200 or
+      300 for small print or fine detail, and 100 when speed matters more than
+      precision. The DPI also sets the resolution of the output pages, so higher
+      values give larger files.
+    </p>
+
+    <h2 id="result">What happens to the file</h2>
+    <p>
+      Every page of the output, including pages that did not need correction, is
+      written as an image at the processing DPI, so any existing text layer is
+      lost. Page dimensions stay the same. The corners exposed by the rotation
+      are filled with white. Run the result through
+      <a href="/ocr-pdf">PDF OCR</a> to get searchable text, which also works
+      better on straight pages.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws the pages and analyzes them with an image processing
+      engine that runs as WebAssembly. The engine is downloaded the first time
+      you use the tool, so the first run is slower. Your documents never leave
+      your computer.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Straightening scanned contracts, books and receipts before OCR, archiving
+      or printing.
+    </p>
+    <ul>
+      <li>
+        <strong
+          >It works best on pages with clear horizontal lines of text.</strong
+        >
+        Pages that are mostly photos, drawings or diagonal designs give little
+        to measure, so the angle can be wrong. Check the results list.
+      </li>
+      <li>
+        <strong>Only the skew is fixed.</strong> To trim margins use
+        <a href="/crop-pdf">Crop PDF</a>, and to turn whole pages use
+        <a href="/rotate-pdf">Rotate PDF</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I deskew a PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the scanned PDF, keep the default threshold and DPI, press Deskew
+        PDF and save the result.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What does the threshold mean?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        It is the smallest tilt that gets corrected. Pages tilted less than the
+        threshold are left alone. The default is 0.5 degrees.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which DPI should I choose?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        150 for ordinary scans, 200 or 300 for fine print, 100 for speed. Higher
+        DPI also means a larger output file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the PDF still be searchable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Pages are saved as images, so the text layer is lost. Run PDF OCR
+        afterward to add it back.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I straighten many pages or files at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Every page of a PDF is processed, and you can queue several PDFs,
+        each saved under its own name.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I know what was corrected?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        A results list shows the angle of each page and marks the pages that
+        were rotated. For several files it shows the last one processed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why was my photo page not straightened correctly?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The detector looks for text lines and dark content. Photos and diagonal
+        designs give it little to measure. Keep the original for such pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The processing engine is downloaded once, but your documents stay on
+        your computer.
+      </div>
+    </details>
+  </div>
+</section>

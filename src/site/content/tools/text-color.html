@@ -1,0 +1,258 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to change the text color in a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        Choose a PDF. If it needs a password, you are asked for it. The file
+        stays on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="30" y="10" width="100" height="80" rx="6" />
+          <rect class="f-page" x="38" y="18" width="84" height="64" rx="4" />
+          <text class="f-t" x="80" y="55" text-anchor="middle">Text</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Pick the new color</h3>
+      </div>
+      <p>
+        Use the color picker. The default is blue. Pick a color that contrasts
+        with the page background.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Apply and save</h3>
+      </div>
+      <p>
+        Press Change Text Color. A progress message shows the page being
+        processed, then the PDF downloads under its original name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: black text on white pages"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">letter.pdf</text>
+        <text class="f-s" x="30" y="48">Black text</text>
+        <text class="f-s" x="30" y="66">White page</text>
+        <text class="f-s" x="160" y="50">Standard</text>
+        <text class="f-s" x="160" y="66">look</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same text in the chosen color"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">letter.pdf</text>
+        <text class="f-s" x="30" y="48">Blue text</text>
+        <text class="f-s" x="30" y="66">White page</text>
+        <text class="f-s" x="160" y="50">Pages are now</text>
+        <text class="f-s" x="160" y="66">images</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      You cannot change the font color of a PDF like you do in a word processor,
+      because PDF pages do not keep text in an editable flow. This page takes a
+      different route: it finds every dark pixel on a page and repaints it in
+      the color you choose. It is a quick way to change PDF text color on a
+      finished document. It runs in your browser, so the file is never uploaded.
+    </p>
+
+    <h2 id="how-color">How the color changes</h2>
+    <p>
+      The tool does not read the text. It draws each page as an image at twice
+      its size, and every pixel where red, green and blue are all below 120 (on
+      a scale of 0 to 255) is repainted in your color. Black and dark gray type
+      is caught. Light gray text, colored text and photos are left as they are.
+    </p>
+
+    <h2 id="effects">What else changes color</h2>
+    <p>
+      Because it works on dark pixels and not on text objects, any dark element
+      changes too: table rules, underlines and black artwork. There is no way to
+      exclude a region. One color is applied to all dark content on every page.
+      To change a single word or heading, use
+      <a href="/edit-pdf">Edit PDF</a> instead.
+    </p>
+
+    <h2 id="background">Choosing a color</h2>
+    <p>
+      Any color works, including white, but the page background is not changed.
+      White text on a white page simply disappears. Pick a color that contrasts
+      with the background the page already has. If you want light text on a dark
+      page, <a href="/invert-colors">Invert Colors</a> does that in one step,
+      and <a href="/background-color">Change PDF Background Color</a> changes
+      the page color.
+    </p>
+
+    <h2 id="result">What happens to the file</h2>
+    <p>
+      Each page is saved as a PNG image in a new PDF, at twice the original
+      size. The text can no longer be selected, searched or copied, and a multi
+      page document can grow many times larger. Keep the original if you need
+      editable text. To add a text layer again, run the result through
+      <a href="/ocr-pdf">PDF OCR</a>; to shrink it, use
+      <a href="/compress-pdf">Compress PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws each page on a canvas, recolors the dark pixels and a
+      PDF library on your device builds the new file. The pixels never leave
+      your computer.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Good for black text that should be blue or another color for printing or
+      presentation, or a quick change to a finished form or handout.
+    </p>
+    <ul>
+      <li>
+        <strong>Red headings, blue links and mid gray captions</strong> keep
+        their original color, because they are not dark enough.
+      </li>
+      <li>
+        <strong>A faint halo</strong> can remain around letters, where
+        anti-aliased edges are lighter than the cutoff.
+      </li>
+      <li><strong>Links, forms and bookmarks</strong> are not carried over.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I change the text color in a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, pick a color, press Change Text Color and save the new
+        file. All dark text on all pages is repainted in that color.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I change only some words or one page?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. One color is used for all dark content on every page. For single
+        words, use Edit PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the text still be selectable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Each page becomes an image, so text can no longer be selected,
+        searched or copied. PDF OCR can add a text layer back.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why did my lines and underlines change color too?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The tool recolors dark pixels, not text objects, so table rules,
+        underlines and black artwork change along with the text.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why did some text keep its old color?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Only pixels dark enough are repainted. Colored text, light gray text and
+        the soft edges of letters stay as they were.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I use white text?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, but the page background is not changed, so white text on a white
+        page disappears. Choose a color that contrasts with the page.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the new PDF so large?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Each page is stored as a full page PNG image instead of text. Compress
+        PDF can shrink it, with some loss of sharpness.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Pages are drawn and recolored in your browser and the new PDF is
+        built on your device.
+      </div>
+    </details>
+  </div>
+</section>

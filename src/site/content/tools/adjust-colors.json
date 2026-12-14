@@ -1,0 +1,97 @@
+{
+  "slug": "adjust-colors",
+  "mainQuery": "change pdf colors",
+  "title": "Change PDF Colors: Brightness, Contrast, Hue, Free",
+  "description": "Change PDF colors in your browser: brightness, contrast, saturation, hue, sepia and more, with a live preview. Free, nothing is uploaded.",
+  "h1": "Change PDF Colors",
+  "crumb": "Change PDF Colors",
+  "promise": "Change PDF colors with sliders for brightness, contrast, saturation, hue, temperature, tint, gamma and sepia, with a live preview of page one. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Eight sliders, live preview",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Change PDF Colors",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Brightness, contrast and saturation from -100 to +100",
+      "Hue shift from 0 to 360 degrees",
+      "Temperature and tint from -50 to +50",
+      "Gamma from 0.2 to 5.0 and sepia from 0 to 100",
+      "Live preview of the first page, one-click reset",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to change PDF colors"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "contrast",
+      "label": "Increase contrast and brightness"
+    },
+    {
+      "id": "gray",
+      "label": "Gray, hue and sepia"
+    },
+    {
+      "id": "cast",
+      "label": "Fix a color cast"
+    },
+    {
+      "id": "result",
+      "label": "What happens to the file"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-greyscale",
+      "icon": "image",
+      "name": "PDF to Greyscale",
+      "why": "Gray pages in one step."
+    },
+    {
+      "slug": "invert-colors",
+      "icon": "image",
+      "name": "Invert Colors",
+      "why": "Light text on a dark page."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Make the result searchable."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the larger file."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

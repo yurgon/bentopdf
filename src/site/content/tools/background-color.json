@@ -1,0 +1,89 @@
+{
+  "slug": "background-color",
+  "mainQuery": "change pdf background color",
+  "title": "Change PDF Background Color, Free, No Upload",
+  "description": "Change the PDF background color in your browser: pick a color and every page gets it behind the text. Text stays selectable. Free, no upload.",
+  "h1": "Change PDF Background Color",
+  "crumb": "Change PDF Background Color",
+  "promise": "Change PDF background color: pick any color and it is placed behind every page. Text stays real and searchable. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Text stays selectable", "Free, no account"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Change PDF Background Color",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Pick any color with a color picker",
+      "Default color is light yellow, #FFFFCC",
+      "Color is drawn behind the original page content",
+      "Text and vector graphics stay as they are",
+      "Page size does not change",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to change the PDF background color"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "how-color",
+      "label": "How the color is added"
+    },
+    {
+      "id": "choose",
+      "label": "Choosing a color"
+    },
+    {
+      "id": "not-visible",
+      "label": "When the color does not show"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "text-color",
+      "icon": "type",
+      "name": "Change Text Color",
+      "why": "Pick a new color for dark text."
+    },
+    {
+      "slug": "invert-colors",
+      "icon": "image",
+      "name": "Invert Colors",
+      "why": "Light text on a dark page."
+    },
+    {
+      "slug": "adjust-colors",
+      "icon": "image",
+      "name": "Change PDF Colors",
+      "why": "Brightness, contrast, sepia."
+    },
+    {
+      "slug": "add-watermark",
+      "icon": "mark",
+      "name": "Add Watermark",
+      "why": "Text or image on every page."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

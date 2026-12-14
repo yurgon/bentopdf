@@ -1,0 +1,92 @@
+{
+  "slug": "remove-annotations",
+  "mainQuery": "remove comments from pdf",
+  "title": "Remove Comments and Highlights from PDF, Free",
+  "description": "Remove comments, highlights, notes, stamps and links from a PDF in your browser. Text stays selectable. Free, no account, nothing is uploaded.",
+  "h1": "Remove Annotations from PDF",
+  "crumb": "Remove Annotations from PDF",
+  "promise": "Remove comments from PDF files in one click: highlights, sticky notes, ink, stamps and links are all cleared. Text stays real. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Text stays selectable", "Free, no account"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Remove Annotations from PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Clears every annotation on every page in one pass",
+      "Removes comments, highlights, underlines, ink, stamps, shapes, text boxes and links",
+      "Page text, images and graphics are untouched",
+      "Saved under the original file name",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to remove comments from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what-removed",
+      "label": "What gets removed"
+    },
+    {
+      "id": "highlights",
+      "label": "Remove highlights from a PDF"
+    },
+    {
+      "id": "flattened",
+      "label": "When marks do not go away"
+    },
+    {
+      "id": "forms",
+      "label": "Forms and signatures"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "annotate-pdf",
+      "icon": "pen",
+      "name": "Annotate PDF",
+      "why": "Remove or add marks one by one."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make marks permanent."
+    },
+    {
+      "slug": "edit-pdf",
+      "icon": "edit",
+      "name": "Edit PDF",
+      "why": "Change text and pages."
+    },
+    {
+      "slug": "remove-metadata",
+      "icon": "lock",
+      "name": "Remove Metadata",
+      "why": "Clear author and dates."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

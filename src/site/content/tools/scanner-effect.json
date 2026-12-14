@@ -1,0 +1,97 @@
+{
+  "slug": "scanner-effect",
+  "mainQuery": "make pdf look scanned",
+  "title": "Make a PDF Look Scanned: Scanner Effect, Free",
+  "description": "Make a PDF look scanned in your browser: tilt, noise, blur, gray and paper tint, with a live preview. Free, no account, nothing is uploaded.",
+  "h1": "Make a PDF Look Scanned",
+  "crumb": "Make a PDF Look Scanned",
+  "promise": "Make PDF look scanned with a scanner effect: slight tilt, noise, blur, gray, edge shadow and aged paper tint, with a live preview. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Live preview of page one",
+    "Free, no account"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Make a PDF Look Scanned",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Gray or color output and an optional dark border",
+      "Rotation from -5 to 5 degrees plus random variance up to 3 degrees per page",
+      "Brightness and contrast from -50 to 50",
+      "Blur up to 3 px, noise up to 50, yellowish tint up to 50",
+      "Resolution from 72 to 300 DPI, default 150",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to make a PDF look scanned"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "recipe",
+      "label": "Settings that look real"
+    },
+    {
+      "id": "fax",
+      "label": "Fax and copy looks"
+    },
+    {
+      "id": "preview",
+      "label": "Preview and page size"
+    },
+    {
+      "id": "result",
+      "label": "What happens to the file"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "adjust-colors",
+      "icon": "image",
+      "name": "Change PDF Colors",
+      "why": "Brightness, contrast, sepia."
+    },
+    {
+      "slug": "pdf-to-greyscale",
+      "icon": "image",
+      "name": "PDF to Greyscale",
+      "why": "Gray pages only."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make forms and notes permanent."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the result."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}
