@@ -1,6 +1,6 @@
 {
   "name": "plyleaf-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Local MCP server: Plyleaf PDF tools that run on your own files, nothing is uploaded",
   "type": "module",
   "bin": {
@@ -20,7 +20,6 @@
     "node": ">=18"
   },
   "license": "AGPL-3.0-only",
-  "private": true,
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@napi-rs/canvas": "^1.2.1",
@@ -32,5 +31,21 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yurgon/bentopdf.git",
+    "directory": "mcp"
+  },
+  "homepage": "https://plyleaf.com",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pdf",
+    "local",
+    "privacy"
+  ],
+  "publishConfig": {
+    "access": "public"
   }
 }
