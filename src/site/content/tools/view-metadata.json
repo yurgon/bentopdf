@@ -1,0 +1,97 @@
+{
+  "slug": "view-metadata",
+  "mainQuery": "pdf metadata viewer",
+  "title": "PDF Metadata Viewer: See Hidden Properties, Free",
+  "description": "PDF metadata viewer in your browser: see the author, software, dates, XMP data and form fields of any PDF, and copy them as JSON. Nothing is uploaded.",
+  "h1": "View PDF Metadata",
+  "crumb": "View Metadata",
+  "promise": "PDF metadata viewer: add a PDF and see its document properties, XMP metadata and form fields, then copy them as JSON. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Info, XMP and forms", "Copy as JSON"],
+  "workArea": "legacy",
+  "app": {
+    "name": "View PDF Metadata",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Shows the document info: title, author, creator, producer, dates",
+      "Shows PDF version and flags such as linearized or signed",
+      "Shows XMP metadata as a list of tags and values",
+      "Lists interactive form fields and their values",
+      "Copies the document info as JSON",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to view PDF metadata"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "info",
+      "label": "The document info"
+    },
+    {
+      "id": "xmp",
+      "label": "XMP metadata"
+    },
+    {
+      "id": "forms",
+      "label": "Form fields"
+    },
+    {
+      "id": "json",
+      "label": "Copy as JSON"
+    },
+    {
+      "id": "next",
+      "label": "What to do with what you find"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "edit-metadata",
+      "icon": "edit",
+      "name": "Edit Metadata",
+      "why": "Change a title or author."
+    },
+    {
+      "slug": "remove-metadata",
+      "icon": "redact",
+      "name": "Remove Metadata",
+      "why": "Clear the properties."
+    },
+    {
+      "slug": "sanitize-pdf",
+      "icon": "check",
+      "name": "Sanitize PDF",
+      "why": "Strip scripts and hidden data."
+    },
+    {
+      "slug": "linearize-pdf",
+      "icon": "file",
+      "name": "Linearize PDF",
+      "why": "Make it open fast on the web."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "sanitize-pdf",
+  "mainQuery": "sanitize pdf",
+  "title": "Sanitize PDF: Remove Metadata, Scripts and Hidden Data",
+  "description": "Sanitize PDF in your browser: remove metadata, JavaScript, comments, attachments, layers and links before you share a file. Free, nothing is uploaded.",
+  "h1": "Sanitize PDF",
+  "crumb": "Sanitize PDF",
+  "promise": "Sanitize PDF files before you share them: remove metadata, JavaScript, comments, embedded files and more, with a switch for each. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Ten switches", "Pages stay as they are"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Sanitize PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Removes metadata, XMP data and document IDs",
+      "Removes JavaScript and dangerous actions",
+      "Removes annotations, links and embedded files",
+      "Removes layers, structure tree and MarkInfo",
+      "Flattens forms, optionally removes embedded fonts",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to sanitize a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "options",
+      "label": "The ten options"
+    },
+    {
+      "id": "scripts",
+      "label": "Scripts and dangerous actions"
+    },
+    {
+      "id": "tradeoffs",
+      "label": "What each choice costs you"
+    },
+    {
+      "id": "vs",
+      "label": "Sanitize or Remove Metadata?"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "remove-metadata",
+      "icon": "redact",
+      "name": "Remove Metadata",
+      "why": "Only clear the properties."
+    },
+    {
+      "slug": "redact-pdf",
+      "icon": "redact",
+      "name": "Redact PDF",
+      "why": "Black out visible text."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make forms and marks permanent."
+    },
+    {
+      "slug": "view-metadata",
+      "icon": "search",
+      "name": "View Metadata",
+      "why": "Check what a file holds."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

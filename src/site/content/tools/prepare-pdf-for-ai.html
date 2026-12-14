@@ -1,0 +1,264 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to prepare a PDF for AI</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDFs</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDFs</h3>
+      </div>
+      <p>
+        One or many. Press Add More Files to add more, or Clear All to start
+        over. They stay on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">text: page content</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">metadata: page, headings</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">extra_info: context</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Know what you get</h3>
+      </div>
+      <p>
+        There are no settings. Each PDF becomes a list of LlamaIndex documents
+        with text, metadata and extra info.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">JSON</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Extract and save</h3>
+      </div>
+      <p>
+        Press Extract for AI. One PDF gives name_llm.json. Several give
+        pdf-for-ai.zip.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF report that an AI tool cannot use directly"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">40 pages</text>
+        <text class="f-s" x="30" y="66">Layout, no structure</text>
+        <text class="f-s" x="160" y="50">Hard to feed</text>
+        <text class="f-s" x="160" y="66">to a pipeline</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same report as JSON documents for an AI pipeline"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report_llm.json</text>
+        <text class="f-s" x="30" y="48">One entry per page</text>
+        <text class="f-s" x="30" y="66">Text and metadata</text>
+        <text class="f-s" x="160" y="50">Ready to load</text>
+        <text class="f-s" x="160" y="66">into an index</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Fields in each JSON document
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Field</th>
+          <th scope="col">What it holds</th>
+          <th scope="col">Use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>text</td>
+          <td>The extracted text content</td>
+          <td>What gets embedded and searched</td>
+        </tr>
+        <tr>
+          <td>metadata</td>
+          <td>Page number, headings and document info</td>
+          <td>Filtering and citing the source</td>
+        </tr>
+        <tr>
+          <td>extra_info</td>
+          <td>Additional context for RAG systems</td>
+          <td>Extra details for retrieval</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Language model tools work better with clean text and clear structure than
+      with a PDF page layout. This tool turns PDFs into LlamaIndex JSON in your
+      browser, so documents that may be private are never uploaded.
+    </p>
+
+    <h2 id="format">What the output looks like</h2>
+    <p>
+      For each PDF you get a JSON file holding an array of LlamaIndex Document
+      objects. Each has the extracted text, metadata such as the page number,
+      headings and document info, and extra info that retrieval systems can use.
+      The JSON is indented so you can read it.
+    </p>
+
+    <h2 id="rag">Using it for RAG and LLM work</h2>
+    <p>
+      Load the JSON into a LlamaIndex pipeline, or read it from any script: the
+      text is ready to split, embed and index, and the metadata lets you cite
+      the page a passage came from. The format is the one LlamaIndex expects for
+      documents, so you skip a parsing step.
+    </p>
+
+    <h2 id="scans">Scanned PDFs</h2>
+    <p>
+      Text is read from the text layer of the PDF. A scanned document is only a
+      picture of text, so it gives little or nothing. Run
+      <a href="/ocr-pdf">OCR PDF</a> first, then extract. If you only want plain
+      text or Markdown, use <a href="/pdf-to-text">PDF to Text</a> or
+      <a href="/pdf-to-markdown">PDF to Markdown</a>.
+    </p>
+
+    <h2 id="files">File names and several PDFs</h2>
+    <p>
+      One PDF downloads as its name plus _llm.json. Several are packed into
+      pdf-for-ai.zip, one JSON each. If a file in a batch fails, the others are
+      still saved and you are told how many failed. A password protected PDF
+      asks for its password first.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A PDF engine compiled to run in your browser reads each file and builds
+      the documents. The engine is large, so it is downloaded the first time and
+      loads from a public content network, jsDelivr. Your PDFs are not sent
+      anywhere.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Building a searchable index of reports or manuals, feeding contracts to a
+      question answering tool, and testing a retrieval pipeline on your own
+      documents.
+    </p>
+    <ul>
+      <li>
+        <strong>Tables and columns</strong> come out as text and may lose their
+        layout. Check a sample before you index a large set.
+      </li>
+      <li>
+        <strong>Very large batches</strong> run on your device, so a long list
+        of big files takes a while.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I prepare a PDF for AI?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Extract for AI and save the JSON file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no limit on files.</div>
+    </details>
+    <details>
+      <summary>
+        What is LlamaIndex JSON?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        A list of document objects with text, metadata and extra info, the shape
+        LlamaIndex uses for documents.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it work on scanned PDFs?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Text comes from the PDF text layer, so scans give little. Run OCR PDF
+        first.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I convert several PDFs at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">Yes. You get a ZIP with one JSON file per PDF.</div>
+    </details>
+    <details>
+      <summary>
+        Why is the first run slower?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        The PDF engine is downloaded the first time. Later runs start sooner.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my PDFs uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. They are read in your browser. Only the PDF engine is downloaded,
+        once.
+      </div>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,88 @@
+{
+  "slug": "extract-attachments",
+  "mainQuery": "extract attachments from pdf",
+  "title": "Extract Attachments from PDF: Save Embedded Files",
+  "description": "Extract attachments from PDF in your browser: save every embedded file from one or more PDFs in a single ZIP. Free, your files are not uploaded.",
+  "h1": "Extract PDF Attachments",
+  "crumb": "Extract Attachments",
+  "promise": "Extract attachments from PDF files: every embedded file from one or more PDFs is saved in a single ZIP. Your files are not uploaded.",
+  "facts": ["Your files are not uploaded", "Many PDFs at once", "One ZIP"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Extract PDF Attachments",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Extracts every embedded file from one or more PDFs",
+      "Includes document level and page level attachments",
+      "Saves all files in extracted-attachments.zip",
+      "Gives repeated names a number so nothing is overwritten",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to extract attachments from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what",
+      "label": "What is extracted"
+    },
+    {
+      "id": "names",
+      "label": "File names in the ZIP"
+    },
+    {
+      "id": "none",
+      "label": "When nothing is found"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "edit-attachments",
+      "icon": "edit",
+      "name": "Edit Attachments",
+      "why": "Delete attachments."
+    },
+    {
+      "slug": "add-attachments",
+      "icon": "plus",
+      "name": "Add Attachments",
+      "why": "Embed files in a PDF."
+    },
+    {
+      "slug": "extract-images",
+      "icon": "image",
+      "name": "Extract Images",
+      "why": "Save the pictures on pages."
+    },
+    {
+      "slug": "sanitize-pdf",
+      "icon": "check",
+      "name": "Sanitize PDF",
+      "why": "Strip embedded files and more."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Loads a small PDF library the first time"
+}

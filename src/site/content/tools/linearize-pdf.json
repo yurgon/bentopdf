@@ -1,0 +1,92 @@
+{
+  "slug": "linearize-pdf",
+  "mainQuery": "linearized pdf",
+  "title": "Linearized PDF: Optimize a PDF for Fast Web View",
+  "description": "Make a linearized PDF in your browser: Fast Web View so the first page shows before the whole file loads. Several files at once, nothing is uploaded.",
+  "h1": "Linearize PDF",
+  "crumb": "Linearize PDF",
+  "promise": "Make a linearized PDF for fast web viewing: the first page can show before the whole file has downloaded. Several files at once. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Many files at once", "Fast Web View"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Linearize PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Linearizes one or many PDFs",
+      "Also known as Fast Web View or web optimized",
+      "Pages, text, images and links unchanged",
+      "Results saved in one ZIP file",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to make a linearized PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what",
+      "label": "What is a linearized PDF?"
+    },
+    {
+      "id": "when",
+      "label": "When it helps"
+    },
+    {
+      "id": "size",
+      "label": "File size and quality"
+    },
+    {
+      "id": "check",
+      "label": "Check that it worked"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the file first."
+    },
+    {
+      "slug": "view-metadata",
+      "icon": "search",
+      "name": "View Metadata",
+      "why": "Check if it is linearized."
+    },
+    {
+      "slug": "repair-pdf",
+      "icon": "file",
+      "name": "Repair PDF",
+      "why": "Fix a damaged file."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine files first."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

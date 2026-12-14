@@ -1,0 +1,306 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to edit PDF metadata</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        One file. It stays on your device. If it asks for a password, you are
+        prompted for it.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Title: Annual report</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Author: Dana Lee</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Keywords: budget, 2026</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Change the fields</h3>
+      </div>
+      <p>
+        The form opens with the values already in the file. Edit any field, or
+        press Add Custom Field for your own key and value.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the metadata</h3>
+      </div>
+      <p>
+        Press Save Metadata. The PDF downloads with the same file name as the
+        original.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF with a leftover title and an unknown author"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">Title: Microsoft Word - d3</text>
+        <text class="f-s" x="30" y="66">Author: PC-4471</text>
+        <text class="f-s" x="160" y="50">Tab shows</text>
+        <text class="f-s" x="160" y="66">a draft title</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF with a clean title and the right author"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">Title: Annual report</text>
+        <text class="f-s" x="30" y="66">Author: Dana Lee</text>
+        <text class="f-s" x="160" y="50">Same pages,</text>
+        <text class="f-s" x="160" y="66">correct properties</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Fields you can edit
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Field</th>
+          <th scope="col">What it holds</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Title</td>
+          <td>The document name</td>
+          <td>Many readers show it instead of the file name</td>
+        </tr>
+        <tr>
+          <td>Author</td>
+          <td>Who wrote the document</td>
+          <td>Plain text</td>
+        </tr>
+        <tr>
+          <td>Subject, Keywords</td>
+          <td>A short description and search terms</td>
+          <td>Keywords are split at commas</td>
+        </tr>
+        <tr>
+          <td>Creator, Producer</td>
+          <td>The program that made the file</td>
+          <td>Free text</td>
+        </tr>
+        <tr>
+          <td>Creation and modification date</td>
+          <td>When the file was made and last changed</td>
+          <td>Date and time pickers</td>
+        </tr>
+        <tr>
+          <td>Custom fields</td>
+          <td>Your own key and value pairs</td>
+          <td>Not shown by every reader</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Every PDF has a set of properties: title, author, subject, keywords and
+      dates. They are often wrong, with a title like "Microsoft Word - draft3"
+      or the name of a computer as the author. This tool lets you change them in
+      your browser, so the file you are editing is never uploaded.
+    </p>
+
+    <h2 id="what">What you can edit</h2>
+    <p>
+      Title, Author, Subject, Keywords, Creator, Producer, Creation Date and
+      Modification Date. The form is filled with what the file already holds, so
+      you only change what is wrong. Keywords are typed separated by commas.
+    </p>
+
+    <h2 id="title">Change the PDF title</h2>
+    <p>
+      Many browsers and readers show the Title property in the tab or window bar
+      instead of the file name, so a wrong title is the first thing people see.
+      Type a clear title and save. This is the most common reason to open this
+      page.
+    </p>
+
+    <h2 id="dates">Dates</h2>
+    <p>
+      The two date fields are date and time pickers. Leave Creation Date empty
+      and the existing value is kept. Leave Modification Date empty and the file
+      is stamped with the current time when you save.
+    </p>
+
+    <h2 id="custom">Custom fields</h2>
+    <p>
+      Press Add Custom Field and type a key such as Department and a value such
+      as Marketing. Fields already in the file are listed and can be changed or
+      removed with the delete button. A row with an empty key or value is
+      ignored. Not every PDF reader shows custom fields, but they stay in the
+      file.
+    </p>
+
+    <h2 id="limits">What it does not change</h2>
+    <p>
+      The tool edits the document properties of the file. It does not rewrite
+      the separate XMP metadata block that some programs, such as InDesign, add,
+      and it does not touch the content of the pages. To clear everything at
+      once, use <a href="/remove-metadata">Remove Metadata</a>. To see what a
+      file holds before you change it, use
+      <a href="/view-metadata">View Metadata</a>.
+    </p>
+    <p>
+      The saved file keeps the original file name, so your browser may add a
+      number to it if the original is in the same folder.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A PDF library on your device reads the properties, writes your new values
+      and saves a new file. The file is never uploaded.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Fixing a title before you publish a PDF, setting the author on a report,
+      adding keywords for a document archive, and tidying files that came out of
+      a scanner or export tool with machine names.
+    </p>
+    <ul>
+      <li>
+        <strong>Editing the visible text</strong> is a different job. Use
+        <a href="/edit-pdf">Edit PDF</a>.
+      </li>
+      <li>
+        <strong>Properties are not security.</strong> Anyone can read and change
+        them, so do not rely on them to hide anything.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I edit PDF metadata?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the file, change the fields in the form, press Save Metadata and
+        keep the downloaded copy.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no watermark.</div>
+    </details>
+    <details>
+      <summary>
+        Which fields can I change?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Title, author, subject, keywords, creator, producer, creation date and
+        modification date, plus any custom fields you add.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I change the title that shows in the browser tab?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Change the Title field and save. Many readers show it instead of the
+        file name.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I change the author of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Type the new name in the Author field and save.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if I leave the dates empty?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        An empty creation date keeps the existing one. An empty modification
+        date is replaced with the time of saving.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it change the text or pages of the PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Only the properties change. The pages are left as they are.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The properties are edited in your browser and the file never leaves
+        your device.
+      </div>
+    </details>
+  </div>
+</section>

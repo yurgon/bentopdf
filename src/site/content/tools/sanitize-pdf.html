@@ -1,0 +1,317 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to sanitize a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        One file. It stays on your device. If it asks for a password, you are
+        prompted for it.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Remove Metadata: on</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Remove JavaScript: on</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Remove Embedded Fonts: off</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose what to remove</h3>
+      </div>
+      <p>
+        Nine switches are on by default and Remove Embedded Fonts is off. Untick
+        anything you want to keep.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Sanitize and save</h3>
+      </div>
+      <p>
+        Press Sanitize PDF. The cleaned file downloads with the same file name
+        as the original.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF with metadata, comments, scripts and attachments"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">draft.pdf</text>
+        <text class="f-s" x="30" y="48">Author, comments, links</text>
+        <text class="f-s" x="30" y="66">Scripts, attachments</text>
+        <text class="f-s" x="160" y="50">More inside</text>
+        <text class="f-s" x="160" y="66">than you see</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF with those parts removed"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">draft.pdf</text>
+        <text class="f-s" x="30" y="48">No author, no comments</text>
+        <text class="f-s" x="30" y="66">No scripts, no files</text>
+        <text class="f-s" x="160" y="50">Same pages,</text>
+        <text class="f-s" x="160" y="66">nothing extra</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Sanitize options
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Option</th>
+          <th scope="col">What it removes</th>
+          <th scope="col">Default</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Flatten Forms</td>
+          <td>Form fields become fixed page content</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Metadata</td>
+          <td>Properties, XMP stream, document IDs, private data</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Annotations</td>
+          <td>Comments, highlights and other marks</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove JavaScript</td>
+          <td>Scripts and actions that launch or submit</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Embedded Files</td>
+          <td>Attached files and file attachment marks</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Layers (OCG)</td>
+          <td>Layer settings and content on hidden layers</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Links</td>
+          <td>Clickable links and jumps</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Structure Tree</td>
+          <td>The tags used by screen readers</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove MarkInfo</td>
+          <td>The "tagged PDF" flag</td>
+          <td>On</td>
+        </tr>
+        <tr>
+          <td>Remove Embedded Fonts</td>
+          <td>The font files inside the PDF</td>
+          <td>Off</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A PDF can hold far more than the pages you see: author names, comments,
+      scripts, attached files and hidden layers. Before you send a file outside
+      your team, you may want all of it gone. This tool sanitizes the PDF in
+      your browser, so the file is never uploaded.
+    </p>
+
+    <h2 id="options">The ten options</h2>
+    <p>
+      Each option is a switch. Nine are on from the start; Remove Embedded Fonts
+      is off. You can keep what you need: for example, untick Remove Links to
+      keep clickable links, or untick Flatten Forms to keep a form fillable. If
+      every switch is off, the tool tells you there is nothing to do.
+    </p>
+
+    <h2 id="scripts">Scripts and dangerous actions</h2>
+    <p>
+      Remove JavaScript clears document scripts and the actions that run
+      JavaScript, launch a program, import data, submit a form or open an
+      embedded file. Safe actions, such as jumping to a page, are kept. This is
+      the option to use before you open or share a file from an unknown source.
+    </p>
+
+    <h2 id="tradeoffs">What each choice costs you</h2>
+    <p>
+      Removing the structure tree and MarkInfo strips the tags screen readers
+      use, so do not use them on files that must be accessible. Removing links
+      makes every link plain text. Removing embedded fonts shrinks the file but
+      the text may then show in a substitute font, so check the result.
+      Flattening forms makes filled fields permanent.
+    </p>
+    <p>
+      This is permanent: the saved file has no record of what was removed, so
+      keep your original. If a step cannot be completed, the tool downloads the
+      file anyway and lists the steps that failed, because that content may
+      still be in the file.
+    </p>
+
+    <h2 id="vs">Sanitize or Remove Metadata?</h2>
+    <p>
+      If you only want the author, software and dates gone,
+      <a href="/remove-metadata">Remove Metadata</a> is simpler and touches
+      nothing else. Sanitize covers metadata and much more. To black out visible
+      text rather than hidden data, use <a href="/redact-pdf">Redact PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A PDF library on your device walks through the file, deletes the parts you
+      chose and saves a new copy. The file is never uploaded.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Sharing a contract or report outside the company, sending a file to a
+      court or a journalist, opening a PDF of unknown origin, and preparing
+      documents for publication.
+    </p>
+    <ul>
+      <li>
+        <strong>Visible text and images stay.</strong> A name written on a page
+        is not removed. Use <a href="/redact-pdf">Redact PDF</a> for that.
+      </li>
+      <li>
+        <strong>Metadata inside images</strong>, such as camera data in a photo,
+        is part of the image and is not cleaned.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I sanitize a PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the file, keep or untick the options, press Sanitize PDF and save
+        the cleaned copy.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no watermark.</div>
+    </details>
+    <details>
+      <summary>
+        What does sanitizing remove?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Up to ten things: metadata, annotations, JavaScript, embedded files,
+        layers, links, the structure tree, MarkInfo, plus flattened forms and,
+        if you choose, embedded fonts.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I remove JavaScript from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Leave Remove JavaScript ticked and run the tool. Scripts and the actions
+        that launch programs or submit forms are removed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will my PDF look the same?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        The pages look the same by default. Removing links, comments or embedded
+        fonts changes what is on them, so check the result.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it make a PDF accessible or inaccessible?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Removing the structure tree makes it less accessible to screen readers.
+        Untick that option if accessibility matters.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I undo it?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The removed parts are not kept, so keep your original file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The file is cleaned in your browser and never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

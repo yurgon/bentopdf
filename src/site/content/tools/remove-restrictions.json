@@ -1,0 +1,100 @@
+{
+  "slug": "remove-restrictions",
+  "mainQuery": "remove restrictions from pdf",
+  "title": "Remove Restrictions from PDF: Unlock Print, Copy, Edit",
+  "description": "Remove restrictions from PDF in your browser: allow printing, copying and editing again. Free, no account, the file is never uploaded.",
+  "h1": "Remove Restrictions from PDF",
+  "crumb": "Remove Restrictions",
+  "promise": "Remove restrictions from PDF files so they can be printed, copied and edited again. The file is processed in your browser and never uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Print, copy, edit",
+    "Owner password optional"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Remove Restrictions from PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Removes printing, editing and copying restrictions",
+      "Removes the encryption from the file",
+      "Optional password field for files that need one",
+      "Keeps the pages, text and images unchanged",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to remove restrictions from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what",
+      "label": "What the tool removes"
+    },
+    {
+      "id": "password",
+      "label": "Do you need a password?"
+    },
+    {
+      "id": "signed",
+      "label": "Signed documents"
+    },
+    {
+      "id": "rules",
+      "label": "Use it on files you may change"
+    },
+    {
+      "id": "again",
+      "label": "Setting restrictions again"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "unlock-pdf",
+      "icon": "lock",
+      "name": "Unlock PDF",
+      "why": "Remove a password to open."
+    },
+    {
+      "slug": "change-permissions",
+      "icon": "lock",
+      "name": "Change Permissions",
+      "why": "Set print and copy rules."
+    },
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "OCR PDF",
+      "why": "Make scanned text selectable."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

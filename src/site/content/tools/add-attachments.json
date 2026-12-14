@@ -1,0 +1,92 @@
+{
+  "slug": "add-attachments",
+  "mainQuery": "attach file to pdf",
+  "title": "Attach File to PDF: Embed Files Inside a PDF, Free",
+  "description": "Attach file to PDF in your browser: embed documents, spreadsheets or images in a PDF at document level or on chosen pages. Free, nothing is uploaded.",
+  "h1": "Add Attachments to PDF",
+  "crumb": "Add Attachments",
+  "promise": "Attach file to PDF: embed one or more files of any type inside a PDF, for the whole document or for chosen pages. Your files are not uploaded.",
+  "facts": [
+    "Your files are not uploaded",
+    "Any file type",
+    "Whole file or chosen pages"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Add Attachments to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Embeds one or more files of any type in a PDF",
+      "Document level attachments for the whole file",
+      "Page level attachments for a page range such as 1,3,5-7",
+      "Saves with the original PDF file name",
+      "Files are processed in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to attach a file to a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "levels",
+      "label": "Document level or page level"
+    },
+    {
+      "id": "files",
+      "label": "Which files you can attach"
+    },
+    {
+      "id": "viewers",
+      "label": "Who can see the attachments"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "edit-attachments",
+      "icon": "edit",
+      "name": "Edit Attachments",
+      "why": "See and remove attachments."
+    },
+    {
+      "slug": "extract-attachments",
+      "icon": "file",
+      "name": "Extract Attachments",
+      "why": "Save them back out."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine PDFs instead."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the result."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Loads a small PDF library the first time"
+}

@@ -1,0 +1,284 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to make a linearized PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDFs</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDFs</h3>
+      </div>
+      <p>
+        One or many. Press Add More Files to add more, or Clear All to start
+        over. They stay on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">report.pdf</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">brochure.pdf</text>
+          <rect class="f-accent" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">manual.pdf</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Check the list</h3>
+      </div>
+      <p>
+        There are no settings. Every file in the list is linearized the same
+        way.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">ZIP</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Linearize and save</h3>
+      </div>
+      <p>
+        Press Linearize PDF. The results come as linearized-pdfs.zip, each file
+        named linearized- plus its original name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF that loads fully before it shows"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">catalog.pdf</text>
+        <text class="f-s" x="30" y="48">Loads all 90 pages</text>
+        <text class="f-s" x="30" y="66">before page 1 shows</text>
+        <text class="f-s" x="160" y="50">Blank wait on</text>
+        <text class="f-s" x="160" y="66">slow connections</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF showing the first page early"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">catalog.pdf</text>
+        <text class="f-s" x="30" y="48">Page 1 shows first</text>
+        <text class="f-s" x="30" y="66">rest keeps loading</text>
+        <text class="f-s" x="160" y="50">Same pages,</text>
+        <text class="f-s" x="160" y="66">faster start</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Linearized or not
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Question</th>
+          <th scope="col">Normal PDF</th>
+          <th scope="col">Linearized PDF</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>When can page 1 show?</td>
+          <td>After most of the file is read</td>
+          <td>As soon as its part has arrived</td>
+        </tr>
+        <tr>
+          <td>Page content</td>
+          <td>As made</td>
+          <td>Identical</td>
+        </tr>
+        <tr>
+          <td>File size</td>
+          <td>As made</td>
+          <td>Usually a little larger</td>
+        </tr>
+        <tr>
+          <td>Editing afterward</td>
+          <td>Possible</td>
+          <td>May be lost when an editor saves it</td>
+        </tr>
+        <tr>
+          <td>Other name</td>
+          <td>None</td>
+          <td>Fast Web View, web optimized</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A normal PDF stores its page index at the end, so a viewer may need much
+      of the file before it can show page 1. A linearized PDF, also called Fast
+      Web View, is arranged so the first page comes first. This tool makes one
+      in your browser, so your files are never uploaded.
+    </p>
+
+    <h2 id="what">What is a linearized PDF?</h2>
+    <p>
+      Linearization is a way of laying out the objects in a PDF file: the first
+      page and the index it needs go at the start, followed by the other pages
+      in order. Nothing visible changes. Adobe calls it Fast Web View, and some
+      programs call it web optimized.
+    </p>
+
+    <h2 id="when">When it helps</h2>
+    <p>
+      It helps when a PDF is opened from a website in a viewer that can request
+      parts of a file, which most browsers and Acrobat do. On a slow connection,
+      page 1 appears without waiting for a large catalog or manual to finish
+      downloading. It does not matter for files that are only emailed or saved
+      to disk.
+    </p>
+
+    <h2 id="size">File size and quality</h2>
+    <p>
+      Linearization does not compress anything and does not change the pages, so
+      quality is untouched. The file is often a little larger because of the
+      extra index at the start. To shrink the file, use
+      <a href="/compress-pdf">Compress PDF</a>, then linearize the result last.
+    </p>
+
+    <h2 id="check">Check that it worked</h2>
+    <p>
+      Open the result in <a href="/view-metadata">View Metadata</a>: the info
+      lists whether the file is linearized. Your web server also needs to
+      support partial downloads for the speed benefit to show up; most do.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      qpdf, a PDF tool compiled to run in your browser, rewrites each file in
+      linearized order. The small engine, about 1.3 MB, loads from this site the
+      first time. A file that cannot be processed is skipped, and the rest still
+      go into the ZIP. Your files are never uploaded.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Catalogs, manuals, reports and brochures that you put on a website, and
+      files you are handing to a web team.
+    </p>
+    <ul>
+      <li>
+        <strong>Even one file comes in a ZIP.</strong> Unzip it to get the PDF.
+      </li>
+      <li>
+        <strong>A broken PDF</strong> may fail. Try
+        <a href="/repair-pdf">Repair PDF</a> first.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I make a linearized PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add your PDFs, press Linearize PDF and save the ZIP with the results.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no limit on files.</div>
+    </details>
+    <details>
+      <summary>
+        What is Fast Web View?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Another name for a linearized PDF: the first page is stored first, so it
+        can show before the rest has loaded.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it make the PDF smaller?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It only rearranges the file and is often slightly larger. Use
+        Compress PDF to reduce the size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the pages look different?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">No. Pages, text, images and links are identical.</div>
+    </details>
+    <details>
+      <summary>
+        Why do I get a ZIP for one file?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The tool always saves its results in linearized-pdfs.zip. Unzip it to
+        get the PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How can I tell if a PDF is linearized?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Open it in View Metadata. The info shows whether the file is linearized.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my PDFs uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. They are processed in your browser and never leave your device.
+      </div>
+    </details>
+  </div>
+</section>

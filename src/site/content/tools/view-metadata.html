@@ -1,0 +1,280 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to view PDF metadata</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        One file. It stays on your device. If it asks for a password, you are
+        prompted for it.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Info Dictionary</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">XMP Metadata</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Interactive Form Fields</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Read the sections</h3>
+      </div>
+      <p>
+        The page lists the document info, the XMP metadata and any form fields,
+        with dates shown in a readable form.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Copy Metadata as JSON</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">{ "Author": "J. Smith" }</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Paste it anywhere</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Copy it if you need it</h3>
+      </div>
+      <p>
+        Press Copy Metadata as JSON to put the document info on your clipboard.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF whose properties are hidden from view"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">contract.pdf</text>
+        <text class="f-s" x="30" y="48">Looks like any file</text>
+        <text class="f-s" x="30" y="66">Details are hidden</text>
+        <text class="f-s" x="160" y="50">Who made it?</text>
+        <text class="f-s" x="160" y="66">With what?</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the properties listed one by one"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Author: J. Smith</text>
+        <text class="f-s" x="30" y="48">Producer: Word</text>
+        <text class="f-s" x="30" y="66">Created: 14 Mar 2026</text>
+        <text class="f-s" x="160" y="50">Everything the</text>
+        <text class="f-s" x="160" y="66">file says about itself</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Sections shown for a PDF
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Section</th>
+          <th scope="col">What it shows</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Info Dictionary</td>
+          <td>
+            Title, author, subject, keywords, creator, producer, dates, PDF
+            version and flags
+          </td>
+          <td>Dates are shown in a readable form</td>
+        </tr>
+        <tr>
+          <td>XMP Metadata</td>
+          <td>The richer tag block some programs add</td>
+          <td>Shown as tags and values, or "none found"</td>
+        </tr>
+        <tr>
+          <td>Interactive Form Fields</td>
+          <td>Field names and their current values</td>
+          <td>Empty fields show as not set</td>
+        </tr>
+        <tr>
+          <td>Copy Metadata as JSON</td>
+          <td>The document info values</td>
+          <td>XMP and form fields are not in the copy</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A PDF carries more than its pages: the program that made it, the author
+      name, the dates, and sometimes a whole XMP block of tags. This viewer
+      reads all of it in your browser and shows it in plain lists, so the file
+      you are checking is never uploaded.
+    </p>
+
+    <h2 id="info">The document info</h2>
+    <p>
+      This is the classic property list: title, author, subject, keywords,
+      creator, producer, creation date and modification date. The viewer also
+      shows what the reading engine reports about the file, such as the PDF
+      version and whether it is linearized, has forms or contains signatures. A
+      value the file does not have is shown as not set.
+    </p>
+
+    <h2 id="xmp">XMP metadata</h2>
+    <p>
+      Many programs, such as Adobe InDesign and Acrobat, write a second set of
+      properties as XMP, an XML block inside the file. It can repeat the fields
+      above and add more, such as tools used and history. The viewer unpacks it
+      into a list of tags and values. If the file has none, the section says so.
+    </p>
+
+    <h2 id="forms">Form fields</h2>
+    <p>
+      If the PDF is a form, every field is listed with its name and current
+      value. This is a quick way to see what was typed into a form without
+      opening it in a reader.
+    </p>
+
+    <h2 id="json">Copy as JSON</h2>
+    <p>
+      The Copy Metadata as JSON button copies the document info as a small JSON
+      object, handy for a script or a spreadsheet. The XMP and form field lists
+      are not included in the copy.
+    </p>
+
+    <h2 id="next">What to do with what you find</h2>
+    <p>
+      To correct a field, use <a href="/edit-metadata">Edit Metadata</a>. To
+      wipe the properties before you share a file, use
+      <a href="/remove-metadata">Remove Metadata</a>. For comments, scripts and
+      attachments as well, use <a href="/sanitize-pdf">Sanitize PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      The PDF reading engine in your browser opens the file and returns its
+      properties and XMP block, which the page lays out as lists. Nothing is
+      sent to a server.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Checking who and what made a file before you publish it, confirming that a
+      clean-up worked, finding the PDF version, and reading form values.
+    </p>
+    <ul>
+      <li><strong>It only reads.</strong> The file is not changed.</li>
+      <li>
+        <strong>Metadata inside images</strong>, such as camera data in a photo
+        placed on a page, is not listed.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I view PDF metadata?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the file and the properties are listed on the page. Nothing else is
+        needed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no limit.</div>
+    </details>
+    <details>
+      <summary>
+        What is shown?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        The document info, the XMP metadata and the interactive form fields, if
+        the file has them.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I see who created a PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, if the file records it: the Author, Creator and Producer fields
+        name the person and the programs.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is XMP metadata?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        An XML block of properties that some programs add to a PDF. The viewer
+        shows it as a list of tags and values.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I copy the metadata?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes. Copy Metadata as JSON copies the document info. XMP and form fields
+        are not included.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it change my file?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">No. The viewer only reads the file.</div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The file is read in your browser and never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,100 @@
+{
+  "slug": "edit-metadata",
+  "mainQuery": "edit pdf metadata",
+  "title": "Edit PDF Metadata: Change Title, Author, Dates, Free",
+  "description": "Edit PDF metadata in your browser: change the title, author, subject, keywords, creator and dates, or add custom fields. Free, nothing is uploaded.",
+  "h1": "Edit PDF Metadata",
+  "crumb": "Edit Metadata",
+  "promise": "Edit PDF metadata: change the title, author, subject, keywords, creator, producer and dates of a PDF, or add your own fields. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Eight standard fields",
+    "Add custom fields"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Edit PDF Metadata",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Edits title, author, subject and keywords",
+      "Edits creator, producer, creation and modification dates",
+      "Adds, edits and deletes custom fields",
+      "Fills the form with the values already in the file",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to edit PDF metadata"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what",
+      "label": "What you can edit"
+    },
+    {
+      "id": "title",
+      "label": "Change the PDF title"
+    },
+    {
+      "id": "dates",
+      "label": "Dates"
+    },
+    {
+      "id": "custom",
+      "label": "Custom fields"
+    },
+    {
+      "id": "limits",
+      "label": "What it does not change"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "view-metadata",
+      "icon": "search",
+      "name": "View Metadata",
+      "why": "Read every property first."
+    },
+    {
+      "slug": "remove-metadata",
+      "icon": "redact",
+      "name": "Remove Metadata",
+      "why": "Clear the properties instead."
+    },
+    {
+      "slug": "sanitize-pdf",
+      "icon": "check",
+      "name": "Sanitize PDF",
+      "why": "Strip scripts and hidden data."
+    },
+    {
+      "slug": "edit-pdf",
+      "icon": "edit",
+      "name": "Edit PDF",
+      "why": "Change what is on the pages."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

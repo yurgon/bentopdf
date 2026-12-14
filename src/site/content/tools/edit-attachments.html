@@ -1,0 +1,252 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to remove attachments from a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>One file. The list of its attachments appears.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">budget.xlsx</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">notes.docx</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Remove All Attachments</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Mark what to delete</h3>
+      </div>
+      <p>
+        Press the bin button next to a file, or Remove All Attachments. Pressing
+        again undoes the mark.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the changes</h3>
+      </div>
+      <p>
+        Press Save Changes. The PDF downloads without the marked files, with the
+        same file name as the original.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF carrying two embedded files"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">2 attachments</text>
+        <text class="f-s" x="30" y="66">budget.xlsx, notes.docx</text>
+        <text class="f-s" x="160" y="50">Files travel</text>
+        <text class="f-s" x="160" y="66">with the PDF</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF with the attachments removed"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">No attachments</text>
+        <text class="f-s" x="30" y="66">Smaller file</text>
+        <text class="f-s" x="160" y="50">Just the pages</text>
+        <text class="f-s" x="160" y="66">remain</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What the page does
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Action</th>
+          <th scope="col">Result</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Open a PDF</td>
+          <td>Lists each attachment with its name</td>
+          <td>Shows document or page level</td>
+        </tr>
+        <tr>
+          <td>Bin button on a file</td>
+          <td>Marks it for deletion</td>
+          <td>Press again to unmark</td>
+        </tr>
+        <tr>
+          <td>Remove All Attachments</td>
+          <td>Marks every file</td>
+          <td>The button becomes Deselect All</td>
+        </tr>
+        <tr>
+          <td>Save Changes</td>
+          <td>Downloads the PDF without the marked files</td>
+          <td>Needs at least one mark</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Some PDFs carry other files inside them, and you may not want those to
+      travel with the document. This tool lists the attachments in your browser
+      and lets you delete the ones you choose, so the PDF is never uploaded.
+    </p>
+
+    <h2 id="list">What you see</h2>
+    <p>
+      After you add a PDF, every embedded file is listed by name, together with
+      whether it is attached to the document as a whole or to a particular page.
+      A PDF with no attachments shows an empty list.
+    </p>
+
+    <h2 id="remove">Removing files</h2>
+    <p>
+      Mark files one by one with the bin button, or mark them all at once.
+      Nothing is deleted until you press Save Changes, so you can change your
+      mind. The PDF pages are not touched.
+    </p>
+
+    <h2 id="keep">Keeping a copy of the files</h2>
+    <p>
+      This page only deletes. To save the attachments out of the PDF first, use
+      <a href="/extract-attachments">Extract Attachments</a>. To clear other
+      hidden content at the same time, such as metadata and scripts, use
+      <a href="/sanitize-pdf">Sanitize PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A PDF library reads the attachment list from your file and writes a new
+      copy without the marked ones. The first time, the library, a small script,
+      is loaded from a public content network, jsDelivr. Your PDF is not sent
+      anywhere.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Sending a report without the working files behind it, removing a draft
+      spreadsheet before publishing, and shrinking a PDF that carries large
+      attachments.
+    </p>
+    <ul>
+      <li>
+        <strong>It cannot undo a deletion.</strong> Keep your original PDF.
+      </li>
+      <li>
+        <strong>Other hidden content</strong>, such as comments and scripts,
+        stays unless you use <a href="/sanitize-pdf">Sanitize PDF</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I remove attachments from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the file, mark the attachments with the bin button, press Save
+        Changes and keep the new PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no watermark.</div>
+    </details>
+    <details>
+      <summary>
+        Can I remove all attachments at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Press Remove All Attachments, then Save Changes.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it find attachments on pages too?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. The list shows files attached to the document and files attached to
+        pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I save the files before deleting them?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Not here. Use Extract Attachments first, then come back.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The file is edited in your browser. The first use loads a small PDF
+        library from a public content network.
+      </div>
+    </details>
+  </div>
+</section>

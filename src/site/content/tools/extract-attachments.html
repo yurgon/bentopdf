@@ -1,0 +1,255 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to extract attachments from a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDFs</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDFs</h3>
+      </div>
+      <p>One or several. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">report.pdf</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">contract.pdf</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Extract Attachments</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Extract Attachments</h3>
+      </div>
+      <p>The tool reads each PDF and collects every embedded file it finds.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">ZIP</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the ZIP</h3>
+      </div>
+      <p>The files download together as extracted-attachments.zip.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: files hidden inside a PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">budget.xlsx inside</text>
+        <text class="f-s" x="30" y="66">notes.docx inside</text>
+        <text class="f-s" x="160" y="50">Hard to find</text>
+        <text class="f-s" x="160" y="66">in some viewers</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the embedded files saved in a ZIP"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">extracted-attachments.zip</text>
+        <text class="f-s" x="30" y="48">report_budget.xlsx</text>
+        <text class="f-s" x="30" y="66">report_notes.docx</text>
+        <text class="f-s" x="160" y="50">Ready to open</text>
+        <text class="f-s" x="160" y="66">on their own</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        How files are named in the ZIP
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Attachment</th>
+          <th scope="col">Name in the ZIP</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Document level file</td>
+          <td>pdfname_filename</td>
+          <td>For example report_budget.xlsx</td>
+        </tr>
+        <tr>
+          <td>Page level file</td>
+          <td>pdfname_pageN_filename</td>
+          <td>For example report_page3_chart.png</td>
+        </tr>
+        <tr>
+          <td>Same name twice</td>
+          <td>A number is added</td>
+          <td>Nothing is overwritten</td>
+        </tr>
+        <tr>
+          <td>PDF with no attachments</td>
+          <td>Skipped</td>
+          <td>If none have any, you are told</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A PDF can carry other files inside it, and not every viewer makes them
+      easy to open. This tool pulls them all out in your browser and saves them
+      in one ZIP, so nothing is uploaded.
+    </p>
+
+    <h2 id="what">What is extracted</h2>
+    <p>
+      Every file embedded in the PDF, whether it belongs to the whole document
+      or to a particular page. The files are saved exactly as they were
+      attached, with their original contents.
+    </p>
+
+    <h2 id="names">File names in the ZIP</h2>
+    <p>
+      Each name starts with the name of the PDF it came from, so files from
+      several PDFs do not clash. Files attached to a page include the page
+      number. If a name still repeats, a number is added, so nothing is
+      overwritten.
+    </p>
+
+    <h2 id="none">When nothing is found</h2>
+    <p>
+      If none of the PDFs you added has an attachment, the tool tells you there
+      is nothing to extract and no ZIP is made. PDFs without attachments are
+      skipped when others have some. To see what a single PDF holds before
+      extracting, or to delete attachments, use
+      <a href="/edit-attachments">Edit Attachments</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A PDF library reads the embedded files from each PDF and a ZIP library
+      packs them on your device. The first time, the PDF library, a small
+      script, is loaded from a public content network, jsDelivr. Your PDFs are
+      not sent anywhere.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Getting the spreadsheet or contract that came inside a report, recovering
+      source files from an archived PDF, and checking what a file carries before
+      you forward it.
+    </p>
+    <ul>
+      <li>
+        <strong>Pictures on the pages</strong> are not attachments. Use
+        <a href="/extract-images">Extract Images</a> for those.
+      </li>
+      <li>
+        <strong>An encrypted PDF</strong> with a password to open may not be
+        read. Unlock it first with <a href="/unlock-pdf">Unlock PDF</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I extract attachments from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Extract Attachments and save the ZIP.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no limit on files.</div>
+    </details>
+    <details>
+      <summary>
+        Can I extract from many PDFs at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Add as many as you like. All files go into one ZIP.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it include attachments on pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Files attached to pages are included, with the page number in their
+        name.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if a PDF has no attachments?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It is skipped. If none of your PDFs have any, the tool says there is
+        nothing to extract.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are the files changed?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">No. They are saved as they were attached.</div>
+    </details>
+    <details>
+      <summary>
+        Are my PDFs uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The files are read in your browser. The first use loads a small PDF
+        library from a public content network.
+      </div>
+    </details>
+  </div>
+</section>

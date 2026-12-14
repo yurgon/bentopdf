@@ -1,0 +1,92 @@
+{
+  "slug": "edit-attachments",
+  "mainQuery": "remove attachments from pdf",
+  "title": "Remove Attachments from PDF: View and Delete Files",
+  "description": "Remove attachments from PDF in your browser: see the files embedded in a PDF and delete the ones you pick. Free, nothing is uploaded.",
+  "h1": "Edit PDF Attachments",
+  "crumb": "Edit Attachments",
+  "promise": "Remove attachments from PDF files: see every embedded file, pick the ones to delete, or remove them all. Your files are not uploaded.",
+  "facts": [
+    "Your file is not uploaded",
+    "Delete one or all",
+    "Page and document files"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Edit PDF Attachments",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Lists the files embedded in a PDF",
+      "Shows whether each is attached to the document or a page",
+      "Removes chosen attachments or all of them",
+      "Saves with the original PDF file name",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to remove attachments from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "list",
+      "label": "What you see"
+    },
+    {
+      "id": "remove",
+      "label": "Removing files"
+    },
+    {
+      "id": "keep",
+      "label": "Keeping a copy of the files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "extract-attachments",
+      "icon": "file",
+      "name": "Extract Attachments",
+      "why": "Save the files out first."
+    },
+    {
+      "slug": "add-attachments",
+      "icon": "plus",
+      "name": "Add Attachments",
+      "why": "Embed files in a PDF."
+    },
+    {
+      "slug": "sanitize-pdf",
+      "icon": "check",
+      "name": "Sanitize PDF",
+      "why": "Clear other hidden data too."
+    },
+    {
+      "slug": "remove-metadata",
+      "icon": "redact",
+      "name": "Remove Metadata",
+      "why": "Clear the properties."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Loads a small PDF library the first time"
+}

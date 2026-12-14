@@ -1,0 +1,92 @@
+{
+  "slug": "prepare-pdf-for-ai",
+  "mainQuery": "prepare pdf for ai",
+  "title": "Prepare PDF for AI: Export Text as LlamaIndex JSON",
+  "description": "Prepare PDF for AI in your browser: export page text, headings and document info as LlamaIndex JSON for RAG and LLM tools. Nothing is uploaded.",
+  "h1": "Prepare PDF for AI",
+  "crumb": "Prepare PDF for AI",
+  "promise": "Prepare PDF for AI use: export the text of each page, with headings and document info, as LlamaIndex JSON for RAG and LLM tools. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "LlamaIndex JSON", "Many PDFs at once"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Prepare PDF for AI",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Extracts the text of each page as LlamaIndex documents",
+      "Adds page number, headings and document info as metadata",
+      "Handles one PDF or many",
+      "One JSON file per PDF, or a ZIP for several",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to prepare a PDF for AI"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "format",
+      "label": "What the output looks like"
+    },
+    {
+      "id": "rag",
+      "label": "Using it for RAG and LLM work"
+    },
+    {
+      "id": "scans",
+      "label": "Scanned PDFs"
+    },
+    {
+      "id": "files",
+      "label": "File names and several PDFs"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "OCR PDF",
+      "why": "Make scans readable first."
+    },
+    {
+      "slug": "pdf-to-markdown",
+      "icon": "type",
+      "name": "PDF to Markdown",
+      "why": "Clean text with headings."
+    },
+    {
+      "slug": "pdf-to-text",
+      "icon": "type",
+      "name": "PDF to Text",
+      "why": "Plain text only."
+    },
+    {
+      "slug": "pdf-to-json",
+      "icon": "file",
+      "name": "PDF to JSON",
+      "why": "A general JSON export."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Loads a PDF engine the first time"
+}

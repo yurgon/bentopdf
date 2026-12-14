@@ -1,0 +1,93 @@
+{
+  "slug": "change-permissions",
+  "mainQuery": "edit pdf permissions",
+  "title": "Edit PDF Permissions: Set Print, Copy and Edit Rules",
+  "description": "Edit PDF permissions in your browser: allow or block printing, copying, editing and more, with AES-256. Free, nothing is uploaded.",
+  "h1": "Change PDF Permissions",
+  "crumb": "Change Permissions",
+  "promise": "Edit PDF permissions: choose whether a PDF can be printed, copied, edited or annotated, and protect the settings with an owner password. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Seven permissions", "AES-256 encryption"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Change PDF Permissions",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Allow or block printing, copying, modifying and annotating",
+      "Allow or block form filling, page assembly and page extraction",
+      "Owner password protects the settings",
+      "Optional user password to open the file",
+      "Leave all passwords empty to decrypt the file",
+      "AES-256 encryption, runs in the browser"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to edit PDF permissions"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "owner",
+      "label": "Owner and user passwords"
+    },
+    {
+      "id": "readonly",
+      "label": "Making a PDF read only"
+    },
+    {
+      "id": "decrypt",
+      "label": "Removing encryption"
+    },
+    {
+      "id": "limits",
+      "label": "Permissions are not a lock"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password to open."
+    },
+    {
+      "slug": "remove-restrictions",
+      "icon": "lock",
+      "name": "Remove Restrictions",
+      "why": "Allow print and copy again."
+    },
+    {
+      "slug": "unlock-pdf",
+      "icon": "lock",
+      "name": "Unlock PDF",
+      "why": "Remove a password to open."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make forms and marks permanent."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}
