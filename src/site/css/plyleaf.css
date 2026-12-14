@@ -745,6 +745,14 @@
 }
 
 /* tables */
+/* On a narrow or zoomed screen a wide table scrolls inside itself instead of the whole page (WCAG 1.4.10) */
+@media (max-width: 560px) {
+  .table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
 .table-wrap {
   overflow-x: auto;
   border: 1px solid var(--line);
@@ -1210,6 +1218,7 @@
 .doc-a .content {
   max-width: 760px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-20);
 }
 .block-title {
@@ -1222,7 +1231,7 @@
   margin-top: 1.6em;
 }
 .doc-a .steps {
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
   gap: var(--s-8) var(--s-5);
 }
 .block-updated {

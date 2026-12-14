@@ -62,3 +62,9 @@ body {
 .fixed.inset-0.bg-gray-900.bg-opacity-90 {
   background-color: color-mix(in oklab, var(--ink) 45%, transparent);
 }
+
+/* Links inside running text need more than colour to stand out (WCAG 1.4.1) */
+p a[href]:not([class*='bg-']):not([class*='btn']) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

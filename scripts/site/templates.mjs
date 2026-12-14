@@ -70,7 +70,7 @@ export function headerBar(site, current, { skipLink = true } = {}) {
         `<a href="${n.href}"${n.wide ? ' class="nav-hide"' : ''}${n.href === current ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`
     )
     .join('\n        ');
-  return `${skipLink ? '\n    <a class="visually-hidden" href="#main">Skip to content</a>' : ''}
+  return `${skipLink ? '\n    <a class="visually-hidden skip-link" href="#main">Skip to content</a>' : ''}
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href="/"><svg class="brand-mark" aria-hidden="true"><use href="#i-mark" /></svg>${esc(site.name)}</a>
@@ -105,7 +105,7 @@ export function footerBar(site, slug) {
     .map(
       (c) => `
       <div>
-        <h3>${esc(c.title)}</h3>
+        <h2>${esc(c.title)}</h2>
         <ul>
           ${c.links.map((l) => `<li><a href="${l.href}">${esc(l.label)}</a></li>`).join('\n          ')}
         </ul>

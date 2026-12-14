@@ -132,6 +132,47 @@ function rewriteInternalLinks(document, knownSlugs) {
   }
 }
 
+/**
+ * BentoPDF's tool pages have no <main> and an unlabeled file input. Wrap the page between the
+ * header and footer in a main landmark (role=main on a div, not <main>: the language-copy
+ * builder reads <main> as page text) and name each file input after the text beside it.
+ */
+function fixLandmarksAndLabels(document) {
+  if (!document.querySelector('main, [role="main"]')) {
+    const header = document.querySelector('header.site-header');
+    const footer = document.querySelector('footer.site-footer');
+    if (header && footer && header.parentNode === footer.parentNode) {
+      const wrapper = document.createElement('div');
+      wrapper.id = 'main';
+      wrapper.setAttribute('role', 'main');
+      let node = header.nextSibling;
+      while (node && node !== footer) {
+        const next = node.nextSibling;
+        wrapper.appendChild(node);
+        node = next;
+      }
+      footer.parentNode.insertBefore(wrapper, footer);
+    }
+  }
+  let n = 0;
+  for (const input of document.querySelectorAll('input[type="file"]')) {
+    if (
+      input.hasAttribute('aria-label') ||
+      input.hasAttribute('aria-labelledby') ||
+      input.closest('label') ||
+      (input.id && document.querySelector(`label[for="${input.id}"]`))
+    )
+      continue;
+    const text = input.parentElement?.querySelector('p');
+    if (text) {
+      if (!text.id) text.id = `file-input-label-${++n}`;
+      input.setAttribute('aria-labelledby', text.id);
+    } else {
+      input.setAttribute('aria-label', 'Choose a file');
+    }
+  }
+}
+
 function enhance() {
   if (!fs.existsSync(DIST_DIR)) {
     console.error('enhance-seo-pages: dist not found, run vite build first');
@@ -149,6 +190,7 @@ function enhance() {
     fixSocialImages(document);
     fixApplicationCategory(document);
     rewriteInternalLinks(document, knownSlugs);
+    if (slug !== '404') fixLandmarksAndLabels(document);
 
     if (slug === 'index') {
       injectWebsiteSchema(document);
