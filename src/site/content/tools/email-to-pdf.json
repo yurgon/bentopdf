@@ -1,0 +1,92 @@
+{
+  "slug": "email-to-pdf",
+  "mainQuery": "eml to pdf",
+  "title": "EML to PDF: Convert Email Files (EML, MSG) to PDF",
+  "description": "Convert saved emails (.eml, .msg) to PDF in your browser. Choose A4, Letter or Legal. Many emails at once. Free, nothing is uploaded.",
+  "h1": "Email to PDF",
+  "crumb": "Email to PDF",
+  "promise": "EML to PDF: turn saved email files (.eml and .msg) into PDF documents, with sender, date and subject. Your emails are not uploaded.",
+  "facts": ["EML and MSG files", "Nothing is uploaded", "Many emails at once"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Email to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts .eml and .msg email files to PDF",
+      "A4, Letter or Legal page size",
+      "Optional CC, BCC and attachment list",
+      "Several emails at once, downloaded as a ZIP",
+      "Runs in the browser, emails are never uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert an email to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "get-file",
+      "label": "How to get an EML or MSG file"
+    },
+    {
+      "id": "options",
+      "label": "Page size and header options"
+    },
+    {
+      "id": "layout",
+      "label": "Formatting, images and links"
+    },
+    {
+      "id": "many",
+      "label": "Converting several emails"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several email PDFs into one file."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a long thread."
+    },
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password to a private message."
+    },
+    {
+      "slug": "word-to-pdf",
+      "icon": "file",
+      "name": "Word to PDF",
+      "why": "For documents instead of emails."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline after the first conversion"
+}

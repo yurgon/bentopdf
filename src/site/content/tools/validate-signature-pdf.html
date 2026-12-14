@@ -1,0 +1,283 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to validate a PDF signature</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the signed PDF</h3>
+      </div>
+      <p>Choose the file or drop it on the page. Checking starts on its own.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Trusted certificate (optional)</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">.pem .crt .cer</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Checked again</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add a trusted certificate if you have one</h3>
+      </div>
+      <p>
+        Upload your organization's root or intermediate certificate. Signatures
+        that chain to it are marked Trusted.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Signature 1: Valid</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Signature 2: Modified</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Signer, issuer, dates</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Read the results</h3>
+      </div>
+      <p>
+        Each signature gets its own card with its status, signer details and
+        certificate dates.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a signed PDF you are not sure about"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">offer.pdf</text>
+        <text class="f-s" x="30" y="48">Signed, but by</text>
+        <text class="f-s" x="30" y="66">whom? Changed</text>
+        <text class="f-s" x="160" y="50">since?</text>
+        <text class="f-s" x="160" y="66">No way to tell</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: a clear status for each signature"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Signature 1</text>
+        <text class="f-s" x="30" y="48">Valid, covers</text>
+        <text class="f-s" x="30" y="66">the whole file</text>
+        <text class="f-s" x="160" y="50">Signer and</text>
+        <text class="f-s" x="160" y="66">issuer shown</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A signed PDF shows a badge in some readers, but you may want to check it
+      yourself: who signed, with which certificate, and whether anything changed
+      afterward. This page reads every digital signature in the file and tests
+      it in your browser. The document is not uploaded.
+    </p>
+
+    <h2 id="what-it-checks">What it checks</h2>
+    <p>
+      For each signature the tool hashes the bytes the signature covers,
+      compares that hash with the one stored in the signature and verifies the
+      signature against the signer's public key. It also reads the signer and
+      issuer, the signing time and the certificate dates. Each signature appears
+      on its own card, and a summary at the top counts how many were found.
+    </p>
+
+    <h2 id="statuses">What the statuses mean</h2>
+    <ul>
+      <li>
+        <strong>Valid:</strong> the signature was verified, covers the whole
+        file and uses a secure digest.
+      </li>
+      <li>
+        <strong>Invalid:</strong> verification ran and failed, for example
+        because the bytes changed. The reason is shown on the card.
+      </li>
+      <li>
+        <strong>Modified After Signing:</strong> bytes were added after this
+        signature. The signed part is intact. A later signature or an
+        incremental save gives the same result, so look at what was added.
+      </li>
+      <li>
+        <strong>Unverified:</strong> the algorithm cannot be checked here, such
+        as Ed25519 or SM2. Confirm it in Acrobat or with openssl.
+      </li>
+      <li>
+        <strong>Insecure Digest:</strong> MD5 or SHA-1 was used, so the
+        signature is never reported as valid.
+      </li>
+    </ul>
+
+    <h2 id="trust">Who signed it: adding a trusted certificate</h2>
+    <p>
+      The tool has no built-in list of certificate authorities, so by itself it
+      can show that a signature is intact but not who stands behind the
+      certificate. Upload your organization's root or intermediate certificate
+      as .pem, .crt, .cer or .der and the check runs again: signatures whose
+      certificate matches it or chains to it get a Trusted badge and count as
+      valid in the summary.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Signature parsing and the cryptographic checks run in your browser with
+      the Web Crypto API and a certificate library. Supported are RSA (PKCS#1
+      v1.5 and PSS) and ECDSA on P-256, P-384 and P-521, with SHA-224, SHA-256,
+      SHA-384 or SHA-512. Neither the PDF nor your certificate leaves your
+      device.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Checking a contract or an invoice you received, confirming your own signed
+      file after <a href="/digital-sign-pdf">signing it</a>, testing a signing
+      setup.
+    </p>
+    <ul>
+      <li>
+        <strong>No revocation check.</strong> The tool does not ask OCSP servers
+        or read revocation lists. Use a desktop tool with network access for
+        that.
+      </li>
+      <li>
+        <strong>Expiry is judged by today's date.</strong> A certificate that
+        has expired since signing shows Certificate Expired. Compare Signed On
+        with the Valid From and Valid Until dates on the card.
+      </li>
+      <li>
+        A picture of a signature, as made by <a href="/sign-pdf">Sign PDF</a>,
+        is not a digital signature and is not listed.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I check whether a signed PDF was changed after signing?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF. For each signature the tool compares the hash of the
+        covered bytes with the one in the signature and verifies it. Any change
+        makes the status Invalid, with the reason on the card.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What do Valid, Invalid and Unverified mean?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Valid means the signature was verified, covers the whole file and uses a
+        secure digest. Invalid means verification failed. Unverified means the
+        algorithm cannot be checked here.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which signature algorithms are supported?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        RSA with PKCS#1 v1.5 or PSS, and ECDSA on P-256, P-384 and P-521, with
+        SHA-224, SHA-256, SHA-384 or SHA-512. MD5 and SHA-1 are flagged as
+        insecure.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why does it say Signer Identity Not Verified?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        There is no built-in list of authorities. Upload your organization's
+        root or intermediate certificate and signatures that chain to it become
+        Trusted.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does a partial coverage warning mean tampering?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It means bytes were added after the signature. The signed part is
+        intact. A second signature or an incremental save does the same, so
+        check what was added.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it check whether the certificate was revoked?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. It checks dates, the chain against a certificate you give, and the
+        signature itself, but not OCSP or revocation lists.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if the certificate has expired since signing?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Expiry is judged against today, so it shows Certificate Expired. Compare
+        the Signed On time with the certificate dates.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is the PDF or my certificate uploaded?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">No. All checks run in your browser.</div>
+    </details>
+  </div>
+</section>

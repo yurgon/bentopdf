@@ -1,0 +1,321 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">
+    How to add a digital signature to a PDF
+  </h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the PDF to sign</h3>
+      </div>
+      <p>
+        Choose the document or drop it on the page. It stays on your device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Certificate: .pfx .p12 .pem</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Password: ********</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Reason, location, contact</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your certificate</h3>
+      </div>
+      <p>
+        Upload your .pfx, .p12 or .pem file and type its password. The page
+        shows the subject, issuer and validity dates. Reason, location and
+        contact info are optional.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Visible signature: off</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Page: first, last, all, custom</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Image or text</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose whether it shows</h3>
+      </div>
+      <p>
+        The cryptographic signature is always added. Turn on Visible Signature
+        to also stamp a block on the page, with an image, text, or your
+        certificate name.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Sign and download</h3>
+      </div>
+      <p>
+        Press Apply Digital Signature. The signed PDF downloads under its
+        original name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a plain PDF anyone could alter"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">contract.pdf</text>
+        <text class="f-s" x="30" y="48">No proof of who</text>
+        <text class="f-s" x="30" y="66">made it, or if</text>
+        <text class="f-s" x="160" y="50">it was changed</text>
+        <text class="f-s" x="160" y="66">since</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: a PDF signed with your certificate"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">contract.pdf</text>
+        <text class="f-s" x="30" y="48">Signed by</text>
+        <text class="f-s" x="30" y="66">your certificate</text>
+        <text class="f-s" x="160" y="50">Changes after</text>
+        <text class="f-s" x="160" y="66">signing show up</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A digital signature is not a picture of your handwriting. It is a
+      cryptographic seal made with your X.509 certificate: a PDF reader can
+      check who signed the file and can tell if a single byte changed afterward.
+      This page applies that signature in your browser, so the document and your
+      private key stay on your device.
+    </p>
+
+    <h2 id="vs-sign">Digital signature or Sign PDF?</h2>
+    <p>
+      <a href="/sign-pdf">Sign PDF</a> places a drawn, typed or uploaded picture
+      of your signature on a page. It looks like a signature but proves nothing
+      by itself. This tool applies a PKCS#7 cryptographic signature using a
+      certificate you own, so readers such as Adobe Acrobat can verify the
+      signer and detect later changes. You can show a visible block at the same
+      time.
+    </p>
+
+    <h2 id="certificate">Which certificate to use</h2>
+    <p>
+      Upload a PKCS#12 file (.pfx or .p12) with its password, or a single .pem
+      file that contains both the certificate and the private key. Encrypted PEM
+      keys work too: type the key password in the same field. If your
+      certificate and key are in separate PEM files, put them into one file
+      first.
+    </p>
+    <p>
+      For documents that other people must rely on, use a certificate from an
+      authority that PDF readers trust. A self-signed certificate works for
+      testing, but readers will report the signer as unknown, because they
+      cannot trace it to a trusted root.
+    </p>
+
+    <h2 id="visible">Visible signature options</h2>
+    <p>
+      With Visible Signature on, you choose the first, last or all pages, or a
+      custom page number. Set the position from the left and top, and the width
+      and height, in points. Add an image or logo (PNG, JPG or WebP) and, if you
+      like, a line of text with its color and font size. With neither, the block
+      shows the signer name from the certificate and the date.
+    </p>
+    <p>
+      Reason, Location and Contact Info are optional notes stored inside the
+      signature. Readers show them in the signature panel.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      The page hashes the PDF, signs the hash with your private key in the
+      browser and embeds the result in the file. The PDF and the key are not
+      uploaded. Signing may fetch the issuer's certificate chain from the web
+      addresses listed inside your certificate, so an internet connection is
+      often needed. Only those certificate addresses are contacted, never with
+      your file or key.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Contracts, invoices, official letters, reports and any file where the
+      reader must know who issued it and that it is unchanged.
+    </p>
+    <ul>
+      <li>
+        <strong>Sign last.</strong> Editing the PDF after signing breaks the
+        integrity check. If the file has form fields or comments that should be
+        fixed in place, run <a href="/flatten-pdf">Flatten PDF</a> before
+        signing.
+      </li>
+      <li>
+        <strong>You need a certificate.</strong> The tool does not create one
+        for you.
+      </li>
+      <li>
+        To prove when the file existed, add a
+        <a href="/timestamp-pdf">timestamp</a> after signing. To check a signed
+        file, use <a href="/validate-signature-pdf">Validate Signature</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I digitally sign a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, upload your .pfx, .p12 or .pem certificate with its
+        password, choose whether a visible stamp should show, and press Apply
+        Digital Signature.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is the difference between Digital Signature and Sign PDF?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Sign PDF puts a picture of a signature on the page and is visual only.
+        This tool adds a cryptographic signature that readers can verify and
+        that breaks if the file is changed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I sign with a PEM certificate instead of .pfx or .p12?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, with one .pem file holding both the certificate and the private
+        key. Encrypted keys work; enter the password in the Certificate Password
+        field.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Do I need an internet connection to sign?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Often yes. The signing library may fetch the issuer certificate chain
+        from addresses in your certificate. Your PDF and private key are not
+        part of those requests.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why does Adobe Reader say the signature is unknown?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It cannot trace the certificate to a root it trusts. This is expected
+        for self-signed certificates. Use a certificate from a trusted authority
+        for documents others rely on.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Do I have to add a visible signature?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. The cryptographic signature is embedded either way. Visible
+        Signature only adds a stamp on the page.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What are Reason, Location and Contact Info for?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        They are optional notes stored in the signature, such as Approved, the
+        city and how to reach you. Readers show them in the signature panel.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can a signed PDF still be edited?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The file can be opened and changed, but any change after signing makes
+        readers report the document as modified.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How can I check the signature afterward?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Open the signed file in Validate Signature. It lists each signature, the
+        signer and issuer, certificate dates, and whether the file changed since
+        signing.
+      </div>
+    </details>
+  </div>
+</section>

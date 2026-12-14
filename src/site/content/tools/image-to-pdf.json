@@ -1,0 +1,100 @@
+{
+  "slug": "image-to-pdf",
+  "mainQuery": "image to pdf",
+  "title": "Image to PDF: Combine Photos and Pictures into One PDF",
+  "description": "Turn JPG, PNG, HEIC, WebP, TIFF and other images into one PDF in your browser. Reorder pages, pick quality. Free, no upload, no account.",
+  "h1": "Image to PDF: Combine Photos and Pictures into One PDF",
+  "crumb": "Image to PDF",
+  "promise": "Image to PDF: put photos, screenshots and scans in any of 17 formats into one PDF, one picture per page, in the order you choose. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "17 image formats",
+    "Mixed formats in one PDF"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Image to PDF: Combine Photos and Pictures into One PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Combines JPG, PNG, HEIC, WebP, TIFF, BMP, GIF, SVG, PSD and more in one PDF",
+      "One page per image, in the order of the list",
+      "Drag to reorder, remove single images",
+      "High, medium or low quality",
+      "Runs in the browser, images are never uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert images to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "combine",
+      "label": "Combine multiple images into one PDF"
+    },
+    {
+      "id": "formats",
+      "label": "Every image format: JPG, PNG, HEIC, WebP, TIFF"
+    },
+    {
+      "id": "quality",
+      "label": "Image quality and file size"
+    },
+    {
+      "id": "phone",
+      "label": "Photos from a phone"
+    },
+    {
+      "id": "screenshots",
+      "label": "Screenshots to PDF"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "jpg-to-pdf",
+      "icon": "image",
+      "name": "JPG to PDF",
+      "why": "Only photos in JPG, with quality notes for phones."
+    },
+    {
+      "slug": "png-to-pdf",
+      "icon": "image",
+      "name": "PNG to PDF",
+      "why": "Screenshots and graphics, transparency kept."
+    },
+    {
+      "slug": "heic-to-pdf",
+      "icon": "image",
+      "name": "HEIC to PDF",
+      "why": "For iPhone photos only."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Mix pictures and PDFs in one file."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline after the first conversion"
+}

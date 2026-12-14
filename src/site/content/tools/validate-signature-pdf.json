@@ -1,0 +1,92 @@
+{
+  "slug": "validate-signature-pdf",
+  "mainQuery": "validate pdf signature",
+  "title": "Validate PDF Signature: Check a Signed PDF, Free",
+  "description": "Check the digital signatures in a PDF: signer, certificate dates, and whether the file changed after signing. Free, runs in your browser.",
+  "h1": "Validate PDF Signature",
+  "crumb": "Validate Signature",
+  "promise": "Validate PDF signature: see every digital signature in a PDF, who signed it, whether the certificate is valid and whether the file changed after signing.",
+  "facts": [
+    "Nothing is uploaded",
+    "Every signature listed",
+    "Optional trusted certificate"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Validate PDF Signature",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Lists every digital signature in a PDF",
+      "Shows signer, issuer and certificate dates",
+      "Checks that the signed bytes were not changed",
+      "Optional trusted certificate for the trust chain",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to validate a PDF signature"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what-it-checks",
+      "label": "What it checks"
+    },
+    {
+      "id": "statuses",
+      "label": "What the statuses mean"
+    },
+    {
+      "id": "trust",
+      "label": "Who signed it: adding a trusted certificate"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "digital-sign-pdf",
+      "icon": "sign",
+      "name": "Digital Signature",
+      "why": "Sign a PDF with a certificate."
+    },
+    {
+      "slug": "timestamp-pdf",
+      "icon": "sign",
+      "name": "Timestamp PDF",
+      "why": "Add proof of the time."
+    },
+    {
+      "slug": "view-metadata",
+      "icon": "search",
+      "name": "View Metadata",
+      "why": "Inspect other PDF properties."
+    },
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

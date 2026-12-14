@@ -1,0 +1,93 @@
+{
+  "slug": "posterize-pdf",
+  "mainQuery": "print poster from pdf",
+  "title": "Posterize PDF: Print a Poster on Several Sheets",
+  "description": "Split a large PDF page into a grid of sheets to print a poster on A4 or Letter. Set rows, columns and overlap. Free, nothing is uploaded.",
+  "h1": "Posterize PDF",
+  "crumb": "Posterize PDF",
+  "promise": "Print poster from PDF: split a large page into a grid of A4 or Letter sheets that you print and tape together. Nothing is uploaded.",
+  "facts": ["Rows and columns", "Overlap for taping", "Nothing is uploaded"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Posterize PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Splits each page into a grid of tiles",
+      "A4, Letter, Legal, A3 or A5 output",
+      "Portrait, landscape or automatic orientation",
+      "Fit or fill scaling and adjustable overlap",
+      "Page range and a preview with cut lines",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to print a poster from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "grid",
+      "label": "Setting the grid"
+    },
+    {
+      "id": "sheet",
+      "label": "Sheet size and orientation"
+    },
+    {
+      "id": "overlap",
+      "label": "Overlap and scaling"
+    },
+    {
+      "id": "pages",
+      "label": "Only some pages"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "n-up-pdf",
+      "icon": "file",
+      "name": "N-Up PDF",
+      "why": "Several pages on one sheet."
+    },
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Divide a PDF into separate files."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Set A4 or Letter pages."
+    },
+    {
+      "slug": "crop-pdf",
+      "icon": "file",
+      "name": "Crop PDF",
+      "why": "Trim margins first."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

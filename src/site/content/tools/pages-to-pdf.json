@@ -1,0 +1,95 @@
+{
+  "slug": "pages-to-pdf",
+  "mainQuery": "pages to pdf",
+  "title": "Pages to PDF: Convert Apple Pages Files, Free Online",
+  "description": "Convert Apple Pages (.pages) documents to PDF in your browser, no Mac needed. Many files at once. Free, no account, nothing is uploaded.",
+  "h1": "Pages to PDF",
+  "crumb": "Pages to PDF",
+  "promise": "Pages to PDF: turn Apple Pages (.pages) documents into PDF files without a Mac or the Pages app. Your documents are not uploaded.",
+  "facts": ["No Mac needed", "Many files at once", "Nothing is uploaded"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Pages to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts Apple Pages (.pages) documents to PDF",
+      "Works on Windows, Linux, Chromebook and Mac",
+      "Several files at once, downloaded as a ZIP",
+      "Runs in the browser, documents are never uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert Pages to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "why-pdf",
+      "label": "Why convert a Pages file to PDF"
+    },
+    {
+      "id": "no-mac",
+      "label": "No Mac or Pages app needed"
+    },
+    {
+      "id": "several",
+      "label": "Converting several files"
+    },
+    {
+      "id": "first-time",
+      "label": "Why the first file is slower"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "accuracy",
+      "label": "Will it look exactly like in Pages"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "word-to-pdf",
+      "icon": "file",
+      "name": "Word to PDF",
+      "why": "For .docx and .doc documents."
+    },
+    {
+      "slug": "pdf-to-word",
+      "icon": "file",
+      "name": "PDF to Word",
+      "why": "Get an editable file from the PDF."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a large result."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several PDFs into one."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline after the first conversion"
+}

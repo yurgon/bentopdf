@@ -1,0 +1,88 @@
+{
+  "slug": "repair-pdf",
+  "mainQuery": "pdf repair online",
+  "title": "Repair PDF: Fix a Corrupted or Damaged PDF Online",
+  "description": "Repair a damaged PDF that will not open: the file structure is rebuilt in your browser. Free, many files at once, nothing is uploaded.",
+  "h1": "Repair PDF",
+  "crumb": "Repair PDF",
+  "promise": "PDF repair online: rebuild a corrupted or damaged PDF so it opens again. The file is repaired in your browser and not uploaded.",
+  "facts": ["Nothing is uploaded", "Many files at once", "Free, no account"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Repair PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Rebuilds the internal structure of a damaged PDF",
+      "Recovers broken cross-reference tables and cut-off endings",
+      "Repairs several files at once",
+      "Asks for the password of protected files",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to repair a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what-it-fixes",
+      "label": "What damage it can fix"
+    },
+    {
+      "id": "cannot",
+      "label": "What it cannot fix"
+    },
+    {
+      "id": "look",
+      "label": "Will the PDF change"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "unlock-pdf",
+      "icon": "lock",
+      "name": "Unlock PDF",
+      "why": "Remove a password first."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the repaired file."
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "icon": "image",
+      "name": "PDF to JPG",
+      "why": "Save pages as pictures if repair fails."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine repaired files."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

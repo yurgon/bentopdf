@@ -1,0 +1,96 @@
+{
+  "slug": "extract-tables",
+  "mainQuery": "extract tables from pdf",
+  "title": "Extract Tables from PDF to CSV, JSON or Markdown",
+  "description": "Extract tables from a PDF and save them as CSV, JSON or Markdown, one file per table. Free, runs in your browser, nothing is uploaded.",
+  "h1": "Extract Tables from PDF",
+  "crumb": "Extract Tables",
+  "promise": "Extract tables from PDF: find every table in a document and save each one as CSV, JSON or Markdown. The file stays on your device.",
+  "facts": [
+    "CSV, JSON or Markdown",
+    "One file per table",
+    "Nothing is uploaded"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Extract Tables from PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Finds tables in a PDF text layer",
+      "Exports CSV, JSON or Markdown",
+      "One file per table, bundled in a ZIP",
+      "Asks for a password if the PDF is protected",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to extract tables from a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "formats",
+      "label": "Which format to choose"
+    },
+    {
+      "id": "several",
+      "label": "Several tables and files"
+    },
+    {
+      "id": "pages",
+      "label": "Tables that span pages, and page choice"
+    },
+    {
+      "id": "scans",
+      "label": "No tables found"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-excel",
+      "icon": "file",
+      "name": "PDF to Excel",
+      "why": "Whole document as a spreadsheet."
+    },
+    {
+      "slug": "pdf-to-csv",
+      "icon": "file",
+      "name": "PDF to CSV",
+      "why": "All tables in one CSV file."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "OCR PDF",
+      "why": "Make a scan searchable first."
+    },
+    {
+      "slug": "extract-pages",
+      "icon": "file",
+      "name": "Extract Pages",
+      "why": "Keep only the pages with tables."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline after the first use"
+}

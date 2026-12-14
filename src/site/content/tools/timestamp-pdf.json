@@ -1,0 +1,92 @@
+{
+  "slug": "timestamp-pdf",
+  "mainQuery": "timestamp pdf",
+  "title": "Timestamp PDF: Add a Trusted RFC 3161 Time Stamp",
+  "description": "Timestamp a PDF with a trusted time authority (RFC 3161) to prove it existed at a given time. No certificate needed. Free, runs in your browser.",
+  "h1": "Timestamp PDF",
+  "crumb": "Timestamp PDF",
+  "promise": "Timestamp PDF: add a trusted RFC 3161 time stamp from a public authority to prove your document existed at a given moment. No certificate needed.",
+  "facts": [
+    "RFC 3161 time stamp",
+    "No certificate needed",
+    "File stays on your device"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Timestamp PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Adds an RFC 3161 document timestamp",
+      "Five public time stamp authorities",
+      "Works on PDFs that are already signed",
+      "Invisible, shown in the reader's signature panel",
+      "The PDF is not uploaded, only its hash is sent"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to timestamp a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what",
+      "label": "What a timestamp proves"
+    },
+    {
+      "id": "vs-signature",
+      "label": "Timestamp or digital signature"
+    },
+    {
+      "id": "servers",
+      "label": "Time servers"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "digital-sign-pdf",
+      "icon": "sign",
+      "name": "Digital Signature",
+      "why": "Sign with your certificate."
+    },
+    {
+      "slug": "validate-signature-pdf",
+      "icon": "check",
+      "name": "Validate Signature",
+      "why": "Check signatures and stamps."
+    },
+    {
+      "slug": "protect-pdf",
+      "icon": "lock",
+      "name": "Protect PDF",
+      "why": "Add a password."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Fix comments in place first."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Needs a connection to the time server"
+}

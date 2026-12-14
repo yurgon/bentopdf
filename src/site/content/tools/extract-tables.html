@@ -1,0 +1,277 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to extract tables from a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the PDF</h3>
+      </div>
+      <p>Choose the document or drop it on the page.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Format: CSV</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Format: JSON</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Format: Markdown</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose the export format</h3>
+      </div>
+      <p>
+        CSV opens in Excel or Google Sheets, JSON suits scripts, Markdown gives
+        a table for a wiki or GitHub.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">CSV</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Extract and save</h3>
+      </div>
+      <p>
+        Press Extract Tables. A single table downloads directly; several come in
+        a ZIP.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a table locked inside a PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">Table you cannot</text>
+        <text class="f-s" x="30" y="66">copy cleanly</text>
+        <text class="f-s" x="160" y="50">into a sheet</text>
+        <text class="f-s" x="160" y="66">Columns fall apart</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the table as a spreadsheet file"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report_table.csv</text>
+        <text class="f-s" x="30" y="48">Rows and columns</text>
+        <text class="f-s" x="30" y="66">kept apart</text>
+        <text class="f-s" x="160" y="50">Open in Excel</text>
+        <text class="f-s" x="160" y="66">or Sheets</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A table in a PDF looks like a grid, but the file stores only text at
+      positions, so copying it usually pastes one long mess. Extract Tables
+      finds the tables in the document and saves each as a clean CSV, JSON or
+      Markdown file. The work is done in your browser, and the PDF is not
+      uploaded.
+    </p>
+
+    <h2 id="formats">Which format to choose</h2>
+    <ul>
+      <li>
+        <strong>CSV</strong> opens in Excel, Google Sheets and any database
+        import. Cells with commas, quotes or line breaks are quoted correctly,
+        and empty cells stay empty.
+      </li>
+      <li>
+        <strong>JSON</strong> gives an array of rows, each an array of cell
+        strings, for scripts and APIs.
+      </li>
+      <li>
+        <strong>Markdown</strong> gives a pipe table you can paste into GitHub,
+        a wiki or documentation.
+      </li>
+    </ul>
+
+    <h2 id="several">Several tables and files</h2>
+    <p>
+      Each table is saved as its own file, named like table_1_page3.csv, and all
+      of them are bundled in a ZIP named after your PDF with _tables.zip. A
+      single table downloads directly as the file name with _table and the
+      format extension. If you would rather have every table in one spreadsheet,
+      use <a href="/pdf-to-csv">PDF to CSV</a> or
+      <a href="/pdf-to-excel">PDF to Excel</a>.
+    </p>
+
+    <h2 id="pages">Tables that span pages, and page choice</h2>
+    <p>
+      Each page is scanned separately, so a table that continues over several
+      pages comes out as one file per page, with the page number in the name.
+      Join the parts in a spreadsheet afterward. The whole document is always
+      scanned. To limit it, save the pages you need with
+      <a href="/extract-pages">Extract Pages</a> first and run this tool on the
+      smaller file.
+    </p>
+
+    <h2 id="scans">No tables found</h2>
+    <p>
+      Detection reads the text layer of the PDF. A scan contains only a picture,
+      so run <a href="/ocr-pdf">OCR PDF</a> first. Text that is only spaced out
+      like a table, with no real table structure, may also go undetected.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      The detection engine (PyMuPDF compiled to WebAssembly) is downloaded the
+      first time you use the tool, then runs inside your browser. A
+      password-protected PDF asks for its password first, and the tables are
+      read from a decrypted copy kept in memory. Your PDF is not sent anywhere.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Pulling price lists, statements, results and data tables out of reports
+      for analysis or for a spreadsheet.
+    </p>
+    <ul>
+      <li>
+        Always check the output against the PDF. Merged cells and unusual
+        layouts can come out differently.
+      </li>
+      <li>Scanned documents need OCR first.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I extract tables from a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, choose CSV, JSON or Markdown and press Extract Tables. Each
+        table is saved as its own file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which output format should I choose?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        CSV for Excel, Google Sheets or imports. JSON for scripts and APIs.
+        Markdown for GitHub, wikis and documentation.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What do I get when the PDF has several tables?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Each table is its own file, such as table_1_page3.csv, and all are
+        bundled in a ZIP. One table downloads directly.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why does it say no tables were found?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Detection works on the text layer. Scanned PDFs have only an image, so
+        run OCR PDF first. Text spaced like a table may not be detected.
+      </div>
+    </details>
+    <details>
+      <summary>
+        A table continues over several pages. Will it be one file?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Each page is scanned separately, so you get one file per page. Join
+        the pieces in a spreadsheet.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I extract tables from only some pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The whole document is scanned. Extract the pages you need first, then
+        run this tool on that file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does the CSV handle commas and line breaks in cells?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Such cells are wrapped in double quotes, with inner quotes doubled.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I use a password-protected PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. You are asked for the password before extraction starts.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The detection engine is downloaded once and then runs in your
+        browser.
+      </div>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,273 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to timestamp a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the PDF</h3>
+      </div>
+      <p>Choose the file or drop it on the page.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">DigiCert</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Sectigo</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">SSL.com, FreeTSA, MeSign</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose a time server</h3>
+      </div>
+      <p>
+        Pick one of the public time stamp authorities in the list. If one is
+        busy, try another.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Apply and download</h3>
+      </div>
+      <p>
+        Press Apply Timestamp. The stamped PDF downloads under its original
+        name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF with no proof of its date"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">Date can only</text>
+        <text class="f-s" x="30" y="66">be claimed, not</text>
+        <text class="f-s" x="160" y="50">proven</text>
+        <text class="f-s" x="160" y="66">File dates can change</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: a PDF with a time stamp from an authority"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">Time stamp from</text>
+        <text class="f-s" x="30" y="66">a trusted server</text>
+        <text class="f-s" x="160" y="50">Shown in the</text>
+        <text class="f-s" x="160" y="66">signature panel</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A timestamp proves that a document existed at a certain moment and has not
+      changed since. It is vouched for by a third party, a time stamp authority,
+      not by your own computer clock. This page adds an RFC 3161 timestamp to a
+      PDF. No certificate of your own is needed, and the file is not uploaded.
+    </p>
+
+    <h2 id="what">What a timestamp proves</h2>
+    <p>
+      The page computes a hash of your PDF in the browser and sends that hash,
+      not the document, to the authority you chose. The authority signs it
+      together with the current time and returns a token, which the page embeds
+      in the PDF. Anyone can later check that the file matches the token and
+      that the time comes from the authority.
+    </p>
+
+    <h2 id="vs-signature">Timestamp or digital signature</h2>
+    <p>
+      A <a href="/digital-sign-pdf">digital signature</a> proves who signed the
+      document and needs your own certificate. A timestamp proves only when the
+      document existed. To have both, sign first and add the timestamp
+      afterward.
+    </p>
+    <p>
+      The timestamp is added as an incremental update, not a rewrite, so an
+      existing signature stays intact and verifiable. The timestamp shows as its
+      own entry.
+    </p>
+
+    <h2 id="servers">Time servers</h2>
+    <p>
+      The menu offers five public RFC 3161 authorities: DigiCert, Sectigo,
+      SSL.com, FreeTSA and MeSign. There is no field for another address.
+      Timestamping needs an internet connection, because the authority must be
+      contacted. If a request fails, pick another server and try again.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Hashing the file and embedding the token happen in your browser. Only the
+      hash goes to the time server. Nothing appears on the page: the timestamp
+      lives in the file's signature data and is listed in the signature panel of
+      Adobe Acrobat Reader and similar viewers.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Showing that a draft, a design, a report or an invention note existed on a
+      given date, supporting a record in a dispute, archiving documents.
+    </p>
+    <ul>
+      <li>
+        <strong>No long-term validation data.</strong> The tool does not embed
+        LTV information, so checking the stamp years later depends on the reader
+        still being able to verify the authority's certificates.
+      </li>
+      <li>
+        If you host the page yourself over HTTPS, servers that offer only HTTP
+        need a proxy. FreeTSA uses HTTPS.
+      </li>
+      <li>
+        To read a stamp, open the file in
+        <a href="/validate-signature-pdf">Validate Signature</a> or in a
+        signature-aware viewer.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I timestamp a PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, choose a time server and press Apply Timestamp. The stamped
+        PDF downloads under the original name.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which timestamp servers can I use?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        DigiCert, Sectigo, SSL.com, FreeTSA and MeSign. There is no field for a
+        custom address.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does timestamping work offline?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. The chosen authority must be contacted to get a signed token.
+        Hashing the file and embedding the token happen in your browser.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is the difference between a timestamp and a digital signature?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        A signature proves who signed and needs your certificate. A timestamp
+        proves only when the document existed. For both, sign first and then
+        timestamp.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I timestamp a PDF that is already signed?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. The timestamp is added as an incremental update, so existing
+        signatures stay intact and verifiable.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will anything appear on the page?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. The timestamp is invisible and appears in the signature panel of
+        Acrobat and similar readers.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why did I get a Timestamp Failed error?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Usually the authority did not respond or your connection dropped. Try
+        another server from the list.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Only a hash of the file is sent to the time server. The document
+        stays on your device.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How long does the timestamp stay valid?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Readers check the token against the authority's certificate chain, so it
+        verifies as long as that chain is trusted. No long-term validation data
+        is embedded.
+      </div>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,97 @@
+{
+  "slug": "annotate-pdf",
+  "mainQuery": "pdf annotator",
+  "title": "PDF Annotator: Highlight, Comment and Draw on PDFs",
+  "description": "Annotate a PDF in your browser: highlight, underline, add comments, shapes, drawings, text boxes and images. Free, no upload, no account.",
+  "h1": "PDF Annotator",
+  "crumb": "Annotate PDF",
+  "promise": "A free PDF annotator: highlight text, add comments, draw shapes and notes on a PDF, then download it. Your file never leaves your device.",
+  "facts": [
+    "Nothing is uploaded",
+    "Free, no account",
+    "Standard PDF annotations"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF Annotator",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Highlight, underline and strike through text",
+      "Comments, shapes, freehand drawing and text boxes",
+      "Add images and search the document",
+      "Redaction that removes the content underneath",
+      "Up to 10 documents open in tabs",
+      "Runs in the browser, files are never uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to annotate a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "tools",
+      "label": "What you can add"
+    },
+    {
+      "id": "compat",
+      "label": "Will the marks show in other readers"
+    },
+    {
+      "id": "redact",
+      "label": "Redaction is permanent once applied"
+    },
+    {
+      "id": "scans",
+      "label": "Scanned PDFs"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "edit-pdf",
+      "icon": "edit",
+      "name": "Edit PDF",
+      "why": "Change the text that is already there."
+    },
+    {
+      "slug": "redact-pdf",
+      "icon": "redact",
+      "name": "Redact PDF",
+      "why": "Remove sensitive text for good."
+    },
+    {
+      "slug": "sign-pdf",
+      "icon": "sign",
+      "name": "Sign PDF",
+      "why": "Add a signature picture."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Make your marks part of the page."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

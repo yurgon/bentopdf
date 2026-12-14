@@ -1,0 +1,92 @@
+{
+  "slug": "digital-sign-pdf",
+  "mainQuery": "digital signature pdf",
+  "title": "Digital Signature PDF: Sign with a Certificate, Free",
+  "description": "Add a real digital signature to a PDF with your .pfx, .p12 or .pem certificate. Optional visible stamp. Free, your key and file stay on your device.",
+  "h1": "Digital Signature for PDF",
+  "crumb": "Digital Signature PDF",
+  "promise": "Digital signature PDF: sign a document with your X.509 certificate so readers can verify who signed it and whether it was changed. Your private key never leaves your browser.",
+  "facts": [
+    "Certificate signature (PKCS#7)",
+    "Key stays in your browser",
+    "Optional visible stamp"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Digital Signature for PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Cryptographic PKCS#7 signature with an X.509 certificate",
+      "Reads .pfx, .p12 and .pem certificates",
+      "Optional reason, location and contact info",
+      "Optional visible signature with image or text on chosen pages",
+      "Runs in the browser, key and PDF are never uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to digitally sign a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "vs-sign",
+      "label": "Digital signature or Sign PDF?"
+    },
+    {
+      "id": "certificate",
+      "label": "Which certificate to use"
+    },
+    {
+      "id": "visible",
+      "label": "Visible signature options"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "sign-pdf",
+      "icon": "sign",
+      "name": "Sign PDF",
+      "why": "Add a drawn or typed signature picture."
+    },
+    {
+      "slug": "validate-signature-pdf",
+      "icon": "check",
+      "name": "Validate Signature",
+      "why": "Check a signed PDF."
+    },
+    {
+      "slug": "timestamp-pdf",
+      "icon": "sign",
+      "name": "Timestamp PDF",
+      "why": "Prove when the file existed."
+    },
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Fix form fields before signing."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Needs a connection to fetch certificate details"
+}
