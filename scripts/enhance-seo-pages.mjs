@@ -157,6 +157,7 @@ function fixLandmarksAndLabels(document) {
   let n = 0;
   for (const input of document.querySelectorAll('input[type="file"]')) {
     if (
+      input.hasAttribute('hidden') || // not exposed to assistive technology
       input.hasAttribute('aria-label') ||
       input.hasAttribute('aria-labelledby') ||
       input.closest('label') ||
