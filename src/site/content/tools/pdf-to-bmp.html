@@ -1,0 +1,280 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert PDF to BMP</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>One PDF at a time. It stays on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Page 1 of 3</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Page 2 of 3</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Page 3 of 3</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert</h3>
+      </div>
+      <p>
+        Each page is drawn and saved as a BMP. There are no settings to choose.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">BMP</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the result</h3>
+      </div>
+      <p>One page downloads as a .bmp file; several pages as a ZIP.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg viewBox="0 0 300 120" role="img" aria-label="Before: a PDF document">
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">scan.pdf</text>
+        <text class="f-s" x="30" y="48">3 pages</text>
+        <text class="f-s" x="30" y="66">Document format</text>
+        <text class="f-s" x="160" y="50">Some programs need</text>
+        <text class="f-s" x="160" y="66">a bitmap image</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: each page as a BMP image"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">page_1.bmp</text>
+        <text class="f-s" x="30" y="48">page_2.bmp</text>
+        <text class="f-s" x="30" y="66">page_3.bmp</text>
+        <text class="f-s" x="160" y="50">Plain bitmap</text>
+        <text class="f-s" x="160" y="66">images</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What you get
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">PDF</th>
+          <th scope="col">Download</th>
+          <th scope="col">File names</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>One page</td>
+          <td>A single .bmp file</td>
+          <td>Named after the PDF</td>
+        </tr>
+        <tr>
+          <td>Several pages</td>
+          <td>One ZIP</td>
+          <td>report_bmps.zip with page_1.bmp, page_2.bmp and so on</td>
+        </tr>
+        <tr>
+          <td>Image size</td>
+          <td>Twice the page size, 144 dpi</td>
+          <td>A 612 by 792 point page gives 1224 by 1584 pixels</td>
+        </tr>
+        <tr>
+          <td>Color</td>
+          <td>24-bit, no transparency</td>
+          <td>Transparent areas are white</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      BMP is the plain bitmap image format of Windows: no compression, no
+      tricks, which is why old software, embedded devices and some printers
+      still ask for it. Converting a PDF to BMP turns every page into such an
+      image. This page does it in your browser, so the file is never uploaded.
+    </p>
+
+    <h2 id="pages">One image per page</h2>
+    <p>
+      Each page of the PDF becomes its own BMP, in page order. A one-page PDF
+      downloads as a single .bmp file named after the PDF. A longer PDF
+      downloads as a ZIP, named after the PDF with _bmps added, holding
+      page_1.bmp, page_2.bmp and so on.
+    </p>
+
+    <h2 id="size">Image size and file size</h2>
+    <p>
+      Pages are drawn at twice their size in PDF points, which is 144 dpi, so a
+      US Letter page, 612 by 792 points, gives an image of 1224 by 1584 pixels.
+      BMP files are not compressed: every pixel takes three bytes, so that
+      Letter page is about 5.8 MB. A 50-page PDF gives hundreds of megabytes
+      before zipping, so convert long documents in parts. The size and
+      resolution are fixed here.
+    </p>
+
+    <h2 id="format">What kind of BMP</h2>
+    <p>
+      The files are standard 24-bit BMPs, with red, green and blue only. BMP has
+      no transparency here, so transparent areas of a page are put on white.
+      Every program that reads BMP opens them.
+    </p>
+
+    <h2 id="compact">When a smaller format is better</h2>
+    <p>
+      If the images are only for viewing or sharing,
+      <a href="/pdf-to-png">PDF to PNG</a> is lossless and many times smaller,
+      and <a href="/pdf-to-jpg">PDF to JPG</a> is smaller still for photos.
+      Choose BMP when a program or device specifically asks for it.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws each page with the PDF viewer engine, a script on your
+      device writes the pixels into a BMP file, and several images are packed
+      into a ZIP. Nothing is uploaded. If the PDF is password protected you are
+      asked for the password first.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Feeding pages to older image software, to devices and displays that read
+      only BMP, or to image-processing and teaching exercises that start from
+      bitmaps.
+    </p>
+    <ul>
+      <li>
+        <strong>Text becomes a picture.</strong> It can no longer be selected or
+        searched.
+      </li>
+      <li>
+        <strong>One PDF at a time.</strong> There is no page range; convert all
+        pages, or take the ones you need first.
+      </li>
+      <li>
+        <strong>Large PDFs</strong> use a lot of memory because BMP is
+        uncompressed.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert PDF to BMP?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Convert and save the .bmp file or ZIP that downloads.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is PDF to BMP free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does every page become a separate image?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. One page gives a .bmp file; several pages come as a ZIP of
+        page_1.bmp, page_2.bmp and so on.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How big are the images?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Twice the PDF page size in points, at 144 dpi. A Letter page gives 1224
+        by 1584 pixels.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why are the BMP files so large?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        BMP is not compressed. A Letter page is about 5.8 MB. Use PNG for a
+        smaller lossless file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will transparent areas stay transparent?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. The files are 24-bit BMPs, so transparent areas become white.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I convert only some pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Not here. Convert all pages, or first take the pages you need with a
+        page extractor.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is converted in your browser and never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

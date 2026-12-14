@@ -1,0 +1,92 @@
+{
+  "slug": "pdf-to-bmp",
+  "mainQuery": "pdf to bmp",
+  "title": "PDF to BMP: Convert PDF Pages to BMP Images, Free",
+  "description": "Convert PDF to BMP in your browser: each page becomes a 24-bit BMP image at 144 dpi. Free, no account, nothing is uploaded.",
+  "h1": "PDF to BMP",
+  "crumb": "PDF to BMP",
+  "promise": "Convert PDF to BMP: each page of your PDF becomes a 24-bit BMP image, saved as one file or a ZIP. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "One BMP per page", "Real 24-bit BMP files"],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to BMP",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts every PDF page to a 24-bit BMP image",
+      "Pages drawn at twice their size, 144 dpi",
+      "Transparent areas become white",
+      "One page downloads as a BMP, several as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PDF to BMP"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "pages",
+      "label": "One image per page"
+    },
+    {
+      "id": "size",
+      "label": "Image size and file size"
+    },
+    {
+      "id": "format",
+      "label": "What kind of BMP"
+    },
+    {
+      "id": "compact",
+      "label": "When a smaller format is better"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-png",
+      "icon": "image",
+      "name": "PDF to PNG",
+      "why": "Smaller lossless images."
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "icon": "image",
+      "name": "PDF to JPG",
+      "why": "Small photo-style images."
+    },
+    {
+      "slug": "pdf-to-tiff",
+      "icon": "image",
+      "name": "PDF to TIFF",
+      "why": "For scanning and archive workflows."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the PDF itself."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}
