@@ -1,0 +1,301 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to check the page size of a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        Choose one file. The analysis starts at once and the file stays on your
+        device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Units: Points (pt)</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Units: Inches (in)</text>
+          <rect class="f-accent" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Units: Millimeters (mm)</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Pick the units</h3>
+      </div>
+      <p>
+        Switch the whole table between points, inches, millimeters and pixels.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">CSV</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Read or export</h3>
+      </div>
+      <p>
+        Read the table, or press Export to CSV to download page-dimensions.csv.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF of unknown size"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">12 pages</text>
+        <text class="f-s" x="30" y="66">Size: unknown</text>
+        <text class="f-s" x="160" y="50">A4 or Letter?</text>
+        <text class="f-s" x="160" y="66">Which page?</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: sizes listed per page"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">11 pages: A4</text>
+        <text class="f-s" x="30" y="48">1 page: Letter</text>
+        <text class="f-s" x="30" y="66">Mixed sizes</text>
+        <text class="f-s" x="160" y="50">Page 7 is</text>
+        <text class="f-s" x="160" y="66">the odd one</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Columns of the result table
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Column</th>
+          <th scope="col">What it shows</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Page #</td>
+          <td>The page number</td>
+        </tr>
+        <tr>
+          <td>Dimensions</td>
+          <td>Width and height in the unit you chose</td>
+        </tr>
+        <tr>
+          <td>Standard Size</td>
+          <td>A3, A4, A5, Letter, Legal, Tabloid or Custom</td>
+        </tr>
+        <tr>
+          <td>Orientation</td>
+          <td>Portrait or landscape</td>
+        </tr>
+        <tr>
+          <td>Aspect Ratio</td>
+          <td>Width to height</td>
+        </tr>
+        <tr>
+          <td>Area</td>
+          <td>Width times height</td>
+        </tr>
+        <tr>
+          <td>Rotation</td>
+          <td>The rotation stored on the page, in degrees</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      To find the PDF page size you do not need to open a print dialog or guess.
+      Add the file and this page lists the width, height and paper size of every
+      page. It reads the file in your browser and never changes it, so nothing
+      is uploaded.
+    </p>
+
+    <h2 id="standard">Which sizes it recognizes</h2>
+    <p>
+      A3, A4, A5, Letter, Legal and Tabloid, in portrait or landscape, matched
+      within one point of the official dimensions. Anything else is reported as
+      Custom with its exact measurements.
+    </p>
+
+    <h2 id="units">Points, inches, millimeters and pixels</h2>
+    <p>
+      The units menu switches the whole table. Points are the native PDF unit,
+      72 to the inch. Pixels are calculated at 96 PPI, the way browsers and most
+      screen tools treat PDF pages.
+    </p>
+
+    <h2 id="mixed">Mixed sizes</h2>
+    <p>
+      The summary shows the page count and how many distinct sizes appear. If
+      more than one width and height combination is found, a Mixed Sizes warning
+      breaks down how many pages use each. To make every page the same, use
+      <a href="/fix-page-size">Fix Page Size</a>.
+    </p>
+
+    <h2 id="rotation">The Rotation column</h2>
+    <p>
+      A page can look upright in a viewer while carrying a 90 or 270 degree
+      rotation attribute, which trips up some print and conversion workflows.
+      The Rotation column shows what is stored.
+      <a href="/rotate-pdf">Rotate PDF</a> can normalize it.
+    </p>
+
+    <h2 id="csv">Export</h2>
+    <p>
+      Export to CSV downloads page-dimensions.csv with one row per page: number,
+      width, height, standard size, orientation, aspect ratio, area and
+      rotation, in the unit selected. It opens in Excel and Google Sheets.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser reads the page tree of the PDF and computes the measurements
+      on your device. That is why the results appear as soon as the file is
+      loaded.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: checking that a file is A4 or Letter before sending it to
+      print, finding the odd page in a merged document, and listing page sizes
+      for a print shop.
+    </p>
+    <ul>
+      <li><strong>Read only</strong>: the PDF is not changed.</li>
+      <li>
+        <strong>Six standard sizes</strong> are recognized: A3, A4, A5, Letter,
+        Legal and Tabloid. Others show as Custom.
+      </li>
+      <li>
+        <strong>A rotated page</strong> counts as a separate size from its
+        upright twin.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I check the page size of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF. The table shows each page size and the nearest standard
+        paper size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I know if my PDF is A4 or Letter?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Look at the Standard Size column, or the summary: a plain A4 or Letter
+        file shows one size across all pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which paper sizes does it recognize?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        A3, A4, A5, Letter, Legal and Tabloid, within one point. Everything else
+        is Custom.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What does the Mixed Sizes warning mean?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The file contains more than one page size. A landscape page in a
+        portrait file counts as a different size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I see sizes in inches or millimeters?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. The units menu offers points, inches, millimeters and pixels at 96
+        PPI.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What does the Rotation column mean?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It is the rotation attribute stored on the page, in degrees.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it change my PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It only reads the file. The only download is the optional CSV.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Your browser does the work and the file never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

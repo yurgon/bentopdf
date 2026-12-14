@@ -1,0 +1,97 @@
+{
+  "slug": "header-footer",
+  "mainQuery": "add header to pdf",
+  "title": "Add Header to PDF: Header and Footer Text, Free",
+  "description": "Add header to PDF pages in your browser: six text fields for header and footer, Page X of Y, page ranges. Free, no account, nothing is uploaded.",
+  "h1": "Add Header and Footer",
+  "crumb": "Add Header and Footer",
+  "promise": "Add header to PDF pages, and a footer too: six text fields, Page X of Y numbers and an optional page range. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Six text positions", "Page X of Y"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Add Header and Footer",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Header and footer, each with left, center and right text",
+      "Placeholders {page} and {total}",
+      "Optional page range",
+      "Font size 6 to 24 points and a color of your choice",
+      "Text stays selectable and searchable",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to add a header and footer to a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "positions",
+      "label": "Six positions"
+    },
+    {
+      "id": "page-x-of-y",
+      "label": "Page X of Y"
+    },
+    {
+      "id": "range",
+      "label": "Only some pages"
+    },
+    {
+      "id": "font",
+      "label": "Font, size and color"
+    },
+    {
+      "id": "existing",
+      "label": "Existing headers"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "page-numbers",
+      "icon": "hash",
+      "name": "Page Numbers",
+      "why": "Dedicated page numbering."
+    },
+    {
+      "slug": "bates-numbering",
+      "icon": "hash",
+      "name": "Bates Numbering",
+      "why": "Sequential stamps across files."
+    },
+    {
+      "slug": "add-watermark",
+      "icon": "type",
+      "name": "Add Watermark",
+      "why": "Text or image behind the page."
+    },
+    {
+      "slug": "add-page-labels",
+      "icon": "file",
+      "name": "Add Page Labels",
+      "why": "Roman numerals in the viewer."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

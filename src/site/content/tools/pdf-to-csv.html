@@ -1,0 +1,295 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert PDF to CSV</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>One PDF at a time. It stays on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Loading engine (first time)</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Scanning page 3 of 12...</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Tables found: 4</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert</h3>
+      </div>
+      <p>
+        Tables are found on every page. The first run downloads the engine once,
+        about 39 MB.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">CSV</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the CSV</h3>
+      </div>
+      <p>The file downloads with the name of the PDF and the .csv ending.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a table inside a PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">statement.pdf</text>
+        <text class="f-s" x="30" y="48">Table on page 1</text>
+        <text class="f-s" x="30" y="66">Numbers you cannot</text>
+        <text class="f-s" x="160" y="50">copy cleanly</text>
+        <text class="f-s" x="160" y="66">into a script</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the table as CSV rows"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">statement.csv</text>
+        <text class="f-s" x="30" y="48">Date,Item,Amount</text>
+        <text class="f-s" x="30" y="66">2026-01-03,Rent,950</text>
+        <text class="f-s" x="160" y="50">Rows and columns,</text>
+        <text class="f-s" x="160" y="66">plain text</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What the CSV looks like
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Topic</th>
+          <th scope="col">In the CSV</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tables</td>
+          <td>All found tables, one after another</td>
+          <td>No page numbers or separators between them</td>
+        </tr>
+        <tr>
+          <td>Separator</td>
+          <td>Comma</td>
+          <td>Cells with commas, quotes or line breaks are put in quotes</td>
+        </tr>
+        <tr>
+          <td>Encoding</td>
+          <td>UTF-8</td>
+          <td>Excel may need Data, From Text/CSV to show accents</td>
+        </tr>
+        <tr>
+          <td>Formatting</td>
+          <td>None</td>
+          <td>Plain text values, no colors or widths</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A CSV file is plain text where every row is a line and cells are separated
+      by commas. It is what databases, scripts and many import forms want. This
+      tool finds the tables in your PDF and saves their rows as CSV, in your
+      browser, so the file is never uploaded.
+    </p>
+
+    <h2 id="tables">What gets converted</h2>
+    <p>
+      The tool scans every page, finds tables by their ruling lines and cell
+      layout, and writes all rows of all tables into one CSV, one table after
+      another. There are no page numbers and no blank lines between tables, so
+      if you need to tell tables apart, convert pages one at a time or check the
+      header rows. Text outside tables is ignored. For the rest of the document
+      use <a href="/pdf-to-text">PDF to Text</a>.
+    </p>
+
+    <h2 id="excel">CSV or Excel</h2>
+    <p>
+      <a href="/pdf-to-excel">PDF to Excel</a> finds the same tables but gives
+      you a formatted XLSX workbook with one sheet per table, which is the
+      better choice for looking at the numbers, sorting and adding formulas by
+      hand. Choose CSV when the next step is a program: importing into a
+      database or accounting tool, loading with pandas or R, or feeding a
+      script. A CSV has no sheets, no formatting and no formulas, and every
+      program reads it the same way.
+    </p>
+
+    <h2 id="format">The CSV format</h2>
+    <p>
+      Cells are separated by commas and rows by line breaks. A cell that
+      contains a comma, a quote or a line break is wrapped in quotes, with
+      quotes inside it doubled, which is the standard way and what databases and
+      spreadsheet programs expect. The file is saved as UTF-8 without a byte
+      order mark. Excel opens plain double-click files in your local encoding,
+      so accents can look wrong there; use Data, From Text/CSV and choose UTF-8,
+      or open it in Google Sheets or Numbers.
+    </p>
+
+    <h2 id="scans">Scanned PDFs</h2>
+    <p>
+      A scan is a picture of a page, with no table inside it to find. The tool
+      then reports that no tables were detected. Run
+      <a href="/ocr-pdf">PDF OCR</a> first to add a text layer, then convert.
+      Results from OCR depend on how clear the scan is, so check the numbers.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Tables are found by MuPDF, a PDF engine that runs in your browser. It is
+      downloaded the first time you convert, about 39 MB, and kept by your
+      browser, so later conversions start at once. Only the engine is
+      downloaded; your file is not sent anywhere. A password-protected PDF asks
+      for its password first.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Bank and card statements, price lists, reports and data tables that you
+      want in a database, a script or an import file.
+    </p>
+    <ul>
+      <li>
+        <strong>Complicated layouts</strong> such as merged cells, tables
+        without lines or several tables side by side can be split wrongly. Check
+        the result.
+      </li>
+      <li>
+        <strong>One PDF at a time</strong>, and all tables go into one file.
+      </li>
+      <li>
+        <strong>No tables, no file.</strong> If none are detected you get a
+        message and no download.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert PDF to CSV?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Convert and save the CSV file that downloads. Tables
+        from all pages are in it.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is PDF to CSV free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is the difference between PDF to CSV and PDF to Excel?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Both find the same tables. CSV is plain rows for databases and scripts;
+        Excel gives a formatted workbook with one sheet per table.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are all tables put in one CSV?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, one after another, with no page numbers or blank lines between
+        them.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why does Excel show strange characters?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The CSV is UTF-8. In Excel use Data, From Text/CSV and pick UTF-8, or
+        open the file in Google Sheets.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can it read scanned PDFs?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Not directly. Run PDF OCR first so the page has text, then convert.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the first conversion slower?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The table engine, about 39 MB, is downloaded once. After that it starts
+        quickly.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is converted in your browser and never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

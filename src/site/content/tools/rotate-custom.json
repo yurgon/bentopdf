@@ -1,0 +1,97 @@
+{
+  "slug": "rotate-custom",
+  "mainQuery": "straighten pdf",
+  "title": "Straighten PDF: Rotate Pages by Any Angle, Free",
+  "description": "Straighten PDF pages or rotate them by any angle from -360 to 360 degrees, page by page, in your browser. Free, no account, nothing is uploaded.",
+  "h1": "Rotate PDF by Any Angle",
+  "crumb": "Rotate PDF by Any Angle",
+  "promise": "Straighten PDF pages or rotate them by any angle, in steps of 0.1 degree, one page at a time or all at once. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Any angle, 0.1 steps",
+    "Per page or all pages"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Rotate PDF by Any Angle",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Rotates by any angle from -360 to 360 degrees",
+      "Steps of 0.1 degree",
+      "Separate angle for every page",
+      "Batch rotation for all pages",
+      "Thumbnails turn as you type",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to rotate a PDF by any angle"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "angles",
+      "label": "Any angle, one page or all"
+    },
+    {
+      "id": "straighten",
+      "label": "Straightening a crooked scan"
+    },
+    {
+      "id": "size",
+      "label": "What happens to the page size"
+    },
+    {
+      "id": "text",
+      "label": "Text stays text"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "rotate-pdf",
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "why": "Quick 90 degree turns."
+    },
+    {
+      "slug": "crop-pdf",
+      "icon": "compare",
+      "name": "Crop PDF",
+      "why": "Trim the blank edges afterward."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "OCR PDF",
+      "why": "Make a straightened scan searchable."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Return pages to A4 or Letter."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

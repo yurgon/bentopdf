@@ -1,0 +1,97 @@
+{
+  "slug": "alternate-merge",
+  "mainQuery": "interleave pages",
+  "title": "Interleave PDF Pages: Alternate Merge, Free Online",
+  "description": "Interleave pages from two or more PDFs: page 1 of each file, then page 2 of each. Fixes front and back scans. Free, no account, nothing is uploaded.",
+  "h1": "Alternate Merge",
+  "crumb": "Alternate Merge",
+  "promise": "Interleave pages from two or more PDFs into one: page 1 of each file, then page 2 of each, and so on. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Two or more files",
+    "Drag to set the order"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Alternate Merge",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Interleaves pages from two or more PDFs",
+      "Drag to set the order of the files",
+      "Longer files keep their remaining pages at the end",
+      "Optional: keep the original page labels",
+      "Saves alternated-mixed.pdf",
+      "Runs in the browser, your PDFs are not uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to interleave the pages of PDFs"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "how-mixing-works",
+      "label": "How the pages are mixed"
+    },
+    {
+      "id": "uneven",
+      "label": "Files of different length"
+    },
+    {
+      "id": "duplex",
+      "label": "Fixing a double-sided scan"
+    },
+    {
+      "id": "labels",
+      "label": "Bookmarks and page labels"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works, and the first run"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "duplex-collate",
+      "icon": "merge",
+      "name": "Duplex Collate",
+      "why": "Fronts and backs in one file."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Put files one after another."
+    },
+    {
+      "slug": "reverse-pages",
+      "icon": "rotate",
+      "name": "Reverse Pages",
+      "why": "Flip a file that runs backward."
+    },
+    {
+      "slug": "organize-pdf",
+      "icon": "edit",
+      "name": "Organize PDF",
+      "why": "Reorder pages by hand."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

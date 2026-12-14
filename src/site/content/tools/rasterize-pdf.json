@@ -1,0 +1,101 @@
+{
+  "slug": "rasterize-pdf",
+  "mainQuery": "rasterize pdf",
+  "title": "Rasterize PDF: Turn Pages into Images in a PDF, Free",
+  "description": "Rasterize a PDF in your browser: pages become images inside a PDF, at 72 to 600 dpi, in PNG or JPEG, optionally gray. Free, nothing is uploaded.",
+  "h1": "Rasterize PDF",
+  "crumb": "Rasterize PDF",
+  "promise": "Rasterize PDF: every page is turned into an image inside a new PDF, so text, layers and fonts become part of the picture. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "72 to 600 dpi",
+    "PNG or JPEG, optional gray"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Rasterize PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Turns every page of a PDF into an image inside the PDF",
+      "Resolution from 72 to 600 dpi, 150 by default",
+      "PNG (lossless) or JPEG",
+      "Optional grayscale",
+      "Several PDFs at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to rasterize a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "why",
+      "label": "Why rasterize a PDF"
+    },
+    {
+      "id": "dpi",
+      "label": "Resolution and file size"
+    },
+    {
+      "id": "format",
+      "label": "PNG or JPEG, and gray"
+    },
+    {
+      "id": "flatten",
+      "label": "Rasterize or flatten"
+    },
+    {
+      "id": "files",
+      "label": "Several files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "flatten-pdf",
+      "icon": "file",
+      "name": "Flatten PDF",
+      "why": "Merge form fields and annotations into the page."
+    },
+    {
+      "slug": "pdf-to-greyscale",
+      "icon": "scan",
+      "name": "PDF to Grayscale",
+      "why": "The simple gray version."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Add searchable text to the result."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the result."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

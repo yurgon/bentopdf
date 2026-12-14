@@ -1,0 +1,254 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">
+    How to combine odd and even pages of a scan
+  </h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add the scan</h3>
+      </div>
+      <p>One PDF with all front sides first, then all back sides.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Split after page: 4</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Back order: reverse</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Auto-detect split (half)</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Set the split point</h3>
+      </div>
+      <p>
+        Enter the last page of the front block, or press Auto-detect split.
+        Choose whether the back block is reversed.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Collate and save</h3>
+      </div>
+      <p>
+        Press Collate PDF. The file downloads as the original name plus
+        _collated.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: all fronts, then all backs"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Pages 1 to 4: fronts</text>
+        <text class="f-s" x="30" y="48">Pages 5 to 8: backs</text>
+        <text class="f-s" x="30" y="66">Backs: last first</text>
+        <text class="f-s" x="160" y="50">Reading order</text>
+        <text class="f-s" x="160" y="66">is broken</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: fronts and backs interleaved"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">F1 B1 F2 B2</text>
+        <text class="f-s" x="30" y="48">F3 B3 F4 B4</text>
+        <text class="f-s" x="30" y="66">scan_collated.pdf</text>
+        <text class="f-s" x="160" y="50">Reading order</text>
+        <text class="f-s" x="160" y="66">restored</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Combine odd and even pages when a double-sided stack went through a
+      single-sided scanner twice, once for the fronts and once for the backs,
+      and you got one PDF with all fronts first and all backs after. This tool
+      weaves them into reading order. It runs in your browser, so the scan is
+      never uploaded.
+    </p>
+
+    <h2 id="split">Setting the split point</h2>
+    <p>
+      The split point is the last page of the front block. For a normal two-pass
+      scan that is exactly half the total pages, and Auto-detect split (half)
+      fills it in. The page also shows a summary of the block sizes and the
+      output page count, and warns when the blocks are uneven or the page count
+      is odd, since a duplex scan should have an even number.
+    </p>
+
+    <h2 id="back-order">Reversing the back block</h2>
+    <p>
+      When you flip the stack over and feed it again, the backs usually come out
+      last page first. The default, Reverse back block, handles that. If your
+      backs are already in order, choose Keep back block as-is. There is no
+      thumbnail preview, so look at the first pages of the result and switch the
+      option if the backs come out wrong.
+    </p>
+
+    <h2 id="grouped">Many short documents in one stack</h2>
+    <p>
+      If the stack held several short documents, such as two-page forms, tick
+      Export grouped files and enter the pages per document. The collated output
+      is cut into chunks of that length. Several chunks download as a ZIP with
+      one PDF each; a single chunk downloads as a plain PDF.
+    </p>
+
+    <h2 id="names">File names</h2>
+    <p>
+      A single collated file downloads as your original name plus _collated, for
+      example scan_collated.pdf. Grouped output is a ZIP named
+      scan_collated_grouped.zip.
+    </p>
+
+    <h2 id="separate">Fronts and backs in two files</h2>
+    <p>
+      If the fronts and backs are two separate PDFs, use
+      <a href="/alternate-merge">Alternate Merge</a> instead.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser opens the PDF and a PDF library on your device copies the
+      pages into a new document in the new order. The result is rebuilt page by
+      page, so page content and rotation are kept but document-level bookmarks
+      are not.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: scanning contracts, forms and records double-sided on a
+      single-sided scanner.
+    </p>
+    <ul>
+      <li>
+        <strong>One file in, one file out</strong> (or a ZIP when grouped).
+      </li>
+      <li><strong>No preview</strong>: check the first pages of the result.</li>
+      <li><strong>Bookmarks are not kept.</strong></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        What kind of scan is this for?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        A PDF with all front pages first and all back pages after, made by
+        scanning a stack twice on a single-sided scanner.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I combine odd and even pages of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Auto-detect split (half), choose the back order and
+        press Collate PDF.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I know where to split?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        The split is the last page of the front block, normally half the pages.
+        The summary under the field shows the block sizes before you commit.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why are my backs in the wrong order?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Switch the back block order between Reverse and Keep, then run it again.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What does grouped export do?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        It cuts the result into documents of a fixed page count and downloads
+        them as a ZIP with one PDF each.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is the output file called?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Your original name plus _collated, for example scan_collated.pdf.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are bookmarks kept?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The output is rebuilt page by page, so document-level bookmarks are
+        not carried across.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my scan uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Your browser does the work and the file never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

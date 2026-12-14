@@ -1,0 +1,100 @@
+{
+  "slug": "ods-to-pdf",
+  "mainQuery": "ods to pdf",
+  "title": "ODS to PDF: Convert Spreadsheets in Your Browser, Free",
+  "description": "Convert ODS to PDF in your browser, no LibreOffice needed: sheets print as Calc would, text stays searchable. Free, nothing is uploaded.",
+  "h1": "ODS to PDF",
+  "crumb": "ODS to PDF",
+  "promise": "Convert ODS to PDF without installing LibreOffice: add OpenDocument spreadsheets and save PDFs laid out as Calc prints them. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "No LibreOffice needed",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "ODS to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts OpenDocument spreadsheets (.ods) to PDF",
+      "Pages follow the sheet print settings, as Calc prints them",
+      "Text stays selectable and searchable",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert ODS to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "noinstall",
+      "label": "Convert without LibreOffice"
+    },
+    {
+      "id": "layout",
+      "label": "How sheets are paged"
+    },
+    {
+      "id": "kept",
+      "label": "Formatting, charts and text"
+    },
+    {
+      "id": "first",
+      "label": "Why the first file is slower"
+    },
+    {
+      "id": "other",
+      "label": "Several files and other formats"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "excel-to-pdf",
+      "icon": "file",
+      "name": "Excel to PDF",
+      "why": "For .xlsx and .xls workbooks."
+    },
+    {
+      "slug": "csv-to-pdf",
+      "icon": "file",
+      "name": "CSV to PDF",
+      "why": "Turn a plain CSV table into a PDF."
+    },
+    {
+      "slug": "odt-to-pdf",
+      "icon": "file",
+      "name": "ODT to PDF",
+      "why": "For OpenDocument text files."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several sheets into one PDF."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

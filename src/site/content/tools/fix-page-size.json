@@ -1,0 +1,101 @@
+{
+  "slug": "fix-page-size",
+  "mainQuery": "change pdf page size",
+  "title": "Change PDF Page Size: A4, Letter, Custom, Free",
+  "description": "Change PDF page size in your browser: set every page to A4, Letter, Legal or a custom size, fit or fill. Free, no account, nothing is uploaded.",
+  "h1": "Fix Page Size",
+  "crumb": "Fix Page Size",
+  "promise": "Change PDF page size: set every page to A4, Letter, Legal or your own size, so a mixed document becomes uniform. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "A4, Letter, Legal or custom",
+    "Fit or fill the page"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Fix Page Size",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Sets every page to one size",
+      "A3, A4, A5, Letter, Legal, Tabloid or a custom width and height",
+      "Portrait, landscape or keep each page as it is",
+      "Fit with margins or fill and crop",
+      "Choose the background color for the margins",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to change the PDF page size"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "sizes",
+      "label": "Standard and custom sizes"
+    },
+    {
+      "id": "fit-fill",
+      "label": "Fit or fill"
+    },
+    {
+      "id": "orientation",
+      "label": "Orientation"
+    },
+    {
+      "id": "same-size",
+      "label": "Make all pages the same size"
+    },
+    {
+      "id": "what-is-kept",
+      "label": "What is kept, and what is not"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "page-dimensions",
+      "icon": "file",
+      "name": "Page Dimensions",
+      "why": "See the size of every page first."
+    },
+    {
+      "slug": "crop-pdf",
+      "icon": "compare",
+      "name": "Crop PDF",
+      "why": "Trim margins instead of resizing."
+    },
+    {
+      "slug": "rotate-pdf",
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "why": "Turn sideways pages upright."
+    },
+    {
+      "slug": "n-up-pdf",
+      "icon": "grid",
+      "name": "N-Up PDF",
+      "why": "Put several pages on one sheet."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

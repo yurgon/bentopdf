@@ -1,0 +1,296 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to rasterize a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDFs</h3>
+      </div>
+      <p>One or many. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Resolution: 72 dpi</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Resolution: 150 dpi (default)</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Resolution: 300 dpi</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Choose resolution and format</h3>
+      </div>
+      <p>
+        Pick 72 to 600 dpi, PNG or JPEG, and tick grayscale if you want gray
+        pages.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Rasterize and save</h3>
+      </div>
+      <p>One file downloads under its own name; several come as a ZIP.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a PDF with live text and layers"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">form.pdf</text>
+        <text class="f-s" x="30" y="48">Real text, fonts</text>
+        <text class="f-s" x="30" y="66">Layers, fields</text>
+        <text class="f-s" x="160" y="50">Can be copied</text>
+        <text class="f-s" x="160" y="66">and edited</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF rasterized"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">form.pdf</text>
+        <text class="f-s" x="30" y="48">One picture</text>
+        <text class="f-s" x="30" y="66">per page</text>
+        <text class="f-s" x="160" y="50">Looks the same,</text>
+        <text class="f-s" x="160" y="66">cannot be edited</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Options and defaults
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Option</th>
+          <th scope="col">Default</th>
+          <th scope="col">Choices</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Resolution</td>
+          <td>150 dpi</td>
+          <td>72 (screen), 150, 200, 300 (print), 600 (high quality)</td>
+        </tr>
+        <tr>
+          <td>Image format</td>
+          <td>PNG</td>
+          <td>PNG (lossless) or JPEG (smaller, quality 95)</td>
+        </tr>
+        <tr>
+          <td>Grayscale</td>
+          <td>Off</td>
+          <td>On or off</td>
+        </tr>
+        <tr>
+          <td>Output name</td>
+          <td>Same as the original</td>
+          <td>Several files: rasterized-pdfs.zip</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      To rasterize a PDF means to turn each page into a picture made of pixels,
+      then put the pictures back into a PDF. The pages look the same, but the
+      text, fonts, layers and form fields are gone as separate objects. It runs
+      in your browser, so the file is never uploaded.
+    </p>
+
+    <h2 id="why">Why rasterize a PDF</h2>
+    <p>
+      A rasterized PDF looks the same on every device, because there are no
+      fonts to substitute and nothing to reflow. It also removes hidden content:
+      text under a black box, old layers and form data are no longer there as
+      objects, only as pixels. People use it to make a file that is hard to copy
+      text from, to fix a PDF that prints wrongly, or to send a design as an
+      image-only proof.
+    </p>
+
+    <h2 id="dpi">Resolution and file size</h2>
+    <p>
+      Dots per inch decide how sharp the pages are and how large the file gets.
+      72 dpi is for screens, 150 dpi is the default and fine for reading, 200
+      suits most printing, 300 is for good print quality and 600 for fine detail
+      and small type. Double the dpi and the pixel count grows fourfold, and so
+      does the file. If the result is too big, lower the dpi, choose JPEG, or
+      run it through <a href="/compress-pdf">Compress PDF</a>.
+    </p>
+
+    <h2 id="format">PNG or JPEG, and gray</h2>
+    <p>
+      PNG is lossless and keeps text and line art crisp, but is larger. JPEG is
+      much smaller for photos and uses a quality of 95 here, so it is close to
+      the original. Tick grayscale to make every page gray, which also saves ink
+      and often space. A one-click version of the gray conversion is
+      <a href="/pdf-to-greyscale">PDF to Grayscale</a>.
+    </p>
+
+    <h2 id="flatten">Rasterize or flatten</h2>
+    <p>
+      <a href="/flatten-pdf">Flatten PDF</a> merges form fields and annotations
+      into the page and keeps the rest. Rasterize goes further: everything,
+      including text, becomes picture. If you need to keep the text searchable,
+      flatten; if you want the page to be a picture, rasterize. After
+      rasterizing, <a href="/ocr-pdf">PDF OCR</a> can add a text layer again.
+    </p>
+
+    <h2 id="files">Several files</h2>
+    <p>
+      Add as many PDFs as you like. One is saved under its own name; two or more
+      arrive together in rasterized-pdfs.zip. If a file cannot be processed, the
+      others are still saved and you are told how many failed. Encrypted PDFs
+      ask for a password first.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Pages are drawn by MuPDF, a PDF engine that runs in your browser. It is
+      downloaded the first time you rasterize, about 39 MB, and kept by your
+      browser, so later runs start at once. Only the engine is downloaded; your
+      files are not sent anywhere.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Locking a layout, removing hidden text and layers, preparing files for
+      printers, and making scans look uniform.
+    </p>
+    <ul>
+      <li>
+        <strong>Not a security tool on its own.</strong> Text that must be
+        removed for good is better handled with
+        <a href="/redact-pdf">Redact PDF</a>.
+      </li>
+      <li>
+        <strong>No selectable text afterwards.</strong> Search and copy stop
+        working until you run OCR.
+      </li>
+      <li>
+        <strong>Links and form fields</strong> are not kept as live elements.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        What does it mean to rasterize a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Each page is turned into an image and the images are put into a new PDF.
+        Text, fonts and layers become part of the picture.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I rasterize a PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, choose the resolution and format, press the button and save
+        the result.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is rasterizing a PDF free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on files.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which resolution should I choose?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        150 dpi for reading on screen, 300 dpi for print. Higher numbers give
+        much larger files.
+      </div>
+    </details>
+    <details>
+      <summary>
+        PNG or JPEG?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        PNG keeps text crisp and is larger. JPEG is smaller and fits photo
+        pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is rasterizing the same as flattening?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Flatten PDF merges fields and annotations and can keep the text.
+        Rasterizing turns the whole page into a picture.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I get the text back?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Run PDF OCR on the result to add a searchable text layer.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is processed in your browser and never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

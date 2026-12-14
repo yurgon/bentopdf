@@ -1,0 +1,238 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to reverse the page order of a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>One or several files. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Pages: 1 2 3 4 5</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Becomes: 5 4 3 2 1</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Reverse Pages</h3>
+      </div>
+      <p>There are no options: the whole page sequence is flipped.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the result</h3>
+      </div>
+      <p>
+        One file downloads under its original name. Several come as
+        reversed_pdfs.zip.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: pages in the wrong order"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Page 1: Intro</text>
+        <text class="f-s" x="30" y="48">Page 2: Body</text>
+        <text class="f-s" x="30" y="66">Page 3: End</text>
+        <text class="f-s" x="160" y="50">Scanned</text>
+        <text class="f-s" x="160" y="66">backward</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: pages in reverse order"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Page 1: End</text>
+        <text class="f-s" x="30" y="48">Page 2: Body</text>
+        <text class="f-s" x="30" y="66">Page 3: Intro</text>
+        <text class="f-s" x="160" y="50">Reading order</text>
+        <text class="f-s" x="160" y="66">flipped</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Reverse PDF page order when a scanner or a print job delivered the sheets
+      last page first, or when you need to print a stack back to front. One
+      click flips the whole sequence, in your browser, so the file is never
+      uploaded.
+    </p>
+
+    <h2 id="when">When you need it</h2>
+    <p>
+      The usual cases are a scan where the feeder read the stack upside down, a
+      document assembled from images that ended up backward, and printers that
+      stack pages face up. Reversing makes page 1 the last page of the stack.
+    </p>
+
+    <h2 id="what-changes">What changes and what does not</h2>
+    <p>
+      Only the order changes. Each page is copied as it is, with its size, its
+      rotation and its annotations. The output is built page by page, so
+      document-level bookmarks are not carried over; add them again with
+      <a href="/bookmark">Edit Bookmarks</a> if you need them.
+    </p>
+
+    <h2 id="several">Several files at once</h2>
+    <p>
+      Add as many PDFs as you like. Each is reversed on its own. One file
+      downloads as a PDF with its original name, several as a ZIP named
+      reversed_pdfs.zip.
+    </p>
+
+    <h2 id="partial">Only some pages</h2>
+    <p>
+      This tool reverses everything. To move a few pages, delete or duplicate
+      others, use <a href="/organize-pdf">Organize PDF</a>, where you can drag
+      pages into any order.
+    </p>
+
+    <h2 id="passwords">Password-protected files</h2>
+    <p>
+      You are asked for the password when processing starts, and the decrypted
+      copy is reversed. The result is not encrypted; add a password again with
+      <a href="/protect-pdf">Protect PDF</a> if you need one.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser reads the PDF and a PDF library on your device copies the
+      pages into a new document in reverse order. Nothing is sent anywhere.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: fixing a scan fed in backward and printing a stack in
+      reverse.
+    </p>
+    <ul>
+      <li><strong>Whole document only</strong>, no per-page choice.</li>
+      <li><strong>Bookmarks are dropped</strong> in the new file.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I reverse the page order of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Reverse Pages and save the file. The last page
+        becomes page 1.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is it free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">Yes, with no account and no watermark.</div>
+    </details>
+    <details>
+      <summary>
+        Does it change page content or rotation?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Each page is copied as it is, including its size, rotation and
+        annotations. Only the order changes.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are bookmarks kept?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The file is rebuilt page by page, so document-level bookmarks are
+        not carried over.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I reverse several PDFs at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Each is reversed separately and they download together as
+        reversed_pdfs.zip.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I reverse only a few pages?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Not here. Use Organize PDF to reorder pages by hand.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What about a password-protected PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        You enter the password and the reversed copy is saved without
+        encryption.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Your browser does the work and the file never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

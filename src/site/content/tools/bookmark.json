@@ -1,0 +1,102 @@
+{
+  "slug": "bookmark",
+  "mainQuery": "add bookmarks to pdf",
+  "title": "Add Bookmarks to PDF: Free Online Bookmark Editor",
+  "description": "Add bookmarks to PDF in your browser: create, nest, color and reorder them, import from CSV or JSON, export to a spreadsheet. Free, nothing is uploaded.",
+  "h1": "Edit Bookmarks",
+  "crumb": "Edit Bookmarks",
+  "promise": "Add bookmarks to PDF files: click a page, name the bookmark, nest and style them, or import a CSV. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "CSV and JSON import",
+    "Nest, color and style"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Edit Bookmarks",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Adds bookmarks while you view the pages",
+      "Nested and reorderable bookmarks",
+      "Color and bold or italic style",
+      "Exact destination on a page",
+      "Import and export CSV or JSON",
+      "Loads existing bookmarks for editing",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to add bookmarks to a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "create",
+      "label": "Create and arrange bookmarks"
+    },
+    {
+      "id": "existing",
+      "label": "Existing bookmarks"
+    },
+    {
+      "id": "import",
+      "label": "Import and export"
+    },
+    {
+      "id": "destination",
+      "label": "Exact destination, color and style"
+    },
+    {
+      "id": "toc",
+      "label": "A printed contents page"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "table-of-contents",
+      "icon": "file",
+      "name": "Table of Contents",
+      "why": "Make a contents page from bookmarks."
+    },
+    {
+      "slug": "add-page-labels",
+      "icon": "file",
+      "name": "Add Page Labels",
+      "why": "Set viewer page numbers."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine files before bookmarking."
+    },
+    {
+      "slug": "edit-pdf",
+      "icon": "edit",
+      "name": "Edit PDF",
+      "why": "Edit text, images and pages."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "pdf-to-webp",
+  "mainQuery": "pdf to webp",
+  "title": "PDF to WebP: Save PDF Pages as WebP Images, Free",
+  "description": "Convert PDF to WebP in your browser: each page becomes a WebP image, with a quality slider. Free, no account, nothing is uploaded.",
+  "h1": "PDF to WebP",
+  "crumb": "PDF to WebP",
+  "promise": "Convert PDF to WebP: each page of your PDF becomes a WebP image, with a quality slider for the file size. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "One WebP per page", "Quality slider"],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to WebP",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts every PDF page to a WebP image",
+      "Quality slider from 10 to 100 percent, 85 by default",
+      "Pages drawn at twice their size for sharp images",
+      "Several pages saved together as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PDF to WebP"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "pages",
+      "label": "One image per page"
+    },
+    {
+      "id": "size",
+      "label": "Image size"
+    },
+    {
+      "id": "quality",
+      "label": "Quality and transparency"
+    },
+    {
+      "id": "browser",
+      "label": "Browser support"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "webp-to-pdf",
+      "icon": "image",
+      "name": "WebP to PDF",
+      "why": "Go the other way, images to a PDF."
+    },
+    {
+      "slug": "pdf-to-png",
+      "icon": "image",
+      "name": "PDF to PNG",
+      "why": "Lossless pages with sharp text."
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "icon": "image",
+      "name": "PDF to JPG",
+      "why": "The most compatible image format."
+    },
+    {
+      "slug": "extract-images",
+      "icon": "image",
+      "name": "Extract Images",
+      "why": "Pull out the pictures inside the PDF."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

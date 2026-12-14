@@ -1,0 +1,96 @@
+{
+  "slug": "wpd-to-pdf",
+  "mainQuery": "wpd to pdf",
+  "title": "WPD to PDF: Convert WordPerfect Files, Free, No Upload",
+  "description": "Convert WPD to PDF in your browser, no WordPerfect needed: open old WordPerfect documents as PDF with searchable text. Free, nothing is uploaded.",
+  "h1": "WPD to PDF",
+  "crumb": "WPD to PDF",
+  "promise": "Convert WPD to PDF without WordPerfect: add old WordPerfect documents and save them as PDFs you can open anywhere. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "No WordPerfect needed",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "WPD to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts WordPerfect documents (.wpd) to PDF",
+      "Uses the WordPerfect import filter of LibreOffice",
+      "Text stays selectable and searchable",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert WPD to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "noinstall",
+      "label": "Open WordPerfect files without WordPerfect"
+    },
+    {
+      "id": "kept",
+      "label": "What to expect from old files"
+    },
+    {
+      "id": "first",
+      "label": "Why the first file is slower"
+    },
+    {
+      "id": "other",
+      "label": "Several files and other formats"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "word-to-pdf",
+      "icon": "file",
+      "name": "Word to PDF",
+      "why": "For .docx and .doc files."
+    },
+    {
+      "slug": "rtf-to-pdf",
+      "icon": "file",
+      "name": "RTF to PDF",
+      "why": "For Rich Text Format files."
+    },
+    {
+      "slug": "odt-to-pdf",
+      "icon": "file",
+      "name": "ODT to PDF",
+      "why": "For OpenDocument text files."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join converted letters into one PDF."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

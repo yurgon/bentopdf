@@ -1,0 +1,92 @@
+{
+  "slug": "pdf-to-json",
+  "mainQuery": "pdf to json",
+  "title": "PDF to JSON: Dump PDF Structure to JSON, Free",
+  "description": "Convert PDF to JSON in your browser: the full object structure of each PDF as a JSON file, in a ZIP. Free, no account, nothing is uploaded.",
+  "h1": "PDF to JSON",
+  "crumb": "PDF to JSON",
+  "promise": "Convert PDF to JSON: add one or more PDFs and get each file's internal structure as readable JSON, saved in a ZIP. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Several PDFs at once", "One JSON per PDF"],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to JSON",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Writes the internal object structure of each PDF as JSON",
+      "Page content is parsed into operators",
+      "Several PDFs at once, one JSON file each in a ZIP",
+      "Asks for the password of an encrypted PDF",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PDF to JSON"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "what",
+      "label": "What the JSON contains"
+    },
+    {
+      "id": "text",
+      "label": "This is not text extraction"
+    },
+    {
+      "id": "files",
+      "label": "Several files and the ZIP"
+    },
+    {
+      "id": "module",
+      "label": "The first time"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-text",
+      "icon": "type",
+      "name": "PDF to Text",
+      "why": "Get just the readable text."
+    },
+    {
+      "slug": "pdf-to-markdown",
+      "icon": "type",
+      "name": "PDF to Markdown",
+      "why": "Text with headings, lists and tables."
+    },
+    {
+      "slug": "pdf-to-excel",
+      "icon": "file",
+      "name": "PDF to Excel",
+      "why": "Get tables as a spreadsheet."
+    },
+    {
+      "slug": "json-to-pdf",
+      "icon": "file",
+      "name": "JSON to PDF",
+      "why": "Print a JSON file as a PDF."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

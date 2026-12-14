@@ -1,0 +1,96 @@
+{
+  "slug": "pdf-to-greyscale",
+  "mainQuery": "convert pdf to grayscale",
+  "title": "PDF to Grayscale: Make a PDF Black and White Free",
+  "description": "Convert a PDF to grayscale in your browser: color pages become shades of gray, ready to print cheaply. Free, no account, nothing is uploaded.",
+  "h1": "PDF to Grayscale",
+  "crumb": "PDF to Grayscale",
+  "promise": "Convert PDF to grayscale: every color page becomes shades of gray, ready to print without color ink. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "All pages at once",
+    "No settings to fiddle with"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to Grayscale",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts every page of a PDF to grayscale",
+      "Pages drawn at twice their size for sharp results",
+      "Result saved with the original file name",
+      "Asks for the password of an encrypted PDF",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert a PDF to grayscale"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "how",
+      "label": "How the grays are made"
+    },
+    {
+      "id": "text",
+      "label": "Text becomes a picture"
+    },
+    {
+      "id": "size",
+      "label": "Page size and name"
+    },
+    {
+      "id": "options",
+      "label": "More control"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "rasterize-pdf",
+      "icon": "scan",
+      "name": "Rasterize PDF",
+      "why": "Choose the resolution and format."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Bring back searchable text afterwards."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the result."
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "icon": "image",
+      "name": "PDF to JPG",
+      "why": "Get the pages as pictures instead."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

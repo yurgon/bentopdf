@@ -1,0 +1,293 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to add bookmarks to a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>
+        Tick Auto-extract existing bookmarks first to keep the ones already
+        there.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Go to page 12</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Title: Chapter 2</text>
+          <rect class="f-accent" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Add to Page 12</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add bookmarks</h3>
+      </div>
+      <p>
+        Go to a page, type a title and press Add. Drag entries to nest or
+        reorder them.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the PDF</h3>
+      </div>
+      <p>
+        Press Save PDF with Bookmarks. The file downloads under its original
+        name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a long PDF without bookmarks"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Long report.pdf</text>
+        <text class="f-s" x="30" y="48">240 pages</text>
+        <text class="f-s" x="30" y="66">No bookmarks</text>
+        <text class="f-s" x="160" y="50">Scroll to find</text>
+        <text class="f-s" x="160" y="66">anything</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: a bookmark panel for navigation"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Chapter 1</text>
+        <text class="f-s" x="30" y="48">Section 1.1</text>
+        <text class="f-s" x="30" y="66">Chapter 2</text>
+        <text class="f-s" x="160" y="50">Click to jump</text>
+        <text class="f-s" x="160" y="66">to any chapter</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        CSV columns for import
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Column</th>
+          <th scope="col">Meaning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>title</td>
+          <td>The bookmark text. Use double quotes if it contains a comma.</td>
+        </tr>
+        <tr>
+          <td>page</td>
+          <td>The page number, counting from 1</td>
+        </tr>
+        <tr>
+          <td>level</td>
+          <td>
+            Nesting: lowest number for top-level, one more for each deeper child
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Add bookmarks to PDF files so readers can jump to chapters from the side
+      panel. Open your file, move to a page, name the bookmark and save.
+      Everything happens in your browser, so your document is not uploaded.
+    </p>
+
+    <h2 id="create">Create and arrange bookmarks</h2>
+    <p>
+      Go to a page with the page box or the viewer, type a title and press the
+      Add button. Drag entries to nest them under other bookmarks or to change
+      their order. Search finds a bookmark in a long list, and Undo and Redo
+      step through your edits.
+    </p>
+
+    <h2 id="existing">Existing bookmarks</h2>
+    <p>
+      Existing bookmarks are kept only if you tick Auto-extract existing
+      bookmarks before uploading, or use the extract button afterward, so they
+      load into the panel. When you save, the panel contents replace the whole
+      bookmark tree, so anything not loaded is dropped.
+    </p>
+
+    <h2 id="import">Import and export</h2>
+    <p>
+      Import bookmarks from a CSV with columns title, page and level, or from
+      JSON. Export your list to CSV or JSON, named after your PDF with a
+      -bookmarks suffix, edit it in Excel or Google Sheets, and import it back.
+    </p>
+
+    <h2 id="destination">Exact destination, color and style</h2>
+    <p>
+      Open a bookmark edit dialog and turn on a custom destination to type
+      coordinates and a zoom, or click the exact spot on the page preview.
+      Bookmarks can be red, blue, green, yellow, purple or a custom color, and
+      bold, italic or both. Batch Mode applies a color or style to several at
+      once.
+    </p>
+
+    <h2 id="toc">A printed contents page</h2>
+    <p>
+      Bookmarks live in the side panel. For a contents page inside the document,
+      save your bookmarks and then use
+      <a href="/table-of-contents">Table of Contents</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws page previews and a PDF library on your device writes
+      the bookmark tree into the file. Password-protected files ask for the
+      password, and the saved copy has none.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: long reports, ebooks and scanned books that need a
+      navigation panel, and bookmark lists edited in a spreadsheet.
+    </p>
+    <ul>
+      <li>
+        <strong>Saving replaces the bookmark tree</strong>: load existing
+        bookmarks first or they are dropped.
+      </li>
+      <li>
+        <strong>Password-protected files</strong> are saved without the
+        password.
+      </li>
+      <li>
+        <strong>Big files</strong> take longer, because pages are drawn in the
+        viewer.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I add bookmarks to a PDF that has none?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, go to a page, type a title, add it, and press Save PDF with
+        Bookmarks.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will my existing bookmarks be kept?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Only if you load them with Auto-extract existing bookmarks. Saving
+        replaces the whole bookmark tree.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What is the CSV format?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        A header row, then title, page and level on each line. Page counts from
+        1; level sets nesting.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can a bookmark jump to a spot on a page?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Use the custom destination in its edit dialog, by coordinates or by
+        clicking on the preview.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I color or bold bookmarks?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes: five colors or a hex color, and bold, italic or both. Batch Mode
+        applies them to several bookmarks at once.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I edit bookmarks in a spreadsheet?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Load them, press Export to CSV, edit the file, import it back and save.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it work on password-protected PDFs?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        You enter the password first. The saved file has no password, so protect
+        it again if needed.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Your browser does the work and the file never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

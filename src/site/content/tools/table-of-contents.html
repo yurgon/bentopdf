@@ -1,0 +1,250 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">
+    How to add a table of contents to a PDF
+  </h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add a PDF with bookmarks</h3>
+      </div>
+      <p>The contents are read from its bookmark outline.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Title: Table of Contents</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Font: Helvetica, 12pt</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Bookmark for TOC page: on</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Set title and font</h3>
+      </div>
+      <p>
+        Change the title, font and size if you like. Helvetica 12 pt is the
+        default.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Generate and save</h3>
+      </div>
+      <p>
+        Press Generate Table of Contents. The contents page is added at the
+        front and the file downloads under its original name.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg viewBox="0 0 300 120" role="img" aria-label="Before: bookmarks only">
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Chapter 1 ... bookmark</text>
+        <text class="f-s" x="30" y="48">Chapter 2 ... bookmark</text>
+        <text class="f-s" x="30" y="66">No contents page</text>
+        <text class="f-s" x="160" y="50">Only in the</text>
+        <text class="f-s" x="160" y="66">side panel</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: a contents page at the front"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Table of Contents</text>
+        <text class="f-s" x="30" y="48">Chapter 1 ......... 3</text>
+        <text class="f-s" x="30" y="66">Chapter 2 ......... 9</text>
+        <text class="f-s" x="160" y="50">Page at the front,</text>
+        <text class="f-s" x="160" y="66">entries clickable</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A PDF table of contents is a printed page that lists chapters with their
+      page numbers. This tool builds it from the bookmarks already in your file,
+      adds it as the first page, and links every entry to its page. It runs in
+      your browser, so your document is not uploaded.
+    </p>
+
+    <h2 id="from-bookmarks">Built from bookmarks</h2>
+    <p>
+      The list comes from the bookmark outline, not from headings in the text. A
+      file with no bookmarks has nothing to list; the tool will say so. Create
+      bookmarks first with <a href="/bookmark">Edit Bookmarks</a>, save, then
+      run this tool on the result. Sub-bookmarks are indented under their
+      parent, so chapters and sections appear as a multi-level list.
+    </p>
+
+    <h2 id="links">Clickable entries</h2>
+    <p>
+      Each entry links to its page in any viewer that supports links, and the
+      page number is printed for paper copies.
+    </p>
+
+    <h2 id="fonts">Title, fonts and sizes</h2>
+    <p>
+      Choose the title (Table of Contents by default) and one of the 12 standard
+      PDF fonts: Times, Helvetica and Courier in regular, bold, italic and bold
+      italic, at 10 to 72 points. They cover Latin text, so bookmark titles in
+      other scripts may not display correctly.
+    </p>
+
+    <h2 id="numbers">Page numbers after insertion</h2>
+    <p>
+      The new page goes in at the front. Existing bookmarks are kept and still
+      point to the right pages. Numbers printed on your pages do not change, so
+      a page printed 1 is now the second physical page. Tick Add bookmark for
+      TOC page to list the contents page itself in the outline. For merged
+      files, generate the contents as the last step so the numbers match the
+      final order; see <a href="/merge-pdf">Merge PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works, and the first run</h2>
+    <p>
+      The outline is read and the contents page is typeset by the CoherentPDF
+      engine in a background worker of your browser. The engine is loaded from a
+      public CDN the first time you use the tool. Your PDF is not sent anywhere.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: reports, manuals and merged books that need a contents page
+      at the front.
+    </p>
+    <ul>
+      <li>
+        <strong>Needs bookmarks</strong>: the list is built from the outline,
+        not from headings in the text.
+      </li>
+      <li>
+        <strong>Latin fonts only</strong>: the 12 built-in fonts do not cover
+        other scripts.
+      </li>
+      <li><strong>Regenerate</strong> after the page order changes.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I add a table of contents to a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add a PDF that has bookmarks, set the title and font, and press Generate
+        Table of Contents.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why does it say my PDF has no bookmarks?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The contents come only from the bookmark outline. Create bookmarks first
+        with Edit Bookmarks.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are the entries clickable?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes. Each entry links to its page and also shows the page number.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it handle nested bookmarks?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Sub-bookmarks are indented under their parents.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which fonts and sizes can I use?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Twelve standard fonts (Times, Helvetica, Courier) from 10 to 72 points.
+        Helvetica 12 is the default.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will it break my bookmarks or page numbers?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Bookmarks still point to the right pages. Numbers printed on pages do
+        not change, so the first page is now the second.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I add a contents page to a merged PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, if it has bookmarks. Do it as the last step.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is processed in your browser. Only the small engine is downloaded
+        the first time.
+      </div>
+    </details>
+  </div>
+</section>

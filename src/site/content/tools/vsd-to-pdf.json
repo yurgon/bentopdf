@@ -1,0 +1,92 @@
+{
+  "slug": "vsd-to-pdf",
+  "mainQuery": "visio to pdf",
+  "title": "VSD to PDF: Convert Visio Files Without Visio, Free",
+  "description": "Convert Visio to PDF in your browser, no Visio needed: VSD and VSDX diagrams become PDFs anyone can open. Free, nothing is uploaded.",
+  "h1": "VSD to PDF",
+  "crumb": "VSD to PDF",
+  "promise": "Convert Visio to PDF without Visio: add VSD or VSDX diagrams and save them as PDFs anyone can open. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "No Visio needed", "VSD and VSDX"],
+  "workArea": "legacy",
+  "app": {
+    "name": "VSD to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts Visio drawings (.vsd and .vsdx) to PDF",
+      "Runs a LibreOffice engine in the browser",
+      "Several files at once, saved as a ZIP",
+      "No Visio license needed",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert Visio to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "novisio",
+      "label": "Convert without Visio"
+    },
+    {
+      "id": "kept",
+      "label": "What to expect from diagrams"
+    },
+    {
+      "id": "first",
+      "label": "Why the first file is slower"
+    },
+    {
+      "id": "other",
+      "label": "Several files and other formats"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-svg",
+      "icon": "image",
+      "name": "PDF to SVG",
+      "why": "Turn pages into scalable vector images."
+    },
+    {
+      "slug": "powerpoint-to-pdf",
+      "icon": "file",
+      "name": "PowerPoint to PDF",
+      "why": "For slides and presentations."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several diagrams into one PDF."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a large diagram PDF."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

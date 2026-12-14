@@ -1,0 +1,98 @@
+{
+  "slug": "page-dimensions",
+  "mainQuery": "pdf page size",
+  "title": "PDF Page Size Checker: See Every Page Dimension",
+  "description": "Check PDF page size in your browser: width, height, A4 or Letter match, orientation and rotation for every page, in pt, in, mm or px. Free.",
+  "h1": "Page Dimensions",
+  "crumb": "Page Dimensions",
+  "promise": "See the PDF page size of every page: width, height, standard paper size, orientation and rotation, in points, inches, millimeters or pixels. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Every page listed", "Export to CSV"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Page Dimensions",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Lists the width and height of every page",
+      "Recognizes A3, A4, A5, Letter, Legal and Tabloid",
+      "Shows orientation, aspect ratio, area and rotation",
+      "Points, inches, millimeters or pixels",
+      "Warns when pages have mixed sizes",
+      "Export to CSV",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to check the page size of a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "standard",
+      "label": "Which sizes it recognizes"
+    },
+    {
+      "id": "units",
+      "label": "Points, inches, millimeters and pixels"
+    },
+    {
+      "id": "mixed",
+      "label": "Mixed sizes"
+    },
+    {
+      "id": "rotation",
+      "label": "The Rotation column"
+    },
+    {
+      "id": "csv",
+      "label": "Export"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Make every page one size."
+    },
+    {
+      "slug": "rotate-pdf",
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "why": "Fix a stored rotation."
+    },
+    {
+      "slug": "crop-pdf",
+      "icon": "compare",
+      "name": "Crop PDF",
+      "why": "Trim page margins."
+    },
+    {
+      "slug": "view-metadata",
+      "icon": "search",
+      "name": "View Metadata",
+      "why": "See title, author and more."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

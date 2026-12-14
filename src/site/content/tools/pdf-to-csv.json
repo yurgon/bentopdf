@@ -1,0 +1,96 @@
+{
+  "slug": "pdf-to-csv",
+  "mainQuery": "pdf to csv",
+  "title": "PDF to CSV: Extract PDF Tables to a CSV File, Free",
+  "description": "Convert PDF to CSV in your browser: tables found on every page are saved as one comma-separated file. Free, no account, nothing is uploaded.",
+  "h1": "PDF to CSV",
+  "crumb": "PDF to CSV",
+  "promise": "Convert PDF to CSV: every table in your PDF is found and saved as plain comma-separated rows for databases and scripts. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "All tables, all pages",
+    "Plain CSV, no formatting"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to CSV",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Finds tables on every page of a PDF",
+      "Saves all tables as one CSV file",
+      "Commas, quotes and line breaks in cells are escaped correctly",
+      "Asks for the password of an encrypted PDF",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PDF to CSV"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "tables",
+      "label": "What gets converted"
+    },
+    {
+      "id": "excel",
+      "label": "CSV or Excel"
+    },
+    {
+      "id": "format",
+      "label": "The CSV format"
+    },
+    {
+      "id": "scans",
+      "label": "Scanned PDFs"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-excel",
+      "icon": "file",
+      "name": "PDF to Excel",
+      "why": "Same tables as a formatted XLSX workbook, one sheet per table."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "PDF OCR",
+      "why": "Make a scanned PDF readable first."
+    },
+    {
+      "slug": "csv-to-pdf",
+      "icon": "file",
+      "name": "CSV to PDF",
+      "why": "Turn a CSV back into a PDF table."
+    },
+    {
+      "slug": "pdf-to-text",
+      "icon": "type",
+      "name": "PDF to Text",
+      "why": "Get the rest of the document as text."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

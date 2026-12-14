@@ -1,0 +1,102 @@
+{
+  "slug": "add-page-labels",
+  "mainQuery": "pdf page labels",
+  "title": "PDF Page Labels: Roman Numerals, Prefixes, Free",
+  "description": "Set PDF page labels in your browser: Roman numerals for front matter, A-1 style prefixes, any start number. Free, no account, files stay on your device.",
+  "h1": "Add Page Labels",
+  "crumb": "Add Page Labels",
+  "promise": "Set PDF page labels with rules: Roman numerals for front matter, decimal numbers for the body, prefixes like A-1. Your file is not uploaded.",
+  "facts": [
+    "Your file is not uploaded",
+    "Roman, letters, decimal",
+    "Prefix and start value"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Add Page Labels",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Label rules with page ranges",
+      "Decimal, lowercase or uppercase Roman, lowercase or uppercase letters, or prefix only",
+      "Text prefix such as A-",
+      "Any start value",
+      "Continue numbering across separate ranges",
+      "Option to keep or remove existing labels",
+      "The PDF is processed in the browser"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to add page labels to a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "rules",
+      "label": "Label rules"
+    },
+    {
+      "id": "prefix",
+      "label": "Prefixes and start values"
+    },
+    {
+      "id": "continue",
+      "label": "Separate ranges"
+    },
+    {
+      "id": "existing",
+      "label": "Existing labels"
+    },
+    {
+      "id": "visible",
+      "label": "Labels are not printed numbers"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works, and the first run"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "page-numbers",
+      "icon": "hash",
+      "name": "Page Numbers",
+      "why": "Print visible numbers on pages."
+    },
+    {
+      "slug": "bookmark",
+      "icon": "book",
+      "name": "Edit Bookmarks",
+      "why": "Add or change bookmarks."
+    },
+    {
+      "slug": "table-of-contents",
+      "icon": "file",
+      "name": "Table of Contents",
+      "why": "Make a contents page from bookmarks."
+    },
+    {
+      "slug": "unlock-pdf",
+      "icon": "lock",
+      "name": "Unlock PDF",
+      "why": "Remove a password first."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "reverse-pages",
+  "mainQuery": "reverse pdf page order",
+  "title": "Reverse PDF Page Order: Flip Pages, Free Online",
+  "description": "Reverse PDF page order in your browser: the last page becomes the first. Works on several files at once. Free, no account, nothing is uploaded.",
+  "h1": "Reverse Pages",
+  "crumb": "Reverse Pages",
+  "promise": "Reverse PDF page order: the last page becomes page 1, and so on, for one file or several at once. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Last page becomes first",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Reverse Pages",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Reverses the order of all pages",
+      "Handles several PDFs at once",
+      "Pages keep their size, rotation and annotations",
+      "One file downloads as a PDF, several as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to reverse the page order of a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "when",
+      "label": "When you need it"
+    },
+    {
+      "id": "what-changes",
+      "label": "What changes and what does not"
+    },
+    {
+      "id": "several",
+      "label": "Several files at once"
+    },
+    {
+      "id": "partial",
+      "label": "Only some pages"
+    },
+    {
+      "id": "passwords",
+      "label": "Password-protected files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "organize-pdf",
+      "icon": "edit",
+      "name": "Organize PDF",
+      "why": "Drag pages into any order."
+    },
+    {
+      "slug": "duplex-collate",
+      "icon": "merge",
+      "name": "Duplex Collate",
+      "why": "Interleave fronts and backs from one scan."
+    },
+    {
+      "slug": "alternate-merge",
+      "icon": "merge",
+      "name": "Alternate Merge",
+      "why": "Interleave pages of two PDFs."
+    },
+    {
+      "slug": "rotate-pdf",
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "why": "Turn pages the right way up."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "n-up-pdf",
+  "mainQuery": "print multiple pages on one sheet",
+  "title": "N-Up PDF: Print Multiple Pages on One Sheet, Free",
+  "description": "Print multiple pages on one sheet: put 2, 4, 9 or 16 PDF pages on each page, with margins and borders. Free, no account, nothing is uploaded.",
+  "h1": "N-Up PDF",
+  "crumb": "N-Up PDF",
+  "promise": "Print multiple pages on one sheet: make a PDF with 2, 4, 9 or 16 of your pages on each sheet, ready to print. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "2, 4, 9 or 16 per sheet",
+    "Margins and borders"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "N-Up PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Places 2, 4, 9 or 16 pages on every sheet",
+      "Letter, A4, Legal or A3 output sheets",
+      "Portrait, landscape or automatic orientation",
+      "Optional margins and gaps",
+      "Optional border around each page, in a color you pick",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to put multiple pages on one sheet"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "layouts",
+      "label": "Pages per sheet"
+    },
+    {
+      "id": "sheet",
+      "label": "Sheet size and orientation"
+    },
+    {
+      "id": "margins",
+      "label": "Margins and borders"
+    },
+    {
+      "id": "fit",
+      "label": "No stretching, no cropping"
+    },
+    {
+      "id": "slides",
+      "label": "Handouts from slides"
+    },
+    {
+      "id": "booklet",
+      "label": "N-up is not a booklet"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-booklet",
+      "icon": "book",
+      "name": "PDF Booklet",
+      "why": "Pages ordered to fold into a booklet."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Make all pages one size first."
+    },
+    {
+      "slug": "powerpoint-to-pdf",
+      "icon": "file",
+      "name": "PowerPoint to PDF",
+      "why": "Turn slides into a PDF."
+    },
+    {
+      "slug": "page-numbers",
+      "icon": "hash",
+      "name": "Page Numbers",
+      "why": "Number the pages before printing."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

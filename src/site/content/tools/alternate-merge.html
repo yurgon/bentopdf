@@ -1,0 +1,248 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to interleave the pages of PDFs</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDFs</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add two or more PDFs</h3>
+      </div>
+      <p>For a double-sided scan, add the fronts first and the backs second.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">1. fronts.pdf</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">2. backs.pdf</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Keep page labels: off</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Set the order</h3>
+      </div>
+      <p>Drag the files into the order the pages should alternate in.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Mix and save</h3>
+      </div>
+      <p>Press Mix Pages. The result downloads as alternated-mixed.pdf.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: fronts and backs in separate files"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">fronts.pdf: F1 F2 F3</text>
+        <text class="f-s" x="30" y="48">backs.pdf: B1 B2 B3</text>
+        <text class="f-s" x="30" y="66">Two separate files</text>
+        <text class="f-s" x="160" y="50">Order is</text>
+        <text class="f-s" x="160" y="66">not usable</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: one file with pages alternating"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">F1 B1 F2 B2</text>
+        <text class="f-s" x="30" y="48">F3 B3</text>
+        <text class="f-s" x="30" y="66">alternated-mixed.pdf</text>
+        <text class="f-s" x="160" y="50">One file in</text>
+        <text class="f-s" x="160" y="66">reading order</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Interleave pages when you have two or more PDFs and want their pages woven
+      together instead of placed one after the other. The classic case is a
+      double-sided document scanned on a single-sided scanner as two files,
+      fronts and backs. The pages are mixed in your browser; the files are not
+      uploaded to our servers.
+    </p>
+
+    <h2 id="how-mixing-works">How the pages are mixed</h2>
+    <p>
+      A normal merge appends whole files. Alternate merge takes page 1 of each
+      file in turn, then page 2 of each, and so on. With three files the order
+      is A1, B1, C1, A2, B2, C2. The order follows the file list, which you can
+      change by dragging the grip handles. If you only need files back to back,
+      use <a href="/merge-pdf">Merge PDF</a>.
+    </p>
+
+    <h2 id="uneven">Files of different length</h2>
+    <p>
+      Interleaving continues until the shortest file runs out. The remaining
+      pages of the longer files are added at the end, in order. No page is
+      dropped.
+    </p>
+
+    <h2 id="duplex">Fixing a double-sided scan</h2>
+    <p>
+      Add the fronts PDF first and the backs PDF second. The result runs front
+      1, back 1, front 2, back 2. If the backs were scanned from the last page
+      to the first, flip that file with
+      <a href="/reverse-pages">Reverse Pages</a> before mixing. If fronts and
+      backs are in one file, use
+      <a href="/duplex-collate">Duplex Collate</a> instead.
+    </p>
+
+    <h2 id="labels">Bookmarks and page labels</h2>
+    <p>
+      Bookmarks from each source file are carried into the mixed PDF. Page
+      labels are reset to a plain 1 to N sequence by default. Turn on Keep
+      original page labels from each file to preserve each file own labels; that
+      can produce duplicates, such as two pages both labeled 1.
+    </p>
+
+    <h2 id="how-it-works">How it works, and the first run</h2>
+    <p>
+      The pages are mixed by the CoherentPDF engine running in a background
+      worker of your browser. The engine itself is loaded from a public CDN the
+      first time you use the tool. Your PDFs are not sent anywhere. The result
+      is saved as alternated-mixed.pdf. If a file is password-protected, you are
+      asked for its password, and the output is not encrypted.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: double-sided scans in two files, and combining odd and even
+      pages scanned separately.
+    </p>
+    <ul>
+      <li><strong>At least two files</strong> are needed.</li>
+      <li>
+        <strong>The mixing engine</strong> loads from a CDN the first time, so
+        you need a connection once.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I interleave the pages of two PDFs?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add both files, drag them into order, press Mix Pages and save
+        alternated-mixed.pdf.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How is this different from Merge PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Merge PDF puts files one after another. This tool alternates their
+        pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I merge front and back scans?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the fronts file first and the backs file second. If the backs run
+        last page first, reverse that file before mixing.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if the files have different page counts?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Interleaving goes on until the shorter file ends. The rest of the longer
+        file follows in order.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I mix more than two PDFs?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, two or more. The order follows the file list.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are bookmarks and page labels kept?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Bookmarks are carried over. Page labels are reset to 1 to N unless you
+        turn on the option to keep them.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it work on password-protected PDFs?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        You enter the password and the output is not encrypted. Use Protect PDF
+        to add a password again.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my PDFs uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The pages are mixed in your browser. Only the small mixing engine is
+        downloaded the first time.
+      </div>
+    </details>
+  </div>
+</section>

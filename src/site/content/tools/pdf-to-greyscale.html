@@ -1,0 +1,277 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert a PDF to grayscale</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>One PDF at a time. It stays on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Page 1 of 12</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Page 2 of 12</text>
+          <rect class="f-accent" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Turning pages gray</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert</h3>
+      </div>
+      <p>
+        Each page is drawn, turned into shades of gray and put into a new PDF.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the gray PDF</h3>
+      </div>
+      <p>It downloads under the same file name as the original.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg viewBox="0 0 300 120" role="img" aria-label="Before: a color PDF">
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">flyer.pdf</text>
+        <text class="f-s" x="30" y="48">Full color</text>
+        <text class="f-s" x="30" y="66">Uses color ink</text>
+        <text class="f-s" x="160" y="50">when printed</text>
+        <text class="f-s" x="160" y="66">Page 1 of 4</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same PDF in grayscale"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">flyer.pdf</text>
+        <text class="f-s" x="30" y="48">Shades of gray</text>
+        <text class="f-s" x="30" y="66">Prints with</text>
+        <text class="f-s" x="160" y="50">black ink only</text>
+        <text class="f-s" x="160" y="66">Same pages</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What changes
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Part of the PDF</th>
+          <th scope="col">In the result</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Colors</td>
+          <td>Shades of gray</td>
+          <td>Weighted by how bright each color looks</td>
+        </tr>
+        <tr>
+          <td>Text</td>
+          <td>Becomes a picture</td>
+          <td>Not selectable or searchable</td>
+        </tr>
+        <tr>
+          <td>Page size</td>
+          <td>Twice the original in points</td>
+          <td>Printing scales it to fit the paper</td>
+        </tr>
+        <tr>
+          <td>Image quality</td>
+          <td>JPEG at 90%</td>
+          <td>Slight loss on photos</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Converting a PDF to grayscale removes all color and leaves shades of gray.
+      It is used to print color documents with black ink only, to save color
+      toner, and to make forms and scans look the same on every printer. This
+      page does it in your browser, so the file is never uploaded.
+    </p>
+
+    <h2 id="how">How the grays are made</h2>
+    <p>
+      Each page is drawn on a canvas and every pixel is replaced by one gray
+      value, computed from its red, green and blue parts with the usual luma
+      weights: green counts most, blue least, because that is how bright colors
+      look to the eye. This is not a black and white threshold. Light colors
+      become light gray and dark colors dark gray, so photos and charts keep
+      their detail.
+    </p>
+
+    <h2 id="text">Text becomes a picture</h2>
+    <p>
+      The result is a new PDF made of one gray image per page, saved as JPEG at
+      90 percent quality. That means the text is no longer selectable or
+      searchable and the file can be larger or smaller than the original. If you
+      need searchable text again, run the result through
+      <a href="/ocr-pdf">PDF OCR</a>. If only the file size matters, try
+      <a href="/compress-pdf">Compress PDF</a>.
+    </p>
+
+    <h2 id="size">Page size and name</h2>
+    <p>
+      Pages are drawn at twice their original size so that text stays sharp, so
+      a Letter page becomes 1224 by 1584 points in the new file. Printers scale
+      pages to fit the paper, so you will not see a difference when printing.
+      The file keeps its original name, so rename it if you want to keep both
+      versions.
+    </p>
+
+    <h2 id="options">More control</h2>
+    <p>
+      This tool has no settings. If you want to choose the resolution and the
+      image format, <a href="/rasterize-pdf">Rasterize PDF</a> has a grayscale
+      option with 72 to 600 dpi, PNG or JPEG.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws each page with the PDF viewer engine, changes the
+      pixels to gray and a PDF library on your device builds the new file.
+      Nothing is uploaded. If the PDF is password protected you are asked for
+      the password first.
+    </p>
+
+    <h2 id="uses">What people use it for, and when it will not work</h2>
+    <p>
+      Printing color handouts, statements and forms in black and white, saving
+      ink, or getting consistent output from a scanner or copier.
+    </p>
+    <ul>
+      <li>
+        <strong>Not pure black and white.</strong> The result keeps gray shades.
+        Scanned text pages may look a little soft.
+      </li>
+      <li>
+        <strong>Large PDFs</strong> take time because every page is redrawn.
+      </li>
+      <li><strong>Vector graphics</strong> are turned into pictures too.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert a PDF to grayscale?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add the PDF, press Convert and save the gray PDF that downloads.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is PDF to grayscale free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is the result black and white or gray?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Gray. Every color becomes a shade of gray by its brightness; it is not
+        reduced to pure black and white.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the text still be searchable?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Pages become pictures. Run the result through PDF OCR if you need
+        searchable text.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it change the page size?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Pages are drawn at twice their size in points, which does not matter for
+        printing because printers scale to fit.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I choose the resolution?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Not here. Rasterize PDF has a grayscale option with 72 to 600 dpi.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it keep the original file name?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Rename the download if you want to keep both files.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is converted in your browser and never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

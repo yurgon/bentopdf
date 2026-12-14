@@ -1,0 +1,94 @@
+{
+  "slug": "table-of-contents",
+  "mainQuery": "pdf table of contents",
+  "title": "PDF Table of Contents: Make a Contents Page, Free",
+  "description": "Make a PDF table of contents page from your bookmarks: clickable entries, page numbers, your font and size. Free, no account, nothing is uploaded.",
+  "h1": "Table of Contents",
+  "crumb": "Table of Contents",
+  "promise": "Make a PDF table of contents page from the bookmarks in your file, with clickable entries and page numbers. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Built from bookmarks", "Clickable entries"],
+  "workArea": "legacy",
+  "app": {
+    "name": "Table of Contents",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Creates a contents page from the bookmark outline",
+      "Clickable entries with page numbers",
+      "Nested bookmarks are indented",
+      "Your own title",
+      "Twelve standard fonts, 10 to 72 points",
+      "Optional bookmark for the contents page itself",
+      "Runs in the browser, your PDF is not uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to add a table of contents to a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "from-bookmarks",
+      "label": "Built from bookmarks"
+    },
+    {
+      "id": "links",
+      "label": "Clickable entries"
+    },
+    {
+      "id": "fonts",
+      "label": "Title, fonts and sizes"
+    },
+    {
+      "id": "numbers",
+      "label": "Page numbers after insertion"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works, and the first run"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "bookmark",
+      "icon": "book",
+      "name": "Edit Bookmarks",
+      "why": "Create the bookmarks first."
+    },
+    {
+      "slug": "page-numbers",
+      "icon": "hash",
+      "name": "Page Numbers",
+      "why": "Print numbers on pages."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine files, then add contents."
+    },
+    {
+      "slug": "add-page-labels",
+      "icon": "file",
+      "name": "Add Page Labels",
+      "why": "Roman numerals in the viewer."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

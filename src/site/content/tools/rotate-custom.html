@@ -1,0 +1,247 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to rotate a PDF by any angle</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>Choose one file. Thumbnails of the pages appear.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-page" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Angle: 0</text>
+          <rect class="f-accent" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Angle: 1.5 (tilted scan)</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Angle: 0</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Type an angle for a page</h3>
+      </div>
+      <p>
+        Any value from -360 to 360 in the box under a page. The thumbnail turns
+        to match. Or enter one angle in Batch Rotation and press Apply to All.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Apply and save</h3>
+      </div>
+      <p>Press Apply Rotations. The PDF downloads under its original name.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg viewBox="0 0 300 120" role="img" aria-label="Before: a tilted page">
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Scan, tilted</text>
+        <text class="f-s" x="30" y="48">about 2 degrees</text>
+        <text class="f-s" x="30" y="66">Lines slope</text>
+        <text class="f-s" x="160" y="50">Hard to read</text>
+        <text class="f-s" x="160" y="66">and to print</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the page straightened"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Angle: -2</text>
+        <text class="f-s" x="30" y="48">Lines level</text>
+        <text class="f-s" x="30" y="66">Text selectable</text>
+        <text class="f-s" x="160" y="50">Page is a bit</text>
+        <text class="f-s" x="160" y="66">larger</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Rotate PDF pages by any angle when a scan came out slightly crooked, or
+      when a page needs a turn that is not a multiple of 90. Type the angle,
+      watch the thumbnail, and save. It runs in your browser, so the file is
+      never uploaded. For plain 90 degree turns,
+      <a href="/rotate-pdf">Rotate PDF</a> is quicker.
+    </p>
+
+    <h2 id="angles">Any angle, one page or all</h2>
+    <p>
+      Every page has its own angle field that accepts values from -360 to 360 in
+      steps of 0.1. The minus and plus buttons next to it nudge the angle by one
+      degree. To turn the whole document the same amount, type the angle in the
+      Batch Rotation box and press Apply to All. That overwrites every page, so
+      make per-page changes after it. Pages left at 0 are copied unchanged.
+    </p>
+
+    <h2 id="straighten">Straightening a crooked scan</h2>
+    <p>
+      Enter a small correction such as 1.5 or -2 and watch the thumbnail until
+      the text lines look level. If the preview turns the wrong way, use the
+      opposite sign. Check the saved file once as well. If a whole scanned
+      document is skewed by different amounts on each page,
+      <a href="/deskew-pdf">Deskew PDF</a> finds and corrects the angle on every
+      page automatically.
+    </p>
+
+    <h2 id="size">What happens to the page size</h2>
+    <p>
+      For 90, 180 and 270 degrees the rotation is stored as a page attribute and
+      the page simply turns. For any other angle the content is drawn on a new
+      page sized to the rotated bounding box, so the page becomes a little
+      larger and the corners around the content stay blank.
+    </p>
+
+    <h2 id="text">Text stays text</h2>
+    <p>
+      The page is embedded as vector content and drawn at the new angle, so text
+      stays sharp, selectable and searchable. Links, form fields and comments on
+      pages turned by an angle that is not a multiple of 90 are not carried
+      over.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser draws a thumbnail of each page and a PDF library on your
+      device rebuilds the file with the angles applied. The result is saved
+      straight from the page.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: straightening scans and photos of documents, and turning a
+      page by 45 or another odd angle.
+    </p>
+    <ul>
+      <li>
+        <strong>Odd angles enlarge the page</strong> and leave blank corners;
+        use <a href="/crop-pdf">Crop PDF</a> to trim them.
+      </li>
+      <li>
+        <strong>No automatic detection</strong>: you set each angle by eye.
+      </li>
+      <li>
+        <strong>Links and forms</strong> on pages turned by an odd angle are not
+        kept.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        Can I rotate a PDF page by an angle other than 90 degrees?<svg
+          class="i"
+        >
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, that is what this tool is for. Type any angle from -360 to 360, in
+        steps of 0.1 degree.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I straighten a slightly crooked scan?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Type a small angle such as 1.5 or -2 for the page, watch the thumbnail
+        until the lines are level, and press Apply Rotations.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I rotate every page by the same angle?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Enter it in Batch Rotation and press Apply to All.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does the page size change?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        For 90, 180 and 270 degrees, no. For other angles the page grows to fit
+        the turned content and the corners are blank.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does the text turn into an image?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">No. Text stays sharp, selectable and searchable.</div>
+    </details>
+    <details>
+      <summary>
+        Can I rotate just one page?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes. Set the angle on that page and leave the rest at 0.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What do the minus and plus buttons do?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        They change that page angle by one degree. For finer control type the
+        value.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. Your browser does the work and the file never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

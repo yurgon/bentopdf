@@ -1,0 +1,291 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to add page labels to a PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your PDF</h3>
+      </div>
+      <p>Choose one file. The options appear below it.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-accent" x="8" y="14" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="27">Pages 1-4: Lowercase Roman</text>
+          <rect class="f-page" x="8" y="38" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="51">Pages 5-end: Decimal, start 1</text>
+          <rect class="f-page" x="8" y="62" width="144" height="18" rx="4" />
+          <text class="f-s" x="18" y="75">Remove old labels: on</text>
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Define the rules</h3>
+      </div>
+      <p>
+        Add a rule for each block of pages: page range, style, optional prefix
+        and start value.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add labels and save</h3>
+      </div>
+      <p>Press Add Page Labels. The PDF downloads under its original name.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: viewer shows plain page indexes"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Viewer shows 1 2 3 4</text>
+        <text class="f-s" x="30" y="48">Cover is page 1</text>
+        <text class="f-s" x="30" y="66">Preface is page 2</text>
+        <text class="f-s" x="160" y="50">Printed page 1</text>
+        <text class="f-s" x="160" y="66">is viewer page 9</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: viewer shows the labels you set"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">Viewer shows i ii iii</text>
+        <text class="f-s" x="30" y="48">then 1 2 3 ...</text>
+        <text class="f-s" x="30" y="66">Appendix: A-1 A-2</text>
+        <text class="f-s" x="160" y="50">Viewer numbers</text>
+        <text class="f-s" x="160" y="66">match the book</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Label styles
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Style</th>
+          <th scope="col">Looks like</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Decimal Arabic</td>
+          <td>1, 2, 3</td>
+        </tr>
+        <tr>
+          <td>Lowercase Roman</td>
+          <td>i, ii, iii</td>
+        </tr>
+        <tr>
+          <td>Uppercase Roman</td>
+          <td>I, II, III</td>
+        </tr>
+        <tr>
+          <td>Lowercase Letters</td>
+          <td>a, b, c</td>
+        </tr>
+        <tr>
+          <td>Uppercase Letters</td>
+          <td>A, B, C</td>
+        </tr>
+        <tr>
+          <td>No Label Prefix Only</td>
+          <td>only your prefix text</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      PDF page labels are the numbers a viewer shows in its page box, such as iv
+      for the fourth preface page or A-1 for the first appendix page. They are
+      separate from the physical page position. This page sets them with rules,
+      in your browser, so the file is not uploaded.
+    </p>
+
+    <h2 id="rules">Label rules</h2>
+    <p>
+      A rule covers a page range, with a style, an optional prefix and a start
+      value (1 by default). Leave Page Range empty for every page, or use forms
+      such as 1-4, 7, odd or 1-9,30-40. Ranges refer to physical positions in
+      the file, not to labels the PDF already shows. Add one rule per block, for
+      example Roman numerals for pages 1-4 and decimal numbers after.
+    </p>
+
+    <h2 id="prefix">Prefixes and start values</h2>
+    <p>
+      To label appendix pages A-1, A-2, A-3, add a rule for those pages, keep
+      Decimal Arabic and type A- as the prefix. Set the start value to 0 for
+      zero-based numbering, or to any number, such as 15 for a chapter taken
+      from a longer book.
+    </p>
+
+    <h2 id="continue">Separate ranges</h2>
+    <p>
+      When one rule covers pages that are not next to each other, such as
+      1-9,30-40, turn on continued numbering to keep counting across the gap.
+      With it off, each separate block starts again from the start value.
+    </p>
+
+    <h2 id="existing">Existing labels</h2>
+    <p>
+      Remove existing page labels is on by default, so old labels are cleared
+      first. Turn it off to relabel only some pages and keep the existing labels
+      on the rest.
+    </p>
+
+    <h2 id="visible">Labels are not printed numbers</h2>
+    <p>
+      Labels appear in a PDF reader page box, for example in Adobe Acrobat or
+      the Firefox viewer. They are not drawn on the page. To print visible
+      numbers use <a href="/page-numbers">Page Numbers</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works, and the first run</h2>
+    <p>
+      Labels are written by the CoherentPDF engine, which runs in your browser
+      and is loaded from a public CDN the first time you use the tool. Your PDF
+      is not sent anywhere. A password-protected PDF must be opened first with
+      <a href="/unlock-pdf">Unlock PDF</a>.
+    </p>
+
+    <h2 id="uses">Uses and limits</h2>
+    <p>
+      Typical uses: books and theses with Roman numeral front matter, appendices
+      labeled A-1, A-2, and chapters extracted from a longer book that keep
+      their original numbers.
+    </p>
+    <ul>
+      <li>
+        <strong>Labels are not printed on the page</strong>: they show in the
+        viewer page box, so use Page Numbers for visible numbers.
+      </li>
+      <li><strong>Password-protected files</strong> must be unlocked first.</li>
+      <li><strong>A second engine</strong> is downloaded the first time.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I add Roman numerals to the first pages of a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add a rule for those pages, choose Lowercase Roman or Uppercase Roman,
+        then add a second rule with Decimal Arabic for the rest.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I label appendix pages A-1, A-2, A-3?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Add a rule for the appendix pages, keep Decimal Arabic and type A- as
+        the prefix.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can numbering start at 0 or another number?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">Yes. Each rule has a Start Value, 1 by default.</div>
+    </details>
+    <details>
+      <summary>
+        What happens to the labels the PDF already has?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        They are removed by default. Untick the option to keep them on pages
+        your rules do not cover.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Which page ranges can I type?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Empty for all pages, or forms like 1-4, 7, odd, or 1-9,30-40, by
+        physical position.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I check that the labels worked?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Open the result in a reader that shows page labels and read the page box
+        in the toolbar.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I label a password-protected PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Not directly. Remove the password with Unlock PDF first.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my PDF uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is processed in your browser. Only the small labeling engine is
+        downloaded the first time.
+      </div>
+    </details>
+  </div>
+</section>

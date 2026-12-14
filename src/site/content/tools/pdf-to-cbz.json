@@ -1,0 +1,102 @@
+{
+  "slug": "pdf-to-cbz",
+  "mainQuery": "pdf to cbz",
+  "title": "PDF to CBZ: Make a Comic Book File from a PDF, Free",
+  "description": "Convert PDF to CBZ in your browser: every page becomes an image in a comic archive, with title, series and manga options. Free, nothing is uploaded.",
+  "h1": "PDF to CBZ",
+  "crumb": "PDF to CBZ",
+  "promise": "Convert PDF to CBZ: every page becomes an image in a comic book archive that comic readers open, with optional ComicInfo metadata. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "JPEG, PNG or WebP pages",
+    "Title, series and manga mode"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to CBZ",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts a PDF to a CBZ comic book archive",
+      "One image per page: JPEG, PNG or WebP",
+      "Image quality and scale settings",
+      "Optional grayscale pages",
+      "ComicInfo.xml metadata: title, series, author, year and more",
+      "Manga mode for right-to-left reading",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PDF to CBZ"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "pages",
+      "label": "One image per page"
+    },
+    {
+      "id": "quality",
+      "label": "Format, quality and scale"
+    },
+    {
+      "id": "grayscale",
+      "label": "Grayscale and manga mode"
+    },
+    {
+      "id": "metadata",
+      "label": "Title, series and other details"
+    },
+    {
+      "id": "cbr",
+      "label": "CBZ or CBR"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "cbz-to-pdf",
+      "icon": "book",
+      "name": "CBZ to PDF",
+      "why": "Go the other way, back to a PDF."
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "icon": "image",
+      "name": "PDF to JPG",
+      "why": "Get the pages as loose pictures."
+    },
+    {
+      "slug": "pdf-to-epub",
+      "icon": "book",
+      "name": "PDF to EPUB",
+      "why": "For books made mostly of text."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink the PDF before converting."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

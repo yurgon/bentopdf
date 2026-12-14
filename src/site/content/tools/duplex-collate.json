@@ -1,0 +1,101 @@
+{
+  "slug": "duplex-collate",
+  "mainQuery": "combine odd and even pages",
+  "title": "Combine Odd and Even Pages of a PDF Scan, Free",
+  "description": "Combine odd and even pages of a PDF: fronts first, backs after, in one file. Interleaves and reverses the backs. Free, nothing is uploaded.",
+  "h1": "Duplex Collate",
+  "crumb": "Duplex Collate",
+  "promise": "Combine odd and even pages of a double-sided scan: a PDF with all fronts, then all backs, becomes one file in reading order. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Fronts then backs, one file",
+    "Reverses the back block"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "Duplex Collate",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Interleaves the front block and the back block of one PDF",
+      "Choose where the fronts end, or detect the half",
+      "Reverse the back block or keep it as is",
+      "Warns about an odd or uneven page count",
+      "Optional ZIP with one PDF per original document",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to combine odd and even pages of a scan"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "split",
+      "label": "Setting the split point"
+    },
+    {
+      "id": "back-order",
+      "label": "Reversing the back block"
+    },
+    {
+      "id": "grouped",
+      "label": "Many short documents in one stack"
+    },
+    {
+      "id": "names",
+      "label": "File names"
+    },
+    {
+      "id": "separate",
+      "label": "Fronts and backs in two files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "alternate-merge",
+      "icon": "merge",
+      "name": "Alternate Merge",
+      "why": "Fronts and backs in two files."
+    },
+    {
+      "slug": "reverse-pages",
+      "icon": "rotate",
+      "name": "Reverse Pages",
+      "why": "Flip a file that runs backward."
+    },
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Cut a stack into documents."
+    },
+    {
+      "slug": "organize-pdf",
+      "icon": "edit",
+      "name": "Organize PDF",
+      "why": "Reorder pages by hand."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

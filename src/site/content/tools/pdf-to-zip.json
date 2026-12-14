@@ -1,0 +1,92 @@
+{
+  "slug": "pdf-to-zip",
+  "mainQuery": "zip a pdf",
+  "title": "Zip a PDF: Put PDF Files in a ZIP Archive, Free",
+  "description": "Zip a PDF in your browser: add one or many PDFs and download them in one ZIP archive. Free, no account, nothing is uploaded.",
+  "h1": "PDF to ZIP",
+  "crumb": "PDF to ZIP",
+  "promise": "Zip a PDF: add one or more PDF files and download them together in one ZIP archive. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "Any number of PDFs", "One ZIP to send"],
+  "workArea": "legacy",
+  "app": {
+    "name": "PDF to ZIP",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Packs one or more PDF files into a ZIP archive",
+      "Add files in several rounds before zipping",
+      "Files with the same name get a number",
+      "Archive saved as pdfs_archive.zip",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to zip a PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "zip",
+      "label": "Zip one PDF or many"
+    },
+    {
+      "id": "names",
+      "label": "File names inside the archive"
+    },
+    {
+      "id": "size",
+      "label": "Will the ZIP be smaller?"
+    },
+    {
+      "id": "alternatives",
+      "label": "ZIP or one merged PDF"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "What people use it for, and when it will not work"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "One PDF instead of a ZIP of many."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Make each file smaller first."
+    },
+    {
+      "slug": "compress-pdf-for-email",
+      "icon": "compress",
+      "name": "Compress PDF for Email",
+      "why": "Fit under an attachment limit."
+    },
+    {
+      "slug": "split-pdf",
+      "icon": "split",
+      "name": "Split PDF",
+      "why": "Cut a big PDF into smaller files."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}
