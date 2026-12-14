@@ -1,0 +1,315 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert BMP to PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">BMP</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your BMP images</h3>
+      </div>
+      <p>One or many .bmp files. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Check the order</h3>
+      </div>
+      <p>
+        Every image becomes one page, in the order of the list. Move or remove
+        files before you convert.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Convert and save</h3>
+      </div>
+      <p>
+        Press Convert to PDF. All images are saved in one PDF named
+        from_bmps.pdf.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: uncompressed BMP images"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">scan1.bmp</text>
+        <text class="f-s" x="30" y="48">scan2.bmp</text>
+        <text class="f-s" x="30" y="66">Large files</text>
+        <text class="f-s" x="160" y="50">Not for sending</text>
+        <text class="f-s" x="160" y="66">or printing</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same images as pages of one PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">from_bmps.pdf</text>
+        <text class="f-s" x="30" y="48">2 pages</text>
+        <text class="f-s" x="30" y="66">Much smaller</text>
+        <text class="f-s" x="160" y="50">One file to</text>
+        <text class="f-s" x="160" y="66">print or send</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What happens to the images
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Setting</th>
+          <th scope="col">Result</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Pixels and colors</td>
+          <td>Unchanged</td>
+          <td>Stored losslessly as PNG, no quality setting</td>
+        </tr>
+        <tr>
+          <td>Page size</td>
+          <td>Image size, one point per pixel</td>
+          <td>Use Fix Page Size for A4 or Letter</td>
+        </tr>
+        <tr>
+          <td>DPI in the file</td>
+          <td>Ignored</td>
+          <td>Only the pixel count decides</td>
+        </tr>
+        <tr>
+          <td>File size</td>
+          <td>Usually much smaller</td>
+          <td>BMP stores pixels uncompressed</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      BMP is the old Windows bitmap format. It stores every pixel uncompressed,
+      so BMP files are large and awkward to email, upload or print. Converting
+      BMP to PDF puts the images on pages in one smaller file that opens
+      anywhere. This page does it in your browser, so your images are never
+      uploaded.
+    </p>
+
+    <h2 id="pages">One page per image</h2>
+    <p>
+      Every BMP you add becomes its own page of a single PDF, in the order shown
+      in the list, and the whole set downloads as from_bmps.pdf. You can reorder
+      or remove images before converting. There is no option for one PDF per
+      image, so convert files separately if you need them split.
+    </p>
+
+    <h2 id="size">Page size</h2>
+    <p>
+      Each page matches the image's pixel size at one point per pixel, so a 2480
+      by 3508 pixel scan gives a page of about 34 by 49 inches rather than A4.
+      Viewers and printers scale it to fit. For standard A4 or Letter pages, run
+      the result through <a href="/fix-page-size">Fix Page Size</a>.
+    </p>
+
+    <p>
+      The resolution (DPI) stored in the BMP header is ignored, so two images
+      with the same pixel size always give identical pages.
+    </p>
+
+    <h2 id="quality">Quality and file size</h2>
+    <p>
+      Each image is redrawn and stored in the PDF as lossless PNG. Pixels and
+      colors stay exactly as they were and there is no quality setting. Because
+      BMP stores pixels uncompressed, the PDF is usually much smaller than the
+      BMP files. For a still smaller file, use
+      <a href="/compress-pdf">Compress PDF</a>.
+    </p>
+
+    <h2 id="invalid">If a file is reported as invalid</h2>
+    <p>
+      Images are decoded by your browser, which handles standard Windows
+      bitmaps. Unusual variants, such as OS/2 headers or rare compression modes,
+      can fail. Re-save the file as a standard 24-bit BMP or as PNG in any image
+      editor and try again.
+    </p>
+
+    <h2 id="mixed">Mixing formats</h2>
+    <p>
+      This page accepts only .bmp files and skips anything else you add. To
+      combine BMP with JPG, PNG and other formats in one PDF, use
+      <a href="/image-to-pdf">Images to PDF</a>.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser decodes each BMP and a PDF library on your device writes the
+      images into a new PDF. Scanner and medical imaging exports never leave
+      your computer.
+    </p>
+
+    <h2 id="uses">What people use it for, and the limits</h2>
+    <p>
+      Scanner output, old screenshots and Windows graphics saved as BMP that you
+      need as a document: handouts, attachments, print sheets, archives.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Flatten transparency.</strong> BMP images rarely have it, but if
+        yours does, check the result.
+      </li>
+      <li><strong>Reorder</strong> pages by moving the files in the list.</li>
+      <li>
+        <strong>Large scans.</strong> Many big bitmaps make a long PDF; shrink
+        it with <a href="/compress-pdf">Compress PDF</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert BMP to PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the BMP images, press Convert to PDF and save from_bmps.pdf.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is BMP to PDF free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on the number of images.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I combine several BMP files into one PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. Every BMP becomes one page of a single PDF, in the order of the
+        list.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why is the PDF smaller than my BMP files?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        BMP stores pixels uncompressed. The PDF stores them as lossless PNG,
+        which is usually much smaller with no change to the pixels.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is any quality lost?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The pixels are stored losslessly and there is no quality setting.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What page size does the PDF get?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The image size at one point per pixel. Fix Page Size gives A4 or Letter
+        pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does the DPI setting of the BMP matter?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. The DPI in the file header is ignored. Only the pixel count sets the
+        page size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why does it say a file is invalid?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Your browser could not decode it, which can happen with unusual BMP
+        variants. Re-save it as a standard BMP or PNG.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I mix BMP with JPG or PNG?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">Not here. Use Images to PDF for several formats.</div>
+    </details>
+    <details>
+      <summary>
+        Are my images uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. They are converted in your browser and never leave your device.
+      </div>
+    </details>
+  </div>
+</section>

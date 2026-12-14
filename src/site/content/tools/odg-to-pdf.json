@@ -1,0 +1,92 @@
+{
+  "slug": "odg-to-pdf",
+  "mainQuery": "odg to pdf",
+  "title": "ODG to PDF: Convert LibreOffice Draw Files, Free",
+  "description": "Convert ODG to PDF in your browser, no LibreOffice needed: shapes stay vector, text selectable, page size kept. Free, nothing is uploaded.",
+  "h1": "ODG to PDF",
+  "crumb": "ODG to PDF",
+  "promise": "Convert ODG to PDF without LibreOffice: add OpenDocument drawings and save PDFs with vector shapes and the original page size. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "No LibreOffice needed", "Stays vector"],
+  "workArea": "legacy",
+  "app": {
+    "name": "ODG to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts OpenDocument Graphics (.odg) drawings to PDF",
+      "Shapes, lines and text boxes stay vector",
+      "Original page size kept, including landscape and custom sizes",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert ODG to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "noinstall",
+      "label": "Without LibreOffice"
+    },
+    {
+      "id": "vector",
+      "label": "Vector quality"
+    },
+    {
+      "id": "fonts",
+      "label": "Fonts"
+    },
+    {
+      "id": "batch",
+      "label": "Several files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "odt-to-pdf",
+      "icon": "file",
+      "name": "ODT to PDF",
+      "why": "For OpenDocument text."
+    },
+    {
+      "slug": "odp-to-pdf",
+      "icon": "file",
+      "name": "ODP to PDF",
+      "why": "For OpenDocument slides."
+    },
+    {
+      "slug": "svg-to-pdf",
+      "icon": "image",
+      "name": "SVG to PDF",
+      "why": "For other vector drawings."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine several drawings."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

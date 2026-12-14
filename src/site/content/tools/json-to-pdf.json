@@ -1,0 +1,96 @@
+{
+  "slug": "json-to-pdf",
+  "mainQuery": "json to pdf",
+  "title": "JSON to PDF: Rebuild a PDF From a PDF to JSON File",
+  "description": "Convert JSON to PDF in your browser: rebuilds PDFs from JSON made by the PDF to JSON tool. For other JSON, see the text option. Nothing is uploaded.",
+  "h1": "JSON to PDF",
+  "crumb": "JSON to PDF",
+  "promise": "Convert JSON to PDF: add JSON files made by the PDF to JSON tool and rebuild the PDFs. It does not format other JSON. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "For PDF to JSON files",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "JSON to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Rebuilds PDFs from JSON created by the PDF to JSON tool",
+      "Pages, text and images come back from the saved structure",
+      "Several files at once, saved as a ZIP",
+      "Edit the JSON first if you need to change the PDF",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert JSON to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "supported",
+      "label": "Which JSON is supported"
+    },
+    {
+      "id": "other-json",
+      "label": "Other JSON"
+    },
+    {
+      "id": "roundtrip",
+      "label": "Round trip"
+    },
+    {
+      "id": "output",
+      "label": "What you download"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-json",
+      "icon": "file",
+      "name": "PDF to JSON",
+      "why": "Makes the JSON this tool reads."
+    },
+    {
+      "slug": "txt-to-pdf",
+      "icon": "type",
+      "name": "Text to PDF",
+      "why": "Put any JSON on pages as text."
+    },
+    {
+      "slug": "csv-to-pdf",
+      "icon": "file",
+      "name": "CSV to PDF",
+      "why": "For tables from spreadsheets."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine the rebuilt PDFs."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Runs in your browser, nothing is uploaded"
+}

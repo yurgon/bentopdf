@@ -1,0 +1,320 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert XML to PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">XML</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your XML files</h3>
+      </div>
+      <p>One or many .xml files. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert to PDF</h3>
+      </div>
+      <p>
+        The tool reads the XML structure and lays it out as tables on landscape
+        A4 pages.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the PDF</h3>
+      </div>
+      <p>
+        One file downloads as a PDF with the same name; several come as
+        xml-to-pdf.zip.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: an XML data file"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">orders.xml</text>
+        <text class="f-s" x="30" y="48">Tags and nesting</text>
+        <text class="f-s" x="30" y="66">Hard to read</text>
+        <text class="f-s" x="160" y="50">Made for programs,</text>
+        <text class="f-s" x="160" y="66">not for people</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same data as a PDF table"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">orders.pdf</text>
+        <text class="f-s" x="30" y="48">Title and table</text>
+        <text class="f-s" x="30" y="66">Column per field</text>
+        <text class="f-s" x="160" y="50">Easy to read,</text>
+        <text class="f-s" x="160" y="66">print or send</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        How the XML is laid out
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Your XML</th>
+          <th scope="col">In the PDF</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Repeated records under one parent</td>
+          <td>A table</td>
+          <td>One column per child element</td>
+        </tr>
+        <tr>
+          <td>Several groups of records</td>
+          <td>One table per group</td>
+          <td>Each with a heading</td>
+        </tr>
+        <tr>
+          <td>A single record</td>
+          <td>Property and Value table</td>
+          <td>Attributes are listed after the values</td>
+        </tr>
+        <tr>
+          <td>Stylesheets and DOCTYPE</td>
+          <td>Removed</td>
+          <td>The layout comes from the data only</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      XML is a data format made for programs, not for reading. Exports from
+      databases, invoice systems, product feeds and sitemaps are full of tags.
+      Converting XML to PDF turns the records into a table you can read, print
+      or send. This page does it in your browser, so the data is never uploaded.
+    </p>
+
+    <h2 id="layout">How the PDF is laid out</h2>
+    <p>
+      The tool parses the XML and groups repeating sibling elements by tag name.
+      Each group becomes a table with one column per child element, using the
+      element names as column headings. If there are several groups, each table
+      gets a heading. The pages are landscape A4 and the root element's name is
+      the title.
+    </p>
+
+    <p>
+      If the root has no repeating children, you get a two-column Property and
+      Value table instead.
+    </p>
+
+    <h2 id="best">Which XML works best</h2>
+    <p>
+      Data-style XML: records with the same set of child elements repeated under
+      one parent, such as database exports, invoice lines, product feeds, RSS
+      feeds and sitemaps.
+    </p>
+
+    <p>
+      Deeply nested or document-style XML is flattened: nested values are joined
+      into one cell and lose their hierarchy. For a document that must keep its
+      structure, open it in a program that understands its format.
+    </p>
+
+    <h2 id="attributes">Attributes, stylesheets and fonts</h2>
+    <ul>
+      <li>
+        <strong>Attributes.</strong> In the table view only child elements
+        become columns, so attributes on the repeated records are not shown. In
+        the Property and Value view they are listed after the child values.
+      </li>
+      <li>
+        <strong>Stylesheets.</strong> XSLT and CSS instructions and DOCTYPE
+        declarations are removed before parsing. The layout comes from the data
+        alone. For a styled rendering, open the XML in a browser that applies
+        the stylesheet and print it to PDF.
+      </li>
+      <li>
+        <strong>Fonts.</strong> The PDF uses the standard Helvetica font, which
+        covers Latin text. Cyrillic, Chinese, Arabic and other scripts may show
+        up as wrong or missing characters.
+      </li>
+    </ul>
+
+    <h2 id="errors">If you see an Invalid XML error</h2>
+    <p>
+      The file is not well-formed. Typical causes are an unclosed tag, a missing
+      root element, an unescaped &amp; or &lt; character, or a wrong encoding.
+      The message includes the parser's reason, so you can fix the file in a
+      text editor and try again.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A JavaScript XML parser reads the file and a PDF library writes the
+      tables, both inside your browser. Invoices, transaction logs and other
+      sensitive data never leave your device. Several files convert in one batch
+      and download as xml-to-pdf.zip, one PDF per file.
+    </p>
+
+    <h2 id="uses">What people use it for, and the limits</h2>
+    <p>
+      Checking an export before it goes into another system, giving a customer a
+      readable copy of a data file, archiving a feed as a document.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Plain text instead.</strong> For a PDF of the raw markup, copy
+        it into <a href="/txt-to-pdf">Text to PDF</a>.
+      </li>
+      <li>
+        <strong>Spreadsheet data.</strong> For a CSV file, use
+        <a href="/csv-to-pdf">CSV to PDF</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert XML to PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the .xml file, press Convert to PDF and save the result. Records
+        appear as a table.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is XML to PDF free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on the number of files.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How does the tool decide what the PDF looks like?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        It groups repeating elements by tag name and draws each group as a table
+        with one column per child element. Without repeating elements you get a
+        Property and Value table.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What kind of XML works best?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Data-style XML with repeated records, such as exports, invoice lines,
+        product feeds, RSS and sitemaps. Nested document-style XML is flattened.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Why do I get an Invalid XML error?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The file is not well-formed: for example an unclosed tag, no root
+        element, an unescaped &amp; or a wrong encoding. The message names the
+        reason.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are XML attributes included?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Partly. In the table view only child elements become columns. In the
+        Property and Value view attributes are listed after the values.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does it apply my XSLT stylesheet?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. Stylesheet instructions are removed and the layout comes from the
+        data. Open the file in a browser that applies the stylesheet and print
+        it to PDF if you need that look.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will non-Latin text show correctly?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Not reliably. The PDF uses the standard Helvetica font, which covers
+        Latin characters.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is my XML file uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. It is parsed and the PDF is written in your browser, so your data
+        never leaves your device.
+      </div>
+    </details>
+  </div>
+</section>

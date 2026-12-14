@@ -1,0 +1,92 @@
+{
+  "slug": "psd-to-pdf",
+  "mainQuery": "psd to pdf",
+  "title": "PSD to PDF: Convert Photoshop Files to PDF, Free",
+  "description": "Convert PSD to PDF in your browser, no Photoshop needed: full resolution, several files into one PDF. Free, no account, nothing is uploaded.",
+  "h1": "PSD to PDF",
+  "crumb": "PSD to PDF",
+  "promise": "Convert PSD to PDF without Photoshop: add Photoshop files and save the flattened image as PDF pages at full resolution. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "No Photoshop needed", "Full resolution"],
+  "workArea": "legacy",
+  "app": {
+    "name": "PSD to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts Adobe Photoshop (.psd) files to PDF",
+      "Uses the flattened composite stored in the file",
+      "Full pixel size, no downsampling",
+      "Several PSD files combined into one PDF, one page each",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PSD to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "flat",
+      "label": "Flattened result"
+    },
+    {
+      "id": "blank",
+      "label": "Blank or wrong page"
+    },
+    {
+      "id": "resolution",
+      "label": "Resolution and size"
+    },
+    {
+      "id": "batch",
+      "label": "Several files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "image-to-pdf",
+      "icon": "image",
+      "name": "Images to PDF",
+      "why": "For PNG, JPG and other images."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Set A4 or Letter pages."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a large proof."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine proofs into one file."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

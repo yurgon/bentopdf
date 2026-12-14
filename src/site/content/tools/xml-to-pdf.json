@@ -1,0 +1,96 @@
+{
+  "slug": "xml-to-pdf",
+  "mainQuery": "xml to pdf",
+  "title": "XML to PDF: Turn XML Data into a PDF Table, Free",
+  "description": "Convert XML to PDF in your browser: repeating records become a table with one column per field. Free, no account, nothing is uploaded.",
+  "h1": "XML to PDF",
+  "crumb": "XML to PDF",
+  "promise": "Convert XML to PDF: add an XML file and get a PDF with its records laid out as a readable table. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Records become a table",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "XML to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts XML data files to PDF",
+      "Repeating elements become tables, one column per field",
+      "Other XML becomes a Property and Value table",
+      "Landscape A4 pages, root element as the title",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert XML to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "layout",
+      "label": "How the PDF looks"
+    },
+    {
+      "id": "best",
+      "label": "What works best"
+    },
+    {
+      "id": "attributes",
+      "label": "Attributes and styles"
+    },
+    {
+      "id": "errors",
+      "label": "Invalid XML"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "csv-to-pdf",
+      "icon": "file",
+      "name": "CSV to PDF",
+      "why": "For comma separated tables."
+    },
+    {
+      "slug": "txt-to-pdf",
+      "icon": "type",
+      "name": "Text to PDF",
+      "why": "Put raw text or markup on pages."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine several results."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a long table."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

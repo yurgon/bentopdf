@@ -1,0 +1,96 @@
+{
+  "slug": "fb2-to-pdf",
+  "mainQuery": "fb2 to pdf",
+  "title": "FB2 to PDF: Convert FictionBook Ebooks to PDF, Free",
+  "description": "Convert FB2 to PDF in your browser: chapters, images and Cyrillic text kept, text stays selectable. Free, no account, nothing is uploaded.",
+  "h1": "FB2 to PDF",
+  "crumb": "FB2 to PDF",
+  "promise": "Convert FB2 to PDF: add FictionBook ebooks and save them as PDFs you can read or print anywhere. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Cyrillic text works",
+    "Several books at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "FB2 to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts FB2 (FictionBook) ebooks to PDF",
+      "Chapters, basic formatting and images carried over",
+      "Cyrillic and other Unicode text, selectable in the PDF",
+      "Several books at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert FB2 to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "kept",
+      "label": "What is kept"
+    },
+    {
+      "id": "cyrillic",
+      "label": "Cyrillic text"
+    },
+    {
+      "id": "layout",
+      "label": "Pages and layout"
+    },
+    {
+      "id": "zip",
+      "label": "Several books and ZIP files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "epub-to-pdf",
+      "icon": "book",
+      "name": "EPUB to PDF",
+      "why": "For EPUB ebooks."
+    },
+    {
+      "slug": "mobi-to-pdf",
+      "icon": "book",
+      "name": "MOBI to PDF",
+      "why": "For Kindle MOBI books."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Set A4 or Letter pages."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a book with many images."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

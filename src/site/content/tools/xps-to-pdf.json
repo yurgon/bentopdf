@@ -1,0 +1,92 @@
+{
+  "slug": "xps-to-pdf",
+  "mainQuery": "xps to pdf",
+  "title": "XPS to PDF: Convert XPS and OXPS Files, Free",
+  "description": "Convert XPS to PDF in your browser: text stays selectable, vectors and images are not resampled. OXPS works too. Free, nothing is uploaded.",
+  "h1": "XPS to PDF",
+  "crumb": "XPS to PDF",
+  "promise": "Convert XPS to PDF: add XPS or OXPS documents and save PDFs that open on any device, with real text and the original layout. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "XPS and OXPS", "Text stays selectable"],
+  "workArea": "legacy",
+  "app": {
+    "name": "XPS to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts XPS and OXPS documents to PDF",
+      "Text, fonts, vector graphics and images carried over",
+      "Several files at once, saved as a ZIP",
+      "No XPS Viewer or Windows needed",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert XPS to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "why",
+      "label": "Why convert"
+    },
+    {
+      "id": "oxps",
+      "label": "XPS and OXPS"
+    },
+    {
+      "id": "quality",
+      "label": "Quality and text"
+    },
+    {
+      "id": "batch",
+      "label": "Several files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join converted documents into one."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a large result."
+    },
+    {
+      "slug": "word-to-pdf",
+      "icon": "file",
+      "name": "Word to PDF",
+      "why": "For DOC and DOCX files."
+    },
+    {
+      "slug": "ocr-pdf",
+      "icon": "scan",
+      "name": "OCR PDF",
+      "why": "Make a scanned XPS searchable."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

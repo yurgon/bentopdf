@@ -1,0 +1,96 @@
+{
+  "slug": "wps-to-pdf",
+  "mainQuery": "wps to pdf",
+  "title": "WPS to PDF: Convert Microsoft Works Documents, Free",
+  "description": "Convert WPS to PDF in your browser: opens old Microsoft Works documents with text, formatting and images. Free, nothing is uploaded.",
+  "h1": "WPS to PDF",
+  "crumb": "WPS to PDF",
+  "promise": "Convert WPS to PDF: add old Microsoft Works documents and save PDFs that open on any computer. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "Microsoft Works files",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "WPS to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts Microsoft Works word processor (.wps) files to PDF",
+      "Text, basic formatting and images carried over",
+      "No Microsoft Works or Word needed",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert WPS to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "which",
+      "label": "Which WPS files"
+    },
+    {
+      "id": "kept",
+      "label": "Formatting"
+    },
+    {
+      "id": "first",
+      "label": "Why the first file is slower"
+    },
+    {
+      "id": "batch",
+      "label": "Several files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "word-to-pdf",
+      "icon": "file",
+      "name": "Word to PDF",
+      "why": "For DOC and DOCX, same engine."
+    },
+    {
+      "slug": "wpd-to-pdf",
+      "icon": "file",
+      "name": "WPD to PDF",
+      "why": "For WordPerfect documents."
+    },
+    {
+      "slug": "rtf-to-pdf",
+      "icon": "type",
+      "name": "RTF to PDF",
+      "why": "For rich text files."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine converted documents."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

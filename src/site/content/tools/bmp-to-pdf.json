@@ -1,0 +1,96 @@
+{
+  "slug": "bmp-to-pdf",
+  "mainQuery": "bmp to pdf",
+  "title": "BMP to PDF: Convert Bitmap Images to PDF, Free",
+  "description": "Convert BMP to PDF in your browser: several images become pages of one PDF, lossless and much smaller than the BMPs. Free, nothing is uploaded.",
+  "h1": "BMP to PDF",
+  "crumb": "BMP to PDF",
+  "promise": "Convert BMP to PDF: add one or more BMP images and save them as pages of one PDF, with no loss of quality. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "One page per image", "No quality loss"],
+  "workArea": "legacy",
+  "app": {
+    "name": "BMP to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts BMP images to PDF",
+      "Each image on its own page, in list order",
+      "Stored losslessly as PNG, so the PDF is smaller than the BMPs",
+      "Reorder or remove images before converting",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert BMP to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "pages",
+      "label": "One page per image"
+    },
+    {
+      "id": "size",
+      "label": "Page size"
+    },
+    {
+      "id": "quality",
+      "label": "Quality and file size"
+    },
+    {
+      "id": "invalid",
+      "label": "Invalid files"
+    },
+    {
+      "id": "mixed",
+      "label": "Mixing formats"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "image-to-pdf",
+      "icon": "image",
+      "name": "Images to PDF",
+      "why": "Mix BMP, JPG and PNG in one PDF."
+    },
+    {
+      "slug": "jpg-to-pdf",
+      "icon": "image",
+      "name": "JPG to PDF",
+      "why": "For photos in JPG."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Set A4 or Letter pages."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a large result."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

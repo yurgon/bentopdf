@@ -1,0 +1,321 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert CBZ to PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">CBZ</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your comic files</h3>
+      </div>
+      <p>Drop one or more .cbz or .cbr files. They stay on your device.</p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert to PDF</h3>
+      </div>
+      <p>
+        The archive is unpacked and every image becomes one page. CBR files take
+        a little longer because they need a converter that downloads on first
+        use.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the PDF</h3>
+      </div>
+      <p>
+        One comic downloads as a PDF with the same name. Several come together
+        as comic-converted.zip.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a comic as a CBZ archive"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">issue-01.cbz</text>
+        <text class="f-s" x="30" y="48">Archive of images</text>
+        <text class="f-s" x="30" y="66">Needs a comic reader</text>
+        <text class="f-s" x="160" y="50">Many devices and</text>
+        <text class="f-s" x="160" y="66">apps cannot open it</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="After: the same comic as a PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">issue-01.pdf</text>
+        <text class="f-s" x="30" y="48">One page per image</text>
+        <text class="f-s" x="30" y="66">Opens anywhere</text>
+        <text class="f-s" x="160" y="50">Read, print or</text>
+        <text class="f-s" x="160" y="66">send as one file</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        What happens to the pages
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">In the archive</th>
+          <th scope="col">In the PDF</th>
+          <th scope="col">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>JPEG and PNG pages</td>
+          <td>Copied as they are</td>
+          <td>No re-encoding, no quality loss</td>
+        </tr>
+        <tr>
+          <td>GIF, BMP, WebP, AVIF</td>
+          <td>Converted to PNG</td>
+          <td>Your browser decodes them first</td>
+        </tr>
+        <tr>
+          <td>Page order</td>
+          <td>By file name, natural order</td>
+          <td>page2 comes before page10</td>
+        </tr>
+        <tr>
+          <td>ComicInfo.xml and other non-images</td>
+          <td>Left out</td>
+          <td>Only images become pages</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      A CBZ file is a comic book: a ZIP archive of page images with a different
+      extension. Most phones, tablets and e-readers open PDF without any special
+      app, so converting CBZ to PDF is the simplest way to read, print or send a
+      comic. This page does it in your browser, so your collection is never
+      uploaded.
+    </p>
+
+    <h2 id="order">How the pages are ordered</h2>
+    <p>
+      The converter sorts the images by file name in natural order, so page2.jpg
+      comes before page10.jpg. Images in subfolders are included and sorted by
+      their full path. Files that are not images, such as ComicInfo.xml, are
+      ignored.
+    </p>
+
+    <p>
+      If your pages come out in the wrong order, the names inside the archive
+      are the cause. Rename them in an archive tool so they sort the way you
+      want and convert again.
+    </p>
+
+    <h2 id="quality">Image quality and formats</h2>
+    <p>
+      JPEG and PNG pages are copied into the PDF as they are, without
+      re-encoding. The artwork looks exactly like the original and the file
+      stays about the same size. The converter checks the image data itself, so
+      a PNG named .jpg still works.
+    </p>
+
+    <p>
+      Other formats (GIF, BMP, WebP, AVIF, TIFF, HEIC, JXL) are decoded by your
+      browser and saved as PNG first. That only works if your browser can
+      display the format, and TIFF, HEIC and JXL fail in some browsers.
+    </p>
+
+    <h2 id="size">Page size</h2>
+    <p>
+      Each page is sized to its image at one point per pixel, so a double-page
+      spread becomes a wide landscape page and single pages stay portrait. There
+      is no option to force one page size. For uniform pages, run the result
+      through <a href="/fix-page-size">Fix Page Size</a>.
+    </p>
+
+    <h2 id="cbr">CBR files and batches</h2>
+    <p>
+      .cbr archives (RAR-based comics) are accepted too and can be mixed with
+      .cbz files in one batch. CBR files go through a PDF engine that downloads
+      the first time it is needed, so they take a little longer than CBZ files,
+      which are unpacked directly in the browser.
+    </p>
+
+    <p>
+      Each archive becomes its own PDF named after the original file. Two or
+      more archives are bundled into comic-converted.zip.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      Your browser unzips the CBZ, a PDF library on your device writes a new
+      page for each image, and the PDF is saved to your downloads. Nothing is
+      sent to a server, so a private collection stays private. Only the engine
+      for CBR files is downloaded, once.
+    </p>
+
+    <h2 id="uses">What people use it for, and the limits</h2>
+    <p>
+      Reading comics on a device without a comic app, printing an issue, sending
+      a scan to a friend, or keeping a single file that any viewer opens.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Size limits.</strong> One archive can hold up to 2,000 images,
+        each up to 100 MB, and up to 500 MB of unpacked images in total. This
+        keeps the browser from running out of memory.
+      </li>
+      <li>
+        <strong>Smaller files.</strong> A comic of full-size scans can make a
+        big PDF. Shrink it with <a href="/compress-pdf">Compress PDF</a>.
+      </li>
+      <li>
+        <strong>The other direction.</strong> To turn a PDF back into comic
+        pages, use <a href="/pdf-to-cbz">PDF to CBZ</a>.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        How do I convert CBZ to PDF?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Add the .cbz file, press Convert to PDF and save the result. The pages
+        come out in file name order.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is CBZ to PDF free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on the number of files.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Does converting reduce the image quality?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. JPEG and PNG pages are copied into the PDF without re-encoding.
+        Other formats are saved as lossless PNG.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I convert CBR files as well?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes. .cbr archives are accepted, alone or mixed with .cbz files. They
+        need a converter that downloads the first time, so they take a little
+        longer.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What size are the pages?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Each page matches its image at one point per pixel. Use Fix Page Size
+        afterwards if you want every page the same size.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is there a limit on archive size?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Up to 2,000 images per archive, 100 MB per image and 500 MB of unpacked
+        images in total.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What if the pages are in the wrong order?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The order follows the file names inside the archive. Rename them so they
+        sort correctly and convert again.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What happens when I convert several comics at once?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Each archive becomes its own PDF. One file downloads directly; two or
+        more are saved together as comic-converted.zip.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Are my comic files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. The archives are unpacked and rebuilt as PDFs in your browser and
+        never leave your device.
+      </div>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,96 @@
+{
+  "slug": "pub-to-pdf",
+  "mainQuery": "pub to pdf",
+  "title": "PUB to PDF: Convert Publisher Files Without Publisher",
+  "description": "Convert PUB to PDF in your browser, no Microsoft Publisher needed: text stays selectable. Free, no account, nothing is uploaded.",
+  "h1": "PUB to PDF",
+  "crumb": "PUB to PDF",
+  "promise": "Convert PUB to PDF without Microsoft Publisher: add Publisher files and save PDFs you can open and print anywhere. Nothing is uploaded.",
+  "facts": [
+    "Nothing is uploaded",
+    "No Publisher needed",
+    "Several files at once"
+  ],
+  "workArea": "legacy",
+  "app": {
+    "name": "PUB to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts Microsoft Publisher (.pub) files to PDF",
+      "No Publisher or Microsoft software needed",
+      "Text stays selectable and searchable",
+      "Several files at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert PUB to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "noinstall",
+      "label": "Without Publisher"
+    },
+    {
+      "id": "layout",
+      "label": "Layout"
+    },
+    {
+      "id": "first",
+      "label": "Why the first file is slower"
+    },
+    {
+      "id": "batch",
+      "label": "Several files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "word-to-pdf",
+      "icon": "file",
+      "name": "Word to PDF",
+      "why": "Same engine, for DOC and DOCX."
+    },
+    {
+      "slug": "pdf-to-word",
+      "icon": "edit",
+      "name": "PDF to Word",
+      "why": "Get an editable copy."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Combine converted files."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink an image-heavy result."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}

@@ -1,0 +1,287 @@
+<section class="block" id="how-to" aria-labelledby="h-how">
+  <h2 id="h-how" class="block-title">How to convert JSON to PDF</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <rect class="f-zone" x="20" y="14" width="120" height="72" rx="8" />
+          <g transform="translate(65 22)">
+            <path class="f-page" d="M0 0h22l8 8v30H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">JSON</text>
+          </g>
+          <path class="f-stroke" d="M80 80V68M75 73l5-5 5 5" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Add your JSON files</h3>
+      </div>
+      <p>
+        One or many. They must come from the PDF to JSON tool. They stay on your
+        device.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Press Convert to PDF</h3>
+      </div>
+      <p>
+        A PDF engine in your browser rebuilds the document from the saved
+        structure.
+      </p>
+    </li>
+    <li class="step">
+      <div class="step-fig" aria-hidden="true">
+        <svg viewBox="0 0 160 100">
+          <g transform="translate(65 12)">
+            <path class="f-accent" d="M0 0h22l8 8v32H0z" />
+            <text class="f-t" x="15" y="30" text-anchor="middle">PDF</text>
+          </g>
+          <path class="f-stroke" d="M80 60v16M74 70l6 6 6-6M56 86h48" />
+        </svg>
+      </div>
+      <div class="step-head">
+        <span class="step-num"></span>
+        <h3>Save the ZIP</h3>
+      </div>
+      <p>
+        Every conversion downloads as jsons-to-pdf.zip, even for one file. Each
+        PDF has the name of its JSON file.
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="block" id="result-example" aria-labelledby="h-result">
+  <h2 id="h-result" class="block-title">What you get</h2>
+  <div class="before-after">
+    <figure class="ba-fig">
+      <svg
+        viewBox="0 0 300 120"
+        role="img"
+        aria-label="Before: a JSON file made from a PDF"
+      >
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.json</text>
+        <text class="f-s" x="30" y="48">Full PDF structure</text>
+        <text class="f-s" x="30" y="66">Not readable</text>
+        <text class="f-s" x="160" y="50">Made by the</text>
+        <text class="f-s" x="160" y="66">PDF to JSON tool</text>
+      </svg>
+      <figcaption>Before</figcaption>
+    </figure>
+    <figure class="ba-fig">
+      <svg viewBox="0 0 300 120" role="img" aria-label="After: the rebuilt PDF">
+        <rect class="f-page" x="20" y="8" width="120" height="104" rx="4" />
+        <text class="f-s" x="30" y="30">report.pdf</text>
+        <text class="f-s" x="30" y="48">Same pages</text>
+        <text class="f-s" x="30" y="66">Opens anywhere</text>
+        <text class="f-s" x="160" y="50">Inside</text>
+        <text class="f-s" x="160" y="66">jsons-to-pdf.zip</text>
+      </svg>
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap" style="margin-top: 24px">
+    <table class="table">
+      <caption class="visually-hidden">
+        Which JSON works
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Your JSON</th>
+          <th scope="col">This tool</th>
+          <th scope="col">What to do</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Made by the PDF to JSON tool</td>
+          <td>Works</td>
+          <td>Rebuilds the PDF</td>
+        </tr>
+        <tr>
+          <td>API response, database export, config file</td>
+          <td>Fails with an error</td>
+          <td>
+            Put it on pages as text with <a href="/txt-to-pdf">Text to PDF</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Edited PDF to JSON file</td>
+          <td>Works if still valid</td>
+          <td>A broken edit gives a conversion error</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block block-prose" id="article" aria-label="Guide">
+  <div class="prose">
+    <p class="lede">
+      Read this first: this page does not turn any JSON file into a readable
+      document. It rebuilds a PDF from a JSON file that was created by the PDF
+      to JSON tool, which stores the whole internal structure of a PDF. If you
+      have a JSON export from an API, a database or a config file and want it on
+      pages, the section below shows what to use instead. Everything runs in
+      your browser, so nothing is uploaded.
+    </p>
+
+    <h2 id="supported">Which JSON files work</h2>
+    <p>
+      Only JSON written by <a href="/pdf-to-json">PDF to JSON</a>. That file
+      holds the PDF's objects: the page tree, text, fonts, images and the
+      drawing instructions for each page. A JSON file from any other source does
+      not have that structure and fails with an error.
+    </p>
+
+    <h2 id="other-json">How to put other JSON on pages</h2>
+    <p>
+      To get ordinary JSON, such as API data or a settings file, into a PDF,
+      open <a href="/txt-to-pdf">Text to PDF</a>, paste or type the JSON into
+      the editor and create the PDF. It is laid out as plain text with the font
+      and page size you choose.
+    </p>
+
+    <p>
+      For XML data, <a href="/xml-to-pdf">XML to PDF</a> makes tables, and for
+      tabular data <a href="/csv-to-pdf">CSV to PDF</a> does the same.
+    </p>
+
+    <h2 id="roundtrip">Converting back and editing the JSON</h2>
+    <p>
+      Converting the JSON back reproduces the pages, text and images of the
+      source PDF, which is also a quick way to check that an export captured
+      everything. You can edit the JSON before converting, for example metadata
+      or text objects, as long as the structure stays valid. A malformed edit
+      gives a conversion error.
+    </p>
+
+    <h2 id="output">What you download</h2>
+    <p>
+      Every conversion is saved as jsons-to-pdf.zip, even for a single file.
+      Inside, each PDF takes the name of its JSON file, so report.json becomes
+      report.pdf.
+    </p>
+
+    <h2 id="how-it-works">How it works</h2>
+    <p>
+      A Web Worker in your browser runs CoherentPDF (cpdf) to rebuild each PDF,
+      which keeps the page responsive on large files. The cpdf code is loaded
+      when you convert. Your files are read on your device and are not sent to a
+      server.
+    </p>
+
+    <h2 id="uses">What people use it for, and the limits</h2>
+    <p>
+      Round trips of PDFs through JSON: checking what an export captured,
+      scripted edits to a PDF's metadata or text objects, and restoring a PDF
+      you saved as JSON.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Not a formatter.</strong> This page cannot present ordinary JSON
+        data as a readable report.
+      </li>
+      <li>
+        <strong>Big files.</strong> The JSON is usually much larger than the PDF
+        it came from.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="h-faq">
+  <h2 id="h-faq" class="block-title">Questions and answers</h2>
+  <div class="faq">
+    <details open>
+      <summary>
+        Can I convert any JSON file to PDF with this tool?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        No. It only rebuilds PDFs from JSON made by the PDF to JSON tool. JSON
+        from an API, a database or a config file fails with an error.
+      </div>
+    </details>
+    <details>
+      <summary>
+        How do I turn API data or a config file into a PDF?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Paste the JSON into Text to PDF, which lays it out as text on pages.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Is JSON to PDF free?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        Yes, with no account, no watermark and no limit on the number of files.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Will the rebuilt PDF match the original?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        The JSON stores the PDF objects, so converting it back reproduces the
+        pages, text and images of the source.
+      </div>
+    </details>
+    <details>
+      <summary>
+        What do I get when I convert?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        A ZIP named jsons-to-pdf.zip, even for one file. Each PDF has the name
+        of its JSON file.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Can I edit the JSON before converting?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">
+        Yes, as long as the structure stays valid. A malformed edit gives a
+        conversion error.
+      </div>
+    </details>
+    <details>
+      <summary>
+        Where do I get a JSON file for this tool?<svg class="i">
+          <use href="#i-plus" />
+        </svg>
+      </summary>
+      <div class="answer">Make it from a PDF with the PDF to JSON tool.</div>
+    </details>
+    <details>
+      <summary>
+        Are my files uploaded?<svg class="i"><use href="#i-plus" /></svg>
+      </summary>
+      <div class="answer">
+        No. They are read and rebuilt in your browser and never leave your
+        device.
+      </div>
+    </details>
+  </div>
+</section>

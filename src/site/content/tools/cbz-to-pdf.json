@@ -1,0 +1,92 @@
+{
+  "slug": "cbz-to-pdf",
+  "mainQuery": "cbz to pdf",
+  "title": "CBZ to PDF: Convert Comic Archives to PDF, Free",
+  "description": "Convert CBZ to PDF in your browser: pages in the right order, JPEG and PNG kept as they are. CBR works too. Free, no account, nothing is uploaded.",
+  "h1": "CBZ to PDF",
+  "crumb": "CBZ to PDF",
+  "promise": "Convert CBZ to PDF: add comic archives (CBZ or CBR) and save each one as a PDF with the pages in reading order. Nothing is uploaded.",
+  "facts": ["Nothing is uploaded", "CBZ and CBR", "Pages keep full quality"],
+  "workArea": "legacy",
+  "app": {
+    "name": "CBZ to PDF",
+    "category": "UtilitiesApplication",
+    "featureList": [
+      "Converts CBZ and CBR comic archives to PDF",
+      "Pages sorted by file name in natural order",
+      "JPEG and PNG pages copied without re-encoding",
+      "Several comics at once, saved as a ZIP",
+      "Runs in the browser, nothing is uploaded"
+    ]
+  },
+  "outline": [
+    {
+      "id": "how-to",
+      "label": "How to convert CBZ to PDF"
+    },
+    {
+      "id": "result-example",
+      "label": "What you get"
+    },
+    {
+      "id": "order",
+      "label": "Page order"
+    },
+    {
+      "id": "quality",
+      "label": "Quality and formats"
+    },
+    {
+      "id": "size",
+      "label": "Page size"
+    },
+    {
+      "id": "cbr",
+      "label": "CBR files"
+    },
+    {
+      "id": "how-it-works",
+      "label": "How it works"
+    },
+    {
+      "id": "uses",
+      "label": "Uses and limits"
+    },
+    {
+      "id": "faq",
+      "label": "Questions"
+    },
+    {
+      "id": "related",
+      "label": "Related tools"
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-cbz",
+      "icon": "book",
+      "name": "PDF to CBZ",
+      "why": "Turn a PDF back into comic pages."
+    },
+    {
+      "slug": "fix-page-size",
+      "icon": "file",
+      "name": "Fix Page Size",
+      "why": "Give every page the same size."
+    },
+    {
+      "slug": "compress-pdf",
+      "icon": "compress",
+      "name": "Compress PDF",
+      "why": "Shrink a large scanned comic."
+    },
+    {
+      "slug": "merge-pdf",
+      "icon": "merge",
+      "name": "Merge PDF",
+      "why": "Join several issues into one file."
+    }
+  ],
+  "updated": "2026-12-15",
+  "updatedNote": "Works offline once the page has loaded"
+}
